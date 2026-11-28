@@ -65,10 +65,18 @@ def page_images(titles):
         res[t0] = (t, files)
     return res
 
-def file_urls(titles):
+def file_urls(titles, size=50):
     urls, titles = {}, list(set(titles))
-    for i in range(0, len(titles), 50):
-        r = json.loads(get(API + "prop=imageinfo&iiprop=url&titles=" + urllib.parse.quote("|".join(titles[i:i + 50]))))["query"]
+    for i in range(0, len(titles), size):
+        batch = titles[i:i + size]
+        try:
+            r = json.loads(get(API + "prop=imageinfo&iiprop=url&titles=" + urllib.parse.quote("|".join(batch))))["query"]
+        except urllib.error.HTTPError as e:
+            if e.code != 403: raise
+            if size == 1:
+                print("wiki refused:", batch[0]); continue
+            urls.update(file_urls(batch, max(1, size // 5)))
+            continue
         norm_t = {x["to"]: x["from"] for x in r.get("normalized", [])}
         for pg in r["pages"].values():
             if "imageinfo" in pg:
