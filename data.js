@@ -7310,3 +7310,80 @@ const KILLERS = [
 ]
 }
 ];
+const CHANGES = {
+"from": "10.2.2",
+"to": "10.3.0",
+"chars": [
+{
+"n": "Sienna Shaw",
+"role": "surv",
+"perks": [
+"Best Gift Ever",
+"Shared Trauma",
+"Valkyrie's Rage"
+],
+"i": "icons/S55_SiennaShaw_Portrait.png"
+},
+{
+"n": "The Terrifier",
+"role": "killer",
+"perks": [
+"Funny Business",
+"Kill Spree",
+"Laughingstock"
+],
+"i": "icons/K45_TheTerrifier_Portrait.png"
+}
+],
+"new": {
+"surv": [],
+"killer": []
+},
+"changed": {
+"surv": [
+{
+"n": "Calm Spirit",
+"old": "You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and <span class=t>10</span>% faster."
+},
+{
+"n": "Dark Sense",
+"old": "Whenever a Generator is completed, when the Killer gets within <span class=t>20</span>m of you, for <span class=t>15</span>s:<ul><li>You see the Auras of Pallets and Windows within <span class=t>32</span>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>"
+},
+{
+"n": "Do No Harm",
+"old": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks, grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>"
+},
+{
+"n": "Slippery Meat",
+"old": "Other Survivors unhook you <span class=t>100</span>% faster.<br><br><br>Whenever you are unhooked, you gain <span class=t>5</span>% more Haste."
+}
+],
+"killer": [
+{
+"n": "Dark Arrogance",
+"old": "You basic-vault Windows <span class=t>25</span>% faster.<br><br>Your missed basic-attack cooldown is <span class=t>25</span>% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <span class=t>25</span>% longer."
+},
+{
+"n": "Ravenous",
+"old": "The first time you hook each Survivor, you earn <span class=t>1</span> Token. For each Token:<li>Gain <span class=t>4</span>% <span class=k>Haste</span> while carrying a Survivor.</li><li>Hook Survivors <span class=t>4</span>% faster.</li><br><br>When you have <span class=t>4</span> Tokens, all Survivors:<li>Scream.</li><li>Gain <span class=k>Exposed</span> for <span class=t>90</span>s.</li>"
+},
+{
+"n": "Scourge Hook: Monstrous Shrine",
+"old": "When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul><br><br><br>While you are at least <span class=t>24</span>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <span class=t>200</span>% speed."
+},
+{
+"n": "Whispers",
+"old": "While within <span class=t>24</span>m of a Survivor, you randomly hear whispers.<br><br><br>While more than <span class=t>24</span>m away from a Survivor, gain <span class=t>5</span>% <span class=k>Haste</span>."
+}
+]
+},
+"removed": {
+"surv": [],
+"killer": []
+},
+"addons": {
+"new": [],
+"changed": [],
+"removed": []
+}
+};

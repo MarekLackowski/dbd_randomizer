@@ -368,6 +368,82 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
   .loadout { grid-template-columns: minmax(0, 1fr); }
   .roll { padding: 16px 40px; }
 }
+.pnbtn {
+  padding: 0; font: inherit; font-weight: 700; letter-spacing: .06em;
+  color: var(--muted); background: none; border: 0; cursor: pointer;
+}
+.pnbtn:hover { color: #fff; }
+.pntag {
+  margin-left: 3px; padding: 1px 5px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+  color: #fff; background: var(--red); vertical-align: 1px;
+}
+
+.pn {
+  width: min(1000px, calc(100% - 24px)); max-height: calc(100% - 32px);
+  padding: 0; color: var(--text); background: #0c0b0e;
+  border: 1px solid #2a282c; border-top: 3px solid var(--red); box-shadow: 0 30px 90px #000;
+}
+.pn::backdrop { background: rgba(0, 0, 0, .8); backdrop-filter: blur(4px); }
+.pnclose {
+  position: sticky; top: 10px; float: right; z-index: 3; margin: 10px 10px 0 0;
+  width: 34px; height: 34px; font-size: 16px; color: var(--muted);
+  background: rgba(12, 11, 14, .85); border: 1px solid #36333a;
+}
+.pnclose:hover { color: #fff; border-color: var(--red); }
+.pnhead {
+  padding: 42px 32px 30px; text-align: center;
+  background:
+    radial-gradient(ellipse 70% 120% at 50% 0%, rgba(179, 21, 27, .45), transparent 70%),
+    linear-gradient(180deg, #1a1013, #0c0b0e);
+  border-bottom: 1px solid var(--line);
+}
+.pnkicker { font-size: 12px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+.pnhead h2 {
+  margin: 8px 0 6px; font: 900 clamp(34px, 6vw, 58px)/1 "Cinzel", serif; letter-spacing: .06em;
+  text-transform: uppercase; color: #f1ece2; text-shadow: 0 0 28px rgba(179, 21, 27, .6);
+}
+.pnhead h2 span { color: var(--red-hi); }
+.pnsub { font-size: 14px; color: var(--muted); }
+.pnsec { padding: 26px 32px 6px; }
+.pnsec > h3 {
+  display: flex; align-items: center; gap: 14px; margin: 0 0 18px;
+  font: 700 22px "Cinzel", serif; letter-spacing: .08em; text-transform: uppercase; color: #f1ece2;
+}
+.pnsec > h3::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--red), transparent); }
+.pnsec h4 {
+  margin: 18px 0 10px; font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+}
+.hero {
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; margin-bottom: 22px; padding: 20px;
+  background: linear-gradient(135deg, rgba(40, 22, 26, .9), rgba(16, 15, 18, .95));
+  border: 1px solid var(--line); border-left: 3px solid var(--red);
+}
+.heroimg { display: grid; place-items: center; align-self: start; aspect-ratio: 1; background: radial-gradient(circle at 50% 45%, rgba(179, 21, 27, .3), transparent 70%); }
+.heroimg img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 16px #000); }
+.herotag { font-size: 11px; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; color: var(--red-hi); }
+.hero h3 { margin: 4px 0 14px; font: 900 30px/1.1 "Cinzel", serif; text-transform: uppercase; color: #f1ece2; }
+.pnperk { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; align-items: start; margin-bottom: 12px; }
+.pnperk .diamond { --s: 64px; }
+.pnperk b.pname { display: block; margin: 4px 0 4px; font-size: 16px; text-transform: uppercase; letter-spacing: .04em; color: #f1ece2; }
+.pnperk .desc { font-size: 13.5px; }
+.pnperk.upd { padding: 14px; background: rgba(20, 19, 23, .8); border: 1px solid var(--line); border-left: 3px solid var(--gold); }
+.pnupd { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); gap: 12px; }
+.pndiff { font-size: 13.5px; color: #bdb8ae; }
+.pndiff del { color: #c77; text-decoration: line-through; }
+.pndiff ins { color: var(--gold); font-weight: 700; text-decoration: none; }
+.pndiff .arr { color: var(--muted); margin: 0 3px; }
+.pnadds { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-top: 6px; }
+.pnadd { display: flex; align-items: center; gap: 10px; padding: 6px; background: rgba(20, 19, 23, .8); border: 1px solid var(--line); font-size: 13px; }
+.pnadd .square { --q: 40px; border-width: 1px; }
+.pnhero-adds summary { cursor: pointer; margin-top: 8px; font-size: 12px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.pnhero-adds summary:hover { color: #fff; }
+.pnlist { margin: 0; padding-left: 18px; color: #bdb8ae; }
+.pnfoot { padding: 18px 32px 26px; font-size: 12px; color: #5c5960; text-align: center; }
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; }
+  .heroimg { max-width: 200px; margin: 0 auto; }
+  .pnsec, .pnhead { padding-left: 16px; padding-right: 16px; }
+}
 </style>
 </head>
 <body>
@@ -415,13 +491,18 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
 </main>
 
 <footer>
-  <b>PATCH <span id="patch"></span></b> · made by Marek Lackowski ·
+  <button class="pnbtn" id="pnbtn" type="button">PATCH <span id="patch"></span> <span class="pntag">notes</span></button> · made by Marek Lackowski ·
   <a href="https://ko-fi.com/mareklackowski" target="_blank" rel="noopener">buy me a coffee</a><br>
   Dead by Daylight, its icons, artwork and game text are trademarks and property of Behaviour Interactive Inc.
   This is an unofficial fan project, not affiliated with or endorsed by Behaviour Interactive.
   Data: <a href="https://dbd.tricky.lol" target="_blank" rel="noopener">dbd.tricky.lol</a> ·
   Icons: <a href="https://deadbydaylight.wiki.gg" target="_blank" rel="noopener">Dead by Daylight Wiki</a>
 </footer>
+
+<dialog id="pn" class="pn" aria-labelledby="pnTitle">
+  <button class="pnclose" id="pnclose" type="button" aria-label="Close">✕</button>
+  <div id="pnbody"></div>
+</dialog>
 
 <dialog id="dlg">
   <div class="bar">
@@ -823,6 +904,102 @@ $("dlg").onclick = e => { if (e.target === $("dlg")) $("dlg").close(); };
 $("roll").onclick = roll;
 
 $("patch").textContent = PATCH;
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const plain = html => {
+  const d = document.createElement("div");
+  d.innerHTML = html.replace(/<br\s*\/?>/gi, " ¶ ").replace(/<li>/gi, " ¶ • ").replace(/<\/(ul|li)>/gi, " ¶ ");
+  return d.textContent.replace(/\s+/g, " ").replace(/(¶ ?)+/g, "¶ ").replace(/^¶ |¶ ?$/g, "").trim();
+};
+const lines = s => esc(s).replace(/ ?¶ ?/g, "<br>");
+
+function wordDiff(a, b) {
+  const x = a.split(" "), y = b.split(" ");
+  const L = Array.from({ length: x.length + 1 }, () => new Array(y.length + 1).fill(0));
+  for (let i = x.length - 1; i >= 0; i--)
+    for (let j = y.length - 1; j >= 0; j--)
+      L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const out = [];
+  let i = 0, j = 0, del = [], ins = [];
+  const flush = () => {
+    if (del.length && ins.length) out.push(`<del>${lines(del.join(" "))}</del><span class="arr">⇒</span><ins>${lines(ins.join(" "))}</ins>`);
+    else if (del.length) out.push(`<del>${lines(del.join(" "))}</del>`);
+    else if (ins.length) out.push(`<ins>${lines(ins.join(" "))}</ins>`);
+    del = []; ins = [];
+  };
+  while (i < x.length || j < y.length) {
+    if (i < x.length && j < y.length && x[i] === y[j]) { flush(); out.push(lines(x[i])); i++; j++; }
+    else if (j < y.length && (i === x.length || L[i][j + 1] >= L[i + 1][j])) ins.push(y[j++]);
+    else del.push(x[i++]);
+  }
+  flush();
+  return out.join(" ");
+}
+
+function perkHtml(p, inner, cls = "") {
+  return `<div class="pnperk ${cls}"><div class="diamond"><img src="${esc(p.i)}" alt=""></div>
+    <div><b class="pname">${esc(p.n)}</b>${inner}</div></div>`;
+}
+const addHtml = a => `<div class="pnadd" title="${esc(plain(a.d).replace(/¶ ?/g, ""))}"><div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div><span>${esc(a.n)}</span></div>`;
+
+function renderNotes() {
+  const C = CHANGES;
+  const perk = (role, n) => (role === "surv" ? SURV : KILL).find(p => p.n === n);
+  let h = `<header class="pnhead"><div class="pnkicker">Patch notes</div>
+    <h2 id="pnTitle">Patch <span>${esc(C.to)}</span></h2><div class="pnsub">Everything new and changed since ${esc(C.from)}</div></header>`;
+  if (C.chars.length) {
+    h += `<section class="pnsec"><h3>New characters</h3>`;
+    for (const c of C.chars) {
+      const k = c.role === "killer" ? KILLERS.find(x => x.n === c.n) : null;
+      h += `<article class="hero"><div class="heroimg"><img src="${esc(c.i)}" alt=""></div><div>
+        <div class="herotag">New ${c.role === "killer" ? "Killer" : "Survivor"}</div><h3>${esc(c.n)}</h3>
+        ${c.perks.map(n => perk(c.role, n)).filter(Boolean).map(p => perkHtml(p, `<div class="desc">${p.d}</div>`)).join("")}
+        ${k ? `<details class="pnhero-adds"><summary>${k.a.length} add-ons</summary><div class="pnadds">${k.a.map(addHtml).join("")}</div></details>` : ""}
+      </div></article>`;
+    }
+    h += `</section>`;
+  }
+  const newPerks = ["surv", "killer"].flatMap(r => (C.new[r] || []).map(n => perk(r, n)).filter(Boolean));
+  if (newPerks.length) h += `<section class="pnsec"><h3>New perks</h3>${newPerks.map(p => perkHtml(p, `<div class="desc">${p.d}</div>`)).join("")}</section>`;
+  const upd = { surv: C.changed.surv || [], killer: C.changed.killer || [] };
+  if (upd.surv.length || upd.killer.length) {
+    h += `<section class="pnsec"><h3>Perk changes</h3>`;
+    for (const [r, label] of [["surv", "Survivor"], ["killer", "Killer"]]) {
+      if (!upd[r].length) continue;
+      h += `<h4>${label}</h4><div class="pnupd">` + upd[r].map(c => {
+        const p = perk(r, c.n);
+        return p ? perkHtml(p, `<div class="pndiff">${wordDiff(plain(c.old), plain(p.d))}</div>`, "upd") : "";
+      }).join("") + `</div>`;
+    }
+    h += `</section>`;
+  }
+  const A = C.addons;
+  if (A.new.length || A.changed.length || A.removed.length) {
+    const find = x => (KILLERS.find(k => k.n === x.k) || { a: [] }).a.find(a => a.n === x.n);
+    h += `<section class="pnsec"><h3>Add-on changes</h3>`;
+    if (A.new.length) h += `<h4>New</h4><div class="pnadds">${A.new.map(find).filter(Boolean).map(addHtml).join("")}</div>`;
+    if (A.changed.length) h += `<h4>Updated</h4><div class="pnupd">` + A.changed.map(x => {
+      const a = find(x);
+      return a ? `<div class="pnperk upd"><div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div><div><b class="pname">${esc(a.n)}</b><div class="pnsub">${esc(x.k)}</div><div class="pndiff">${wordDiff(plain(x.old), plain(a.d))}</div></div></div>` : "";
+    }).join("") + `</div>`;
+    if (A.removed.length) h += `<h4>Removed</h4><ul class="pnlist">${A.removed.map(x => `<li>${esc(x.k)}: ${esc(x.n)}</li>`).join("")}</ul>`;
+    h += `</section>`;
+  }
+  const gone = ["surv", "killer"].flatMap(r => C.removed[r] || []);
+  if (gone.length) h += `<section class="pnsec"><h3>Removed perks</h3><ul class="pnlist">${gone.map(n => `<li>${esc(n)}</li>`).join("")}</ul></section>`;
+  h += `<div class="pnfoot">Generated from game data · values shown at tier III</div>`;
+  $("pnbody").innerHTML = h;
+}
+
+if (typeof CHANGES === "undefined" || !CHANGES) $("pnbtn").querySelector(".pntag").hidden = true;
+$("pnbtn").onclick = () => {
+  if (typeof CHANGES === "undefined" || !CHANGES) return;
+  if (!$("pnbody").innerHTML) renderNotes();
+  $("pn").showModal();
+  $("pn").scrollTop = 0;
+};
+$("pnclose").onclick = () => $("pn").close();
+$("pn").onclick = e => { if (e.target === $("pn")) $("pn").close(); };
 applyOpts();
 setRole(role);
 setTimeout(() => preload(SURV, KILL, KILLERS), 1500);

@@ -97,7 +97,7 @@ def patch_tunables(perks, key, **values):
             if k.lower() not in {t.lower() for t in tun}: tun[k] = v
 
 def perks(d):
-    return sorted(({"n": p["name"], "d": render(p), "asset": p["image"].rsplit("/", 1)[1]} for p in d.values()),
+    return sorted(({"n": p["name"], "d": render(p), "asset": p["image"].rsplit("/", 1)[1], "c": p.get("character")} for p in d.values()),
                   key=lambda p: p["n"].lower())
 
 patch = tricky("versions")["perks"]["version"]
@@ -117,7 +117,8 @@ for p in todo:
 
 addons_raw = tricky("addons?role=killer")
 killers = []
-for c in tricky("characters?role=killer").values():
+kchars, schars = tricky("characters?role=killer"), tricky("characters?role=survivor")
+for c in kchars.values():
     adds = [{"n": a["name"].strip(), "r": a["rarity"], "asset": a["image"].rsplit("/", 1)[1],
              "d": re.sub(r"\.(?=<b>|[A-Z])", ". ", a["description"].split("<br><br>", 1)[-1])}
             for a in addons_raw.values() if a["bloodweb"] and c["item"] in (a["parents"] or [])]
@@ -153,19 +154,63 @@ def dl(x):
 with ThreadPoolExecutor(8) as ex:
     list(ex.map(dl, everything))
 
+def read_js(path):
+    if not os.path.exists(path): return {}
+    return {m[1]: json.loads(m[2]) for m in re.finditer(r"^const (\w+) = (.*?);$", open(path, encoding="utf8").read(), re.M | re.S)}
+
+old = read_js(os.path.join(out, "data.js"))
+
+def owner(role, c):
+    if role == "surv" and isinstance(c, int) and 0 <= c < len(schars): return schars[c]["name"]
+    if role == "killer" and str(c) in kchars: return kchars[str(c)]["name"]
+
+def patch_changes():
+    ch = {"from": old.get("PATCH"), "to": patch, "chars": [], "new": {}, "changed": {}, "removed": {},
+          "addons": {"new": [], "changed": [], "removed": []}}
+    for role, key, lst in (("surv", "SURV", surv), ("killer", "KILL", kill)):
+        before = {p["n"]: p["d"] for p in old.get(key, [])}
+        by_owner = {}
+        for p in lst:
+            if p["n"] not in before: by_owner.setdefault(owner(role, p["c"]), []).append(p["n"])
+        ch["chars"] += [{"n": o, "role": role, "perks": names} for o, names in by_owner.items() if o]
+        ch["new"][role] = by_owner.get(None, [])
+        ch["changed"][role] = [{"n": p["n"], "old": before[p["n"]]} for p in lst if p["n"] in before and before[p["n"]] != p["d"]]
+        ch["removed"][role] = sorted(before.keys() - {p["n"] for p in lst})
+    old_k = {k["n"]: {a["n"]: a["d"] for a in k["a"]} for k in old.get("KILLERS", [])}
+    for k in killers:
+        if k["n"] not in old_k:
+            if not any(c["n"] == k["n"] for c in ch["chars"]): ch["chars"].append({"n": k["n"], "role": "killer", "perks": []})
+            continue
+        o = old_k[k["n"]]
+        for a in k["a"]:
+            if a["n"] not in o: ch["addons"]["new"].append({"k": k["n"], "n": a["n"]})
+            elif o[a["n"]] != a["d"]: ch["addons"]["changed"].append({"k": k["n"], "n": a["n"], "old": o[a["n"]]})
+        ch["addons"]["removed"] += [{"k": k["n"], "n": n} for n in sorted(o.keys() - {a["n"] for a in k["a"]})]
+    for c in ch["chars"]:
+        if c["role"] == "killer": c["i"] = next((k["i"] for k in killers if k["n"] == c["n"]), "")
+    survs = [c for c in ch["chars"] if c["role"] == "surv"]
+    if survs:
+        pages = page_images([c["n"] for c in survs])
+        files = {c["n"]: next((f for f in pages[c["n"]][1] if f.startswith("File:S") and f.endswith("Portrait.png")
+                               and "ptb" not in f.lower() and norm(c["n"]) in norm(f)), None) for c in survs}
+        urls = file_urls([f for f in files.values() if f])
+        for c in survs:
+            x = {"url": urls.get(files[c["n"]])}
+            dl(x)
+            c["i"] = x["i"]
+    return ch
+
+changes = old.get("CHANGES") if old.get("PATCH") == patch else (patch_changes() if old else None)
+
 pick = lambda x, *k: {key: x[key] for key in k}
 data = {
     "PATCH": patch,
     "SURV": [pick(p, "n", "d", "i") for p in surv],
     "KILL": [pick(p, "n", "d", "i") for p in kill],
     "KILLERS": [{"n": k["n"], "i": k["i"], "a": [pick(a, "n", "d", "r", "i") for a in k["a"]]} for k in killers],
+    "CHANGES": changes,
 }
-def read_js(path):
-    if not os.path.exists(path): return {}
-    return {m[1]: json.loads(m[2]) for m in re.finditer(r"^const (\w+) = (.*?);$", open(path, encoding="utf8").read(), re.M | re.S)}
-
-old = read_js(os.path.join(out, "data.js"))
-js = "".join(f"const {k} = {json.dumps(v, ensure_ascii=False, indent=0)};\n" for k, v in data.items())
+js ="".join(f"const {k} = {json.dumps(v, ensure_ascii=False, indent=0)};\n" for k, v in data.items())
 open(os.path.join(out, "data.js"), "w", encoding="utf8").write(js)
 print("patch", old.get("PATCH", "?"), "->", patch, "|", len(surv), "surv perks,", len(kill), "killer perks,", len(killers), "killers,", len(all_adds), "add-ons; missing icons:", missing)
 
