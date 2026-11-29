@@ -1211,7 +1211,7 @@ function renderNotes(idx) {
   h += `</header>`;
   if (C.chars.length) {
     h += `<section class="pnsec"><h3>New characters</h3>`;
-    for (const c of C.chars) {
+    for (const c of C.chars.slice().sort((a, b) => (a.role === "killer" ? 0 : 1) - (b.role === "killer" ? 0 : 1))) {
       h += `<article class="hero"><div class="heroimg"><img src="${esc(c.i)}" alt=""></div><div>
         <div class="herotag">New ${c.role === "killer" ? "Killer" : "Survivor"}</div><h3>${esc(c.n)}</h3>
         ${c.perks.map(p => perkHtml(p, `<div class="desc">${p.d}</div>`)).join("")}
@@ -1220,11 +1220,11 @@ function renderNotes(idx) {
     }
     h += `</section>`;
   }
-  const newPerks = ["surv", "killer"].flatMap(r => C.new[r] || []);
+  const newPerks = ["killer", "surv"].flatMap(r => C.new[r] || []);
   if (newPerks.length) h += `<section class="pnsec"><h3>New perks</h3>${newPerks.map(p => perkHtml(p, `<div class="desc">${p.d}</div>`)).join("")}</section>`;
   if ((C.changed.surv || []).length || (C.changed.killer || []).length) {
     h += `<section class="pnsec"><h3>Perk changes</h3>`;
-    for (const [r, label] of [["surv", "Survivor"], ["killer", "Killer"]]) {
+    for (const [r, label] of [["killer", "Killer"], ["surv", "Survivor"]]) {
       if (!(C.changed[r] || []).length) continue;
       h += `<h4>${label}</h4><div class="pnupd">` + byVerdict(r, C.changed[r]).map(([x, v]) => perkHtml(x, diffHtml(x), "upd", v)).join("") + `</div>`;
     }
@@ -1239,7 +1239,7 @@ function renderNotes(idx) {
     if (A.removed.length) h += `<h4>Removed</h4><ul class="pnlist">${A.removed.map(x => `<li>${esc(x.k)}: ${esc(x.n)}</li>`).join("")}</ul>`;
     h += `</section>`;
   }
-  const gone = ["surv", "killer"].flatMap(r => C.removed[r] || []);
+  const gone = ["killer", "surv"].flatMap(r => C.removed[r] || []);
   if (gone.length) h += `<section class="pnsec"><h3>Removed perks</h3><ul class="pnlist">${gone.map(n => `<li>${esc(n)}</li>`).join("")}</ul></section>`;
   h += `<div class="pnfoot">Generated from game data · values shown at tier III</div>`;
   $("pnbody").innerHTML = h;
