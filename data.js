@@ -3,1639 +3,2188 @@ const SURV = [
 {
 "n": "A Place For Us",
 "d": "While healing another Survivor, you both gain <span class=k>Elusive</span>.<br><br>Whenever you finish healing the Obsession, you both gain <span class=k>Elusive</span> for <span class=t>30</span>s.<br><br>When the trial starts, you are less likely to be the Obsession.",
-"i": "icons/IconsPerks_aPlaceForUs.png"
+"i": "icons/IconsPerks_aPlaceForUs.png",
+"o": "Kwon Tae-young"
 },
 {
 "n": "Ace in the Hole",
 "d": "Whenever you loot an item from a Chest, it will have:<ul><li>A Visceral or lower rarity add-on.</li><li><span class=t>100</span>% chance for an Uncommon or lower rarity add-on.</li></ul><br><br>When you escape, you keep your add-ons.",
-"i": "icons/IconPerks_aceInTheHole.png"
+"i": "icons/IconPerks_aceInTheHole.png",
+"o": "Ace Visconti"
 },
 {
 "n": "Adrenaline",
 "d": "When all Generators are completed, if you are downed or injured, heal instantly. Then, ignoring <span class=k>Exhausted</span>:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>4</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul>",
-"i": "icons/IconPerks_adrenaline.png"
+"i": "icons/IconPerks_adrenaline.png",
+"o": "Meg Thomas"
 },
 {
 "n": "Aftercare",
 "d": "You and up to <span class=t>3</span> Survivors see each other's Auras whenever:<ul><li>You unhook them, or they unhook you.</li><li>You finish healing them, or they finish healing you.</li></ul><br><br>This effect lasts until you are hooked.",
-"i": "icons/IconPerks_aftercare.png"
+"i": "icons/IconPerks_aftercare.png",
+"o": "Jeff Johansen"
 },
 {
 "n": "Alert",
 "d": "Whenever the Killer breaks a Pallet or Breakable Wall, or damages a Generator:<ul><li>You hear a sound cue.</li><li>You see their Aura for <span class=t>5</span>s.</li></ul>",
-"i": "icons/IconPerks_alert.png"
+"i": "icons/IconPerks_alert.png",
+"o": "Feng Min"
 },
 {
 "n": "Any Means Necessary",
 "d": "While next to a Dropped Pallet, use the <b>Active Ability 1 button</b> for <span class=t>3</span>s to reset it.<br><br>You see the Auras of Dropped Pallets.",
-"i": "icons/IconPerks_anyMeansNecessary.png"
+"i": "icons/IconPerks_anyMeansNecessary.png",
+"o": "Yui Kimura"
 },
 {
 "n": "Apocalyptic Ingenuity",
 "d": "After you rummage or unlock <span class=t>1</span> Chest, while next to a Broken Pallet, use the <b>Active Ability 1 button</b> for <span class=t>3</span>s to create a Fragile Pallet.<br><br>Within <span class=t>32</span>m, you see the Auras of Broken Pallets.",
-"i": "icons/IconPerks_apocalypticIngenuity.png"
+"i": "icons/IconPerks_apocalypticIngenuity.png",
+"o": "Rick Grimes"
 },
 {
 "n": "Appraisal",
 "d": "When the trial starts, you earn <span class=t>4</span> Tokens.<br><br>Spend <span class=t>1</span> Token to rummage an empty Chest, up to <span class=t>2</span> times per Chest.<br><br>You rummage Chests <span class=t>80</span>% faster.",
-"i": "icons/IconPerks_appraisal.png"
+"i": "icons/IconPerks_appraisal.png",
+"o": "Élodie Rakoto"
 },
 {
 "n": "Autodidact",
 "d": "You start the trial with <span class=t>0</span> Tokens, up to <span class=t>5</span>, and your good basic healing Skill Checks give <span class=t>15</span>% less progress.<br><br>While healing another Survivor without a Med-Kit:<ul><li>Whenever you hit a basic Skill Check, you earn <span class=t>1</span> token.</li><li>Whenever you hit a basic Skill Check, for each Token, you gain <span class=t>15</span>% more progress.</li><li>You cannot get great basic Skill Checks.</li></ul>",
-"i": "icons/IconPerks_autodidact.png"
+"i": "icons/IconPerks_autodidact.png",
+"o": "Adam Francis"
 },
 {
 "n": "Babysitter",
 "d": "Whenever you unhook a Survivor:<ul><li>They gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>30</span>s.</li><li>They leave no Pools of Blood for <span class=t>30</span>s.</li><li>They leave no Scratch Marks for <span class=t>30</span>s.</li><li>You see the Killer's Aura for <span class=t>8</span>s.</li></ul>",
-"i": "icons/IconPerks_babysitter.png"
+"i": "icons/IconPerks_babysitter.png",
+"o": "Steve Harrington"
 },
 {
 "n": "Background Player",
 "d": "Whenever the Killer picks-up another Survivor, for the next <span class=t>10</span>s, when you start running:<ul><li>Gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>5</span>s.</li><li>Gain <span class=k>Exhausted</span> for <span class=t>20</span>s.</li></ul>",
-"i": "icons/IconPerks_backgroundPlayer.png"
+"i": "icons/IconPerks_backgroundPlayer.png",
+"o": "Renato Lyra"
 },
 {
 "n": "Bada Bada Boom",
 "d": "After repairing <span class=t>20</span>% of Generators, while next to a Window, use the <b>Active Ability 2 button</b> to trap it for <span class=t>60</span>s. All Survivors see that Window's Aura for that time.<br><br>When the Killer vaults that Window, the trap explodes and they gain <span class=t>50</span>% <span class=k>Hindered</span> for <span class=t>4</span>s.",
-"i": "icons/IconsPerks_BadaBadaBoom.png"
+"i": "icons/IconsPerks_BadaBadaBoom.png",
+"o": "Dustin Henderson"
 },
 {
 "n": "Balanced Landing",
 "d": "Whenever you fall from at least <span class=t>1.25</span>m:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>3</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li><li>Your stagger is <span class=t>75</span>% shorter.</li><li>Your Grunts from falling are <span class=t>100</span>% quieter.</li></ul>",
-"i": "icons/IconPerks_balancedLanding.png"
+"i": "icons/IconPerks_balancedLanding.png",
+"o": "Nea Karlsson"
 },
 {
 "n": "Bardic Inspiration",
 "d": "While idle, use the <b>Active Ability 1 button</b> to perform, empowering all Survivors within <span class=t>16</span>m for up to <span class=t>15</span>s. While you are performing, other Survivors will see your Aura. Roll a d20:<ul><li><b>1</b> | You scream, but nothing happens.</li><li><b>2-10</b> | Basic Skill Checks give +<span class=t>1</span>% progress.</li><li><b>11-19</b> | Basic Skill Checks give +<span class=t>2</span>% progress.</li><li><b>20</b> | Basic Skill Checks give +<span class=t>3</span>% progress.</li></ul><br><br>If you complete the performance, this effect ends after <span class=t>90</span>s. Cooldown: <span class=t>90</span>s.",
-"i": "icons/IconPerks_bardicInspiration.png"
+"i": "icons/IconPerks_bardicInspiration.png",
+"o": "Aestri Yazar"
 },
 {
 "n": "Best Gift Ever",
 "d": "At the start of the trial, you earn <span class=t>6</span> Tokens.<br><br>The first time you drop an Item of each type, spend <b>1</b> Token, then the dropped item is consumed. Then, based on the item's type:<ul><li>Flashlight: Whenever you stun the Killer, they are also blinded for <span class=t>2</span>s.</li><li>Fog Vial: Whenever you fast-vault, for <span class=t>5</span>s, your Scratch Marks disappear <span class=t>50</span>% faster.</li><li>Key: You gain +<span class=t>1</span> rummage on each chest.</li><li>Map: Auras you see for a duration last +<span class=t>1</span>s.</li><li>Medkit: While healing another Survivor, you also gain healing progress at <span class=t>25</span>% speed.</li><li>Toolbox: You see the Auras of the <span class=t>3</span> Generators closest to each other.</li></ul>",
-"i": "icons/T_UI_iconsPerks_BestGiftEver.png"
+"i": "icons/T_UI_iconsPerks_BestGiftEver.png",
+"o": "Sienna Shaw"
 },
 {
 "n": "Better Than New",
 "d": "Whenever you finish healing another Survivor, until they take damage:<ul><li>They bless and cleanse Totems <span class=t>50</span>% faster.</li><li>They heal <span class=t>50</span>% faster.</li><li>They unlock Chests <span class=t>50</span>% faster.</li></ul>",
-"i": "icons/IconPerks_betterThanNew.png"
+"i": "icons/IconPerks_betterThanNew.png",
+"o": "Rebecca Chambers"
 },
 {
 "n": "Better Together",
 "d": "While you are repairing a Generator:<li>Other Survivors see that Generator's Aura.</li><li>Whenever the Killer downs a Survivor, you see the Auras of all Survivors for <span class=t>30</span>s.</li>",
-"i": "icons/IconPerks_betterTogether.png"
+"i": "icons/IconPerks_betterTogether.png",
+"o": "Nancy Wheeler"
 },
 {
 "n": "Bite the Bullet",
 "d": "While healing, you and the healed Survivor make no noises or Grunts of Pain. Whenever you miss a basic Skill Check:<ul><li>You lose only <span class=t>1</span>% progress.</li><li>The Killer is not alerted.</li></ul>",
-"i": "icons/IconPerks_biteTheBullet.png"
+"i": "icons/IconPerks_biteTheBullet.png",
+"o": "Leon S. Kennedy"
 },
 {
 "n": "Blast Mine",
 "d": "After repairing <span class=t>40</span>% of Generators, while next to a Generator, use the <b>Active Ability 2 button</b> to trap it for <span class=t>120</span>s. All Survivors see that Generator's Aura for that time.<br><br>When the Killer damages that Generator, the trap explodes, then:<ul><li>They are stunned for <span class=t>4</span>s.</li><li>Everyone nearby looking at the detonation is blinded.</li></ul>",
-"i": "icons/IconPerks_blastMine.png"
+"i": "icons/IconPerks_blastMine.png",
+"o": "Jill Valentine"
 },
 {
 "n": "Blood Pact",
 "d": "While you are not the Obsession:<ul><li>While you or the Obsession are injured, you see each other's Auras.</li><li>Whenever you finish healing the Obsession, or they finish healing you, while within <span class=t>16</span>m of each other, you both gain <span class=t>7</span>% <span class=k>Haste</span>.</li></ul><br><br>While you are the Obsession, if you are hooked, another Survivor becomes the Obsession.<br><br>When the trial starts, you are less likely to be the Obsession.",
-"i": "icons/IconPerks_bloodPact.png"
+"i": "icons/IconPerks_bloodPact.png",
+"o": "Cheryl Mason"
 },
 {
 "n": "Blood Rush",
 "d": "Until all Generators are completed, whenever you are unhooked, for the next <span class=t>60</span>s, while <span class=k>Exhausted</span>, use the <b>Active Ability 1 button</b> to lose <span class=k>Exhausted</span> instantly.<br><br>This is disabled by conspicuous actions.",
-"i": "icons/IconPerks_bloodRush.png"
+"i": "icons/IconPerks_bloodRush.png",
+"o": "Renato Lyra"
 },
 {
 "n": "Boil Over",
 "d": "While carried by the Killer:<ul><li>Whenever the Killer falls from at least <span class=t>1.25</span>m, you gain <span class=t>33</span>% of your current wiggle progress.</li><li>Your wiggle is <span class=t>80</span>% stronger.</li><li>Within <span class=t>16</span>m, the Killer cannot see Hook Auras.</li></ul>",
-"i": "icons/IconPerks_boilOver.png"
+"i": "icons/IconPerks_boilOver.png",
+"o": "Kate Denson"
 },
 {
 "n": "Bond",
 "d": "Within <span class=t>36</span>m, you see other Survivors' Auras.",
-"i": "icons/IconPerks_bond.png"
+"i": "icons/IconPerks_bond.png",
+"o": "Dwight Fairfield"
 },
 {
 "n": "Boon: Circle of Healing",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br><br>Survivors within the Boon's range:<ul><li>While healing without a Med-Kit, they heal others <span class=t>100</span>% faster.</li><li>While injured, other Survivors see their Aura.</li></ul>",
-"i": "icons/IconPerks_boonCircleOfHealing.png"
+"i": "icons/IconPerks_boonCircleOfHealing.png",
+"o": "Mikaela Reid"
 },
 {
 "n": "Boon: Dark Theory",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br><br>Survivors within the Boon's range gain <span class=t>3</span>% <span class=k>Haste</span>. When leaving the range, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_boonDarkTheory.png"
+"i": "icons/IconPerks_boonDarkTheory.png",
+"o": "Yoichi Asakawa"
 },
 {
 "n": "Boon: Exponential",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br><br>Downed Survivors within the Boon's range:<ul><li>Recover <span class=t>100</span>% faster.</li><li>Can fully recover.</li></ul>",
-"i": "icons/IconPerks_boonExponential.png"
+"i": "icons/IconPerks_boonExponential.png",
+"o": "Jonah Vasquez"
 },
 {
 "n": "Boon: Illumination",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br><br>Survivors within the Boon's range:<ul><li>See the Auras of Chests.</li><li>See the Auras of Generators.</li></ul><br><br>While you have a Boon Totem, you bless <span class=t>200</span>% faster.",
-"i": "icons/IconPerks_boonIllumination.png"
+"i": "icons/IconPerks_boonIllumination.png",
+"o": "Alan Wake"
 },
 {
 "n": "Boon: Shadow Step",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons. Survivors within the Boon's range:<ul><li>Leave no Scratch Marks.</li><li>Their Auras cannot be seen by the Killer.</li></ul><br><br>When leaving the range, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_boonShadowStep.png"
+"i": "icons/IconPerks_boonShadowStep.png",
+"o": "Mikaela Reid"
 },
 {
 "n": "Boon: Steadfast",
 "d": "While next to a Totem, use the <b>Active Ability 1 button</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br><br>Generators within the Boon's range:<ul><li>Regress <span class=t>50</span>% slower.</li><li>Survivors repair them <span class=t>10</span>% faster.</li></ul><br><br>Survivors within the Boon's range see the Auras of affected Generators.",
-"i": "icons/T_UI_iconsPerks_BoonSteadfast.png"
+"i": "icons/T_UI_iconsPerks_BoonSteadfast.png",
+"o": "Aurora Stardotter"
 },
 {
 "n": "Borrowed Time",
 "d": "Whenever you unhook a Survivor:<ul><li>They retain their unhook <span class=k>Endurance</span> for <span class=t>10</span>s longer.</li><li>They retain their unhook <span class=k>Haste</span> for <span class=t>10</span>s longer.</li></ul>",
-"i": "icons/IconPerks_borrowedTime.png"
+"i": "icons/IconPerks_borrowedTime.png",
+"o": "William \"Bill\" Overbeck"
 },
 {
 "n": "Botany Knowledge",
 "d": "You heal <span class=t>50</span>% faster.",
-"i": "icons/IconPerks_botanyKnowledge.png"
+"i": "icons/IconPerks_botanyKnowledge.png",
+"o": "Claudette Morel"
 },
 {
 "n": "Breakdown",
 "d": "Whenever you are unhooked:<ul><li>The Hook breaks, then is repaired after <span class=t>180</span>s.</li><li>You see the Killer's Aura for <span class=t>6</span>s.</li></ul>",
-"i": "icons/IconPerks_breakdown.png"
+"i": "icons/IconPerks_breakdown.png",
+"o": "Jeff Johansen"
 },
 {
 "n": "Breakout",
 "d": "Within <span class=t>5</span>m of a carried Survivor:<ul><li>You gain <span class=t>10</span>% <span class=k>Haste</span>.</li><li>The carried Survivor wiggles <span class=t>25</span>% faster.</li></ul>",
-"i": "icons/IconPerks_breakout.png"
+"i": "icons/IconPerks_breakout.png",
+"o": "Yui Kimura"
 },
 {
 "n": "Buckle Up",
 "d": "While healing a downed Survivor, you both see the Killer's Aura.<br><br>Whenever you finish healing a downed Survivor or fully recover:<ul><li>The Survivor gains <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>5</span>s.</li><li>The Survivor leaves no Scratch Marks for <span class=t>5</span>s.</li></ul>",
-"i": "icons/IconPerks_buckleUp.png"
+"i": "icons/IconPerks_buckleUp.png",
+"o": "Ashley J. Williams"
 },
 {
 "n": "Built to Last",
 "d": "While holding a depleted item, after hiding in a Locker for <span class=t>10</span>s, it is recharged to <span class=t>99</span>%.<br><br>Each time you recharge an item this way, it recharges <span class=t>33</span>% fewer Charges.",
-"i": "icons/IconPerks_builtToLast.png"
+"i": "icons/IconPerks_builtToLast.png",
+"o": "Felix Richter"
 },
 {
 "n": "Calm Spirit",
 "d": "You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and <span class=t>25</span>% faster.",
-"i": "icons/IconPerks_calmSpirit.png"
+"i": "icons/IconPerks_calmSpirit.png",
+"o": "Jake Park"
 },
 {
 "n": "Camaraderie",
 "d": "While you are struggling on Hook, when another Survivor gets within <span class=t>16</span>m, the timer is paused for <span class=t>34</span>s.",
-"i": "icons/IconPerks_camaraderie.png"
+"i": "icons/IconPerks_camaraderie.png",
+"o": "Steve Harrington"
 },
 {
 "n": "Champion of Light",
 "d": "While you are using a Flashlight, you gain <span class=t>50</span>% <span class=k>Haste</span>.<br><br>Whenever you blind the Killer, they gain <span class=t>20</span>% <span class=k>Hindered</span> for <span class=t>6</span>s. Cooldown: <span class=t>40</span>s.",
-"i": "icons/IconPerks_championOfLight.png"
+"i": "icons/IconPerks_championOfLight.png",
+"o": "Alan Wake"
 },
 {
 "n": "Change of Plan",
 "d": "When the trial starts, you earn <span class=t>2</span> Tokens.<br><br>While hiding in a Locker and holding a non-event Toolbox, use the <b>Active Ability 2 button</b> and spend 1 Token to transform your Toolbox and add-ons into a Med-Kit of the same rarity with <span class=t>100</span>% Charges and random add-ons of the same rarity.",
-"i": "icons/IconsPerks_ChangeOfPlan.png"
+"i": "icons/IconsPerks_ChangeOfPlan.png",
+"o": "Dustin Henderson"
 },
 {
 "n": "Chemical Trap",
 "d": "After repairing <span class=t>20</span>% of Generators, while next to a Dropped Pallet, use the <b>Active Ability 2 button</b> to trap it for <span class=t>60</span>s. All Survivors see that Pallet's Aura for that time.<br><br>When the Killer breaks that Pallet, the trap explodes and they gain <span class=t>50</span>% <span class=k>Hindered</span> for <span class=t>4</span>s.",
-"i": "icons/IconPerks_chemicalTrap.png"
+"i": "icons/IconPerks_chemicalTrap.png",
+"o": "Ellen Ripley"
 },
 {
 "n": "Clairvoyance",
 "d": "Whenever you bless or cleanse a Totem, while not holding an item, use the <b>Use Item button</b> to, for up to <span class=t>12</span>s and within <span class=t>64</span>m:<ul><li>See the Auras of Chests.</li><li>See the Auras of Exit Gate Switches.</li><li>See the Auras of Generators.</li><li>See the Aura of the Hatch.</li><li>See the Auras of Hooks.</li></ul>",
-"i": "icons/IconPerks_clairvoyance.png"
+"i": "icons/IconPerks_clairvoyance.png",
+"o": "Mikaela Reid"
 },
 {
 "n": "Clean Break",
 "d": "Whenever you finish healing another Survivor, while being healed by another Survivor, use the <b>Active Ability 1 button</b> to gain <span class=k>Broken</span>.<br><br>After <span class=t>45</span>s, if you are not downed, you are instantly healed.",
-"i": "icons/IconPerks_cleanBreak.png"
+"i": "icons/IconPerks_cleanBreak.png",
+"o": "Taurie Cain"
 },
 {
 "n": "Come and Get Me!",
 "d": "Whenever you unhook a Survivor, while crouched and idle, use the <b>Active Ability 1 button</b> to have injured and downed Survivors within <span class=t>24</span>m:<ul><li>Make no Grunts of Pain for <span class=t>15</span>s.</li><li>Leave no Pools of Blood for <span class=t>15</span>s.</li><li>Leave no Scratch Marks for <span class=t>15</span>s.</li></ul><br><br>You scream, then the Killer sees your Aura for <span class=t>5</span>s.",
-"i": "icons/IconPerks_comeAndGetMe.png"
+"i": "icons/IconPerks_comeAndGetMe.png",
+"o": "Rick Grimes"
 },
 {
 "n": "Conviction",
 "d": "After you finish healing <span class=t>1</span> other Survivor, while downed with at least <span class=t>25</span>% recovery, use the <b>Active Ability 1 button</b> to recover instantly.<br><br>You gain <span class=k>Broken</span>, then, after <span class=t>30</span>s, you are downed instantly.",
-"i": "icons/IconPerks_conviction.png"
+"i": "icons/IconPerks_conviction.png",
+"o": "Michonne Grimes"
 },
 {
 "n": "Corrective Action",
 "d": "When the trial starts, you earn <span class=t>3</span> Tokens, up to <span class=t>5</span>.<br><br>Whenever you hit a great basic Skill Check, earn <span class=t>1</span> Token.<br><br>Whenever another Survivor misses a basic Skill Check, spend <span class=t>1</span> Token:<ul><li>The missed Skill Check becomes a good Skill Check.</li><li>You see that Survivor's Aura for <span class=t>6</span>s.</li></ul>",
-"i": "icons/IconPerks_correctiveAction.png"
+"i": "icons/IconPerks_correctiveAction.png",
+"o": "Jonah Vasquez"
 },
 {
 "n": "Counterforce",
 "d": "When the trial starts, you earn <span class=t>1</span> Token.<br><br>Whenever you cleanse a Totem, earn <span class=t>1</span> Token, then, you see the Aura of the farthest Totem for <span class=t>14</span>s.<br><br>For each Token, you cleanse Totems <span class=t>25</span>% faster.",
-"i": "icons/IconPerks_counterforce.png"
+"i": "icons/IconPerks_counterforce.png",
+"o": "Jill Valentine"
 },
 {
 "n": "Cross-Examination",
 "d": "While in the Killer's Terror Radius and not being chased by the Killer, they leave Light Marks that last for <span class=t>10</span>s that you can see. While on the Killer's Light Marks, you gain <span class=k>Elusive</span>. This ends after <span class=t>5</span>s.",
-"i": "icons/T_UI_iconsPerks_CrossExamination.png"
+"i": "icons/T_UI_iconsPerks_CrossExamination.png",
+"o": "Shane Wiigwaas"
 },
 {
 "n": "Cut Loose",
 "d": "While chased by the Killer, whenever you medium or fast-vault:<ul><li>For up to <span class=t>6</span>s, your medium and fast vaults are silent.</li><li>During that time, whenever you medium or fast-vault, the timer is reset.</li></ul><br><br>Cooldown: <span class=t>45</span>s.",
-"i": "icons/IconPerks_cutLoose.png"
+"i": "icons/IconPerks_cutLoose.png",
+"o": "Thalita Lyra"
 },
 {
 "n": "Dance With Me",
 "d": "Whenever you fast-exit a Locker, medium-vault, or fast-vault, you leave no Scratch Marks for <span class=t>5</span>s. Cooldown: <span class=t>15</span>s.",
-"i": "icons/IconPerks_danceWithMe.png"
+"i": "icons/IconPerks_danceWithMe.png",
+"o": "Kate Denson"
 },
 {
 "n": "Dark Sense",
 "d": "When the trial starts, and after a Generator is completed, you earn <span class=t>1</span> Token, up to <span class=t>5</span>.<br><br><br>When the Killer gets within <span class=t>20</span>m of you, spend <span class=t>1</span> Token. Then, for the next <span class=t>15</span>s:<ul><li>You see the Auras of Pallets and Windows within <span class=t>32</span>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>",
-"i": "icons/IconPerks_darkSense.png"
+"i": "icons/IconPerks_darkSense.png",
+"o": null
 },
 {
 "n": "Dead Hard",
 "d": "Whenever you are unhooked, while injured and running, use the <b>Active Ability 1 button</b>:<ul><li>You gain <span class=k>Endurance</span> for <span class=t>0.5</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul>",
-"i": "icons/IconPerks_deadHard.png"
+"i": "icons/IconPerks_deadHard.png",
+"o": "David King"
 },
 {
 "n": "Deadline",
 "d": "While injured, basic Skill Checks:<ul><li>Are <span class=t>10</span>% more likely to appear.</li><li>Appear in random places.</li></ul><br><br>Whenever you miss a basic Skill Check, you lose <span class=t>50</span>% less progress.",
-"i": "icons/IconPerks_deadline.png"
+"i": "icons/IconPerks_deadline.png",
+"o": "Alan Wake"
 },
 {
 "n": "Deception",
 "d": "Whenever you attempt to fast-enter a Locker:<ul><li>You do not enter the Locker.</li><li>The Killer is alerted.</li><li>You leave no Pools of Blood for <span class=t>5</span>s.</li><li>You leave no Scratch Marks for <span class=t>5</span>s.</li></ul><br><br>Cooldown: <span class=t>15</span>s.",
-"i": "icons/IconPerks_deception.png"
+"i": "icons/IconPerks_deception.png",
+"o": "Élodie Rakoto"
 },
 {
 "n": "Decisive Strike",
 "d": "Until all Generators are completed, whenever you are unhooked, for the next <span class=t>60</span>s: when the Killer picks you up, once per trial, hit a Special Skill check:<ul><li>Stun the Killer for <span class=t>4</span>s.</li><li>Become the Obsession.</li></ul><br><br>This is disabled by conspicuous actions. At the start of the trial, you are more likely to be the Obsession.",
-"i": "icons/IconPerks_decisiveStrike.png"
+"i": "icons/IconPerks_decisiveStrike.png",
+"o": "Laurie Strode"
 },
 {
 "n": "Deja Vu",
 "d": "You see the Auras of the <span class=t>3</span> Generators closest to each other and repair them <span class=t>6</span>% faster.",
-"i": "icons/IconPerks_dejaVu.png"
+"i": "icons/IconPerks_dejaVu.png",
+"o": null
 },
 {
 "n": "Deliverance",
 "d": "Once per trial, when you safely unhook another Survivor, you can unhook yourself. When you unhook yourself this way, you gain <span class=k>Broken</span> for <span class=t>120</span>s.",
-"i": "icons/IconPerks_deliverance.png"
+"i": "icons/IconPerks_deliverance.png",
+"o": "Adam Francis"
 },
 {
 "n": "Desperate Measures",
 "d": "For each injured, downed, or hooked Survivor:<ul><li>You heal <span class=t>20</span>% faster.</li><li>You unhook <span class=t>20</span>% faster.</li></ul>",
-"i": "icons/IconPerks_desperateMeasures.png"
+"i": "icons/IconPerks_desperateMeasures.png",
+"o": "Felix Richter"
 },
 {
 "n": "Detective's Hunch",
 "d": "Whenever a Generator is completed, for <span class=t>20</span>s, within <span class=t>64</span>m of you:<ul><li>You see the Auras of Chests.</li><li>You see the Auras of Generators.</li><li>You see the Auras of Totems.</li></ul>",
-"i": "icons/IconPerks_detectivesHunch.png"
+"i": "icons/IconPerks_detectivesHunch.png",
+"o": "Detective Tapp"
 },
 {
 "n": "Distortion",
 "d": "When the trial starts, and after being chased for <span class=t>15</span>s, you earn <span class=t>1</span> Token, up to <span class=t>2</span>.<br><br>While not downed, whenever the Killer attempts to see your Aura, spend <span class=t>1</span> Token. Then, for the next <span class=t>12</span>s:<ul><li>The Killer cannot see your Aura.</li><li>You leave no Scratch Marks.</li></ul>",
-"i": "icons/IconPerks_distortion.png"
+"i": "icons/IconPerks_distortion.png",
+"o": "Jeff Johansen"
 },
 {
 "n": "Diversion",
 "d": "After hiding for <span class=t>20</span>s within the Killer's Terror Radius, while crouched and idle, use the <b>Active Ability 1 button</b> to throw a pebble <span class=t>20</span>m away:<ul><li>The Killer is alerted.</li><li>The pebble leaves Scratch Marks.</li></ul>",
-"i": "icons/IconPerks_diversion.png"
+"i": "icons/IconPerks_diversion.png",
+"o": "Adam Francis"
 },
 {
 "n": "Do No Harm",
 "d": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>",
-"i": "icons/T_UI_iconsPerks_DoNoHarm.png"
+"i": "icons/T_UI_iconsPerks_DoNoHarm.png",
+"o": "Orela Rose"
 },
 {
 "n": "Dramaturgy",
 "d": "While healthy and running, use the <b>Active Ability 1 button</b>:<ul><li>You gain <span class=t>25</span>% <span class=k>Haste</span> for <span class=t>2</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul><br><br>Then, one happens at random:<ul><li>You gain <span class=t>25</span>% <span class=k>Haste</span> for <span class=t>2</span>s.</li><li>You gain <span class=k>Exposed</span> for <span class=t>12</span>s.</li><li>You gain a random rare item with random add-ons.</li><li>You scream, but nothing happens.</li></ul><br><br>The same effect cannot happen twice in a row.",
-"i": "icons/IconPerks_dramaturgy.png"
+"i": "icons/IconPerks_dramaturgy.png",
+"o": "Nicolas Cage"
 },
 {
 "n": "Duty of Care",
 "d": "While healthy, whenever you take a protection hit, other Survivors within <span class=t>12</span>m gain <span class=t>25</span>% <span class=k>Haste</span> for <span class=t>6</span>s.",
-"i": "icons/T_UI_iconsPerks_DutyOfCare.png"
+"i": "icons/T_UI_iconsPerks_DutyOfCare.png",
+"o": "Orela Rose"
 },
 {
 "n": "Empathic Connection",
 "d": "You heal other Survivors <span class=t>40</span>% faster.<br><br>Injured Survivors see your Aura.",
-"i": "icons/IconPerks_empathicConnection.png"
+"i": "icons/IconPerks_empathicConnection.png",
+"o": "Yoichi Asakawa"
 },
 {
 "n": "Empathy",
 "d": "Within <span class=t>128</span>m, you see the Auras of injured Survivors.",
-"i": "icons/IconPerks_empathy.png"
+"i": "icons/IconPerks_empathy.png",
+"o": "Claudette Morel"
 },
 {
 "n": "Extrasensory Perception",
 "d": "After crouching for <span class=t>4</span>s:<ul><li>You see Auras in an expanding radius up to <span class=t>44</span>m.</li><li>You gain <span class=k>Elusive</span>.</li><li>You gain <span class=k>Oblivious</span>.</li></ul><br><br>When you stop crouching, or after <span class=t>11</span>s, cooldown: <span class=t>40</span>s.",
-"i": "icons/IconsPerks_ExtrasensoryPerception.png"
+"i": "icons/IconsPerks_ExtrasensoryPerception.png",
+"o": "Eleven"
 },
 {
 "n": "Exultation",
 "d": "Whenever you Pallet-stun the Killer:<ul><li>Your item rarity is upgraded to the next tier, if possible.</li><li>If the item was upgraded, it recharges <span class=t>75</span>% Charges.</li></ul><br><br>Cooldown: <span class=t>20</span>s.",
-"i": "icons/IconPerks_Exultation.png"
+"i": "icons/IconPerks_Exultation.png",
+"o": "Trevor Belmont"
 },
 {
 "n": "Eyes of Belmont",
 "d": "Whenever a Generator is completed, you see the Killer's Aura for <span class=t>3</span>s.<br><br>Whenever you see the Killer's Aura for a duration, it is <span class=t>2</span>s longer.",
-"i": "icons/IconPerks_EyesOfBelmont.png"
+"i": "icons/IconPerks_EyesOfBelmont.png",
+"o": "Trevor Belmont"
 },
 {
 "n": "Fast Track",
 "d": "Whenever you unhook another Survivor, you earn <span class=t>1</span> Token, up to <span class=t>3</span>.<br><br>While repairing, whenever you hit a great basic Skill Check, spend all Tokens. For each Token spent, the Generator gains <span class=t>5</span>% permanent progress.",
-"i": "icons/IconPerks_fastTrack.png"
+"i": "icons/IconPerks_fastTrack.png",
+"o": "Lee Yun-jin"
 },
 {
 "n": "Finesse",
 "d": "While healthy, you fast-vault <span class=t>20</span>% faster.<br><br>Whenever you fast-vault, cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_finesse.png"
+"i": "icons/IconPerks_finesse.png",
+"o": "Lara Croft"
 },
 {
 "n": "Five Moves Ahead",
 "d": "While you are in the Killer's Terror Radius or chased by the Killer:<ul><li>You see the Auras of the <span class=t>5</span> closest Pallets.</li><li>After you drop a Pallet, you start moving <span class=t>50</span>% earlier.</li><li>Whenever you drop a Pallet, cooldown: <span class=t>30</span>s.</li></ul>",
-"i": "icons/IconsPerks_FiveMovesAhead.png"
+"i": "icons/IconsPerks_FiveMovesAhead.png",
+"o": "Kwon Tae-young"
 },
 {
 "n": "Fixated",
 "d": "While walking, you gain <span class=t>20</span>% <span class=k>Haste</span>.<br><br>You see your own Scratch Marks.",
-"i": "icons/IconPerks_fixated.png"
+"i": "icons/IconPerks_fixated.png",
+"o": "Nancy Wheeler"
 },
 {
 "n": "Flashbang",
 "d": "After repairing <span class=t>40</span>% of Generators, while hiding in a Locker, use the <b>Active Ability 1 button</b> to craft a Flashbang.<br><br>When you use the Flashbang:<ul><li>Everyone nearby looking at the detonation is blinded.</li><li>The Killer is alerted.</li></ul>",
-"i": "icons/IconPerks_flashbang.png"
+"i": "icons/IconPerks_flashbang.png",
+"o": "Leon S. Kennedy"
 },
 {
 "n": "Flip-Flop",
 "d": "While downed, whenever the Killer picks you up, <span class=t>50</span>% of your recovery progress is added to your wiggle progress, up to <span class=t>50</span>%.",
-"i": "icons/IconPerks_flip-Flop.png"
+"i": "icons/IconPerks_flip-Flop.png",
+"o": "Ashley J. Williams"
 },
 {
 "n": "Flow State",
 "d": "Whenever a Generator is completed, earn <span class=t>1</span> Token, up to <span class=t>5</span>.<br><br>For each Token:<ul><li>You bless and cleanse Totems <span class=t>15</span>% faster.</li><li>You heal <span class=t>15</span>% faster.</li><li>You unhook Survivors <span class=t>15</span>% faster.</li></ul>",
-"i": "icons/IconsPerks_FlowState.png"
+"i": "icons/IconsPerks_FlowState.png",
+"o": "Kwon Tae-young"
 },
 {
 "n": "Fogwise",
 "d": "While repairing, whenever you hit a great basic Skill Check, you see the Killer's Aura for <span class=t>6</span>s.",
-"i": "icons/IconPerks_fogwise.png"
+"i": "icons/IconPerks_fogwise.png",
+"o": "Vittorio Toscano"
 },
 {
 "n": "For the People",
 "d": "While healthy and healing another Survivor without a Med-Kit, use the <b>Active Ability 1 button</b> to heal them instantly:<ul><li>You take damage.</li><li>You gain <span class=k>Broken</span> for <span class=t>60</span>s.</li><li>You become the Obsession.</li></ul><br><br>When the trial starts, you are less likely to be the Obsession.",
-"i": "icons/IconPerks_forThePeople.png"
+"i": "icons/IconPerks_forThePeople.png",
+"o": "Zarina Kassir"
 },
 {
 "n": "Friendly Competition",
 "d": "Whenever you finish repairing a Generator with at least 1 other Survivor, Survivors who finished repairing it repair <span class=t>10</span>% faster for <span class=t>90</span>s.",
-"i": "icons/IconPerks_friendlyCompetition.png"
+"i": "icons/IconPerks_friendlyCompetition.png",
+"o": "Thalita Lyra"
 },
 {
 "n": "Fruits of Your Labor",
 "d": "Whenever a Generator is completed, you earn <span class=t>1</span> Token.<br><br>Whenever you finish repairing a Generator, for each Token:<ul><li>You gain <span class=t>5</span>% <span class=k>Haste</span> for <span class=t>2</span>s.</li><li>You gain <span class=t>20</span>% healing progress.</li></ul>",
-"i": "icons/T_UI_iconsPerks_FruitsOfYourLabor.png"
+"i": "icons/T_UI_iconsPerks_FruitsOfYourLabor.png",
+"o": "Aurora Stardotter"
 },
 {
 "n": "Ghost Notes",
 "d": "While you have <span class=k>Exhausted</span>, your Scratch Marks disappear <span class=t>50</span>% faster.<br><br>You lose <span class=k>Exhausted</span> <span class=t>10</span>% faster.",
-"i": "icons/IconPerks_GhostNotes.png"
+"i": "icons/IconPerks_GhostNotes.png",
+"o": "Vee Boonyasak"
 },
 {
 "n": "Hardened",
 "d": "When you have blessed or cleansed a Totem and unlocked a Chest, whenever you would scream, you see the Killer's Aura for <span class=t>5</span>s instead.",
-"i": "icons/IconPerks_hardened.png"
+"i": "icons/IconPerks_hardened.png",
+"o": "Lara Croft"
 },
 {
 "n": "Head On",
 "d": "After hiding in a Locker for <span class=t>3</span>s, fast-exit to stun the Killer for <span class=t>3</span>s if they are within <span class=t>2.5</span>m, then gain <span class=k>Exhausted</span> for <span class=t>40</span>s.",
-"i": "icons/IconPerks_headOn.png"
+"i": "icons/IconPerks_headOn.png",
+"o": "Jane Romero"
 },
 {
 "n": "Hope",
 "d": "When all Generators are completed, you gain <span class=t>5</span>% <span class=k>Haste</span>.",
-"i": "icons/IconPerks_hope.png"
+"i": "icons/IconPerks_hope.png",
+"o": null
 },
 {
 "n": "Hyperfocus",
 "d": "Whenever you hit a great basic Skill Check, you earn <span class=t>1</span> Token, up to <span class=t>6</span>.<br><br>For each Token, basic Skill Checks:<ul><li>Appear <span class=t>4</span>% more often.</li><li>Spin <span class=t>4</span>% faster.</li><li>Whenever you hit a great, give <span class=t>30</span>% more progress.</li></ul><br><br>Whenever you miss a basic Skill Check, hit a good Skill Check, or stop healing or repairing, lose all Tokens.",
-"i": "icons/IconPerks_hyperfocus.png"
+"i": "icons/IconPerks_hyperfocus.png",
+"o": "Rebecca Chambers"
 },
 {
 "n": "Inner Focus",
 "d": "Whenever the Killer damages another Survivor, you see the Killer's Aura for <span class=t>10</span>s.<br><br>You see other Survivors' Scratch Marks.",
-"i": "icons/IconPerks_innerFocus.png"
+"i": "icons/IconPerks_innerFocus.png",
+"o": "Haddie Kaur"
 },
 {
 "n": "Inner Strength",
 "d": "Whenever you cleanse a Totem, while injured and not <span class=k>Broken</span>, after hiding in a Locker for <span class=t>8</span>s, you become healthy instantly.",
-"i": "icons/IconPerks_innerStrength.png"
+"i": "icons/IconPerks_innerStrength.png",
+"o": "Nancy Wheeler"
 },
 {
 "n": "Invocation: Treacherous Crows",
 "d": "While in the Basement next to the circle, use the <b>Active Ability 2 button</b> to invoke. While invoking, other Survivors see your Aura and can join your Invocation.<br><br>When the Invocation is completed:<ul><li>Whenever the Killer scares a Crow while a Survivor is in their Terror Radius, all Survivors see the Killer's Aura for <span class=t>2</span>s.</li><li>You become injured.</li><li>You gain <span class=k>Broken</span>.</li></ul><br><br>Each Invocation can only be completed once per trial.",
-"i": "icons/IconPerks_invocationTreacherousCrows.png"
+"i": "icons/IconPerks_invocationTreacherousCrows.png",
+"o": "Taurie Cain"
 },
 {
 "n": "Invocation: Weaving Spiders",
 "d": "While in the Basement next to the circle, use the <b>Active Ability 1 button</b> to invoke. While invoking, other Survivors see your Aura and can join your Invocation.<br><br>When the Invocation is completed:<ul><li>All Generators gain <span class=t>10</span> permanent charges.</li><li>You become injured.</li><li>You gain <span class=k>Broken</span>.</li></ul><br><br>Each Invocation can only be completed once per trial.",
-"i": "icons/IconPerks_invocationWeavingSpiders.png"
+"i": "icons/IconPerks_invocationWeavingSpiders.png",
+"o": "Sable Ward"
 },
 {
 "n": "Iron Will",
 "d": "While injured and not <span class=k>Exhausted</span>, your Grunts of Pain are <span class=t>100</span>% quieter.",
-"i": "icons/IconPerks_ironWill.png"
+"i": "icons/IconPerks_ironWill.png",
+"o": "Jake Park"
 },
 {
 "n": "Kindred",
 "d": "While you are hooked, all Survivors see each others' Auras. While the Killer is within <span class=t>16</span>m, all Survivors sees the Killer's Aura.<br><br>While another Survivor is hooked, you see the Auras of other Survivors. While the Killer is within <span class=t>16</span>m of the hooked Survivor, you see the Killer's Aura.",
-"i": "icons/IconPerks_kindred.png"
+"i": "icons/IconPerks_kindred.png",
+"o": null
 },
 {
 "n": "Last Stand",
 "d": "After hiding for <span class=t>90</span>s within the Killer's Terror Radius, when you fast-vault, once per trial, stun the Killer for <span class=t>3</span>s if they are within <span class=t>2.5</span>m.",
-"i": "icons/IconPerks_lastStand.png"
+"i": "icons/IconPerks_lastStand.png",
+"o": "Michonne Grimes"
 },
 {
 "n": "Leader",
 "d": "Within <span class=t>10</span>m of you, other Survivors:<ul><li>Cleanse Totems <span class=t>30</span>% faster.</li><li>Heal <span class=t>30</span>% faster.</li><li>Open Exit Gates <span class=t>30</span>% faster.</li><li>Sabotage Hooks <span class=t>30</span>% faster.</li><li>Unhook Survivors <span class=t>30</span>% faster.</li><li>Unlock Chests <span class=t>30</span>% faster.</li></ul><br><br>After they leave your range, this ends after <span class=t>20</span>s.",
-"i": "icons/IconPerks_leader.png"
+"i": "icons/IconPerks_leader.png",
+"o": "Dwight Fairfield"
 },
 {
 "n": "Left Behind",
 "d": "When all other Survivors are dead, while within <span class=t>32</span>m of the Hatch, you see its Aura.",
-"i": "icons/IconPerks_leftBehind.png"
+"i": "icons/IconPerks_leftBehind.png",
+"o": "William \"Bill\" Overbeck"
 },
 {
 "n": "Lend a Hand",
 "d": "Whenever you bless or cleanse <span class=t>1</span> Totem, while healing another Survivor and only once per Survivor, use the <b>Active Ability 2 button</b> to give them <span class=t>4</span> permanent healing charges.",
-"i": "icons/T_UI_iconsPerks_LendaHand.png"
+"i": "icons/T_UI_iconsPerks_LendaHand.png",
+"o": "Shane Wiigwaas"
 },
 {
 "n": "Light-footed",
 "d": "While healthy and running, your footsteps are silent to the Killer.<br><br>Whenever you do a fast-action, cooldown: <span class=t>10</span>s.",
-"i": "icons/IconPerks_light-Footed.png"
+"i": "icons/IconPerks_light-Footed.png",
+"o": "Ellen Ripley"
 },
 {
 "n": "Lightweight",
 "d": "Your Scratch Marks disappear <span class=t>5</span>s faster and appear more spread out.",
-"i": "icons/IconPerks_lightweight.png"
+"i": "icons/IconPerks_lightweight.png",
+"o": null
 },
 {
 "n": "Lithe",
 "d": "Whenever you medium or fast-vault:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>3</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul>",
-"i": "icons/IconPerks_lithe.png"
+"i": "icons/IconPerks_lithe.png",
+"o": "Feng Min"
 },
 {
 "n": "Low Profile",
 "d": "When all other Survivors are downed or hooked, for <span class=t>90</span>s:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul>",
-"i": "icons/IconPerks_lowProfile.png"
+"i": "icons/IconPerks_lowProfile.png",
+"o": "Ada Wong"
 },
 {
 "n": "Lucky Break",
 "d": "While injured, for up to <span class=t>60</span>s:<ul><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul><br><br>For each second spent healing another Survivor, recharge the duration by <span class=t>1</span>s.",
-"i": "icons/IconPerks_luckyBreak.png"
+"i": "icons/IconPerks_luckyBreak.png",
+"o": "Yui Kimura"
 },
 {
 "n": "Lucky Star",
 "d": "While hiding in a Locker, you make no Grunts of Pain.<br><br>Whenever you exit a Locker, for <span class=t>30</span>s:<ul><li>You see the Aura of the closest Generator.</li><li>You see the Auras of other Survivors.</li><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li></ul><br><br>Cooldown: <span class=t>25</span>s.",
-"i": "icons/IconPerks_luckyStar.png"
+"i": "icons/IconPerks_luckyStar.png",
+"o": "Ellen Ripley"
 },
 {
 "n": "Made for This",
 "d": "While injured, whenever you finish healing another Survivor, you gain <span class=k>Endurance</span> for <span class=t>10</span>s.<br><br>While you are running and have <span class=k>Deep Wound</span>, you gain <span class=t>3</span>% <span class=k>Haste</span>.",
-"i": "icons/IconPerks_madeForThis.png"
+"i": "icons/IconPerks_madeForThis.png",
+"o": "Gabriel Soma"
 },
 {
 "n": "Mettle of Man",
 "d": "After taking <span class=t>3</span> protection hits, while injured and until you go down, the next time you would be downed by the Killer, take no damage instead.<br><br>When you become healthy, while you are at least <span class=t>16</span>m from the Killer, they see your Aura.<br><br>When the trial starts, you are more likely to be the Obsession.",
-"i": "icons/IconPerks_mettleOfMan.png"
+"i": "icons/IconPerks_mettleOfMan.png",
+"o": "Ashley J. Williams"
 },
 {
 "n": "Mirrored Illusion",
 "d": "After repairing <span class=t>20</span>% of Generators, while next to a Chest, Exit Gate Switch, Generator, or Totem, use the <b>Active Ability 2 button</b> to create a static illusion for <span class=t>60</span>s.",
-"i": "icons/IconPerks_mirroredIllusion.png"
+"i": "icons/IconPerks_mirroredIllusion.png",
+"o": "Aestri Yazar"
 },
 {
 "n": "Moment of Glory",
 "d": "After you rummage or unlock <span class=t>1</span> Chest, while not <span class=k>Broken</span>, when you become injured, gain <span class=k>Broken</span>.<br><br>After <span class=t>60</span>s, if you are not downed, you are instantly healed.",
-"i": "icons/IconPerks_MomentOfGlory.png"
+"i": "icons/IconPerks_MomentOfGlory.png",
+"o": "Trevor Belmont"
 },
 {
 "n": "No Mither",
 "d": "When the trial starts, you become injured, then:<ul><li>You gain <span class=k>Broken</span>.</li><li>Your Grunts of Pain are <span class=t>100</span>% quieter.</li><li>You leave no Pools of Blood.</li><li>You recover <span class=t>25</span>% faster.</li><li>You can fully recover.</li></ul>",
-"i": "icons/IconPerks_noMither.png"
+"i": "icons/IconPerks_noMither.png",
+"o": "David King"
 },
 {
 "n": "No One Left Behind",
 "d": "When all Generators are completed:<ul><li>You heal other Survivors <span class=t>100</span>% faster.</li><li>You unhook other Survivors <span class=t>100</span>% faster.</li><li>Whenever you unhook a Survivor, they gain <span class=t>10</span>% more <span class=k>Haste</span>.</li><li>You see the Auras of other Survivors.</li></ul>",
-"i": "icons/IconPerks_noOneLeftBehind.png"
+"i": "icons/IconPerks_noOneLeftBehind.png",
+"o": null
 },
 {
 "n": "Object of Obsession",
 "d": "While you are the Obsession, every <span class=t>30</span>s, the Killer sees your Aura for <span class=t>4</span>s.<br><br>While the Killer sees your Aura:<ul><li>You see their Aura.</li><li>You bless and cleanse Totems <span class=t>10</span>% faster.</li><li>You heal <span class=t>10</span>% faster.</li><li>You repair <span class=t>10</span>% faster.</li></ul><br><br>When the trial starts, you are more likely to be the Obsession.",
-"i": "icons/IconPerks_objectOfObsession.png"
+"i": "icons/IconPerks_objectOfObsession.png",
+"o": "Laurie Strode"
 },
 {
 "n": "Off the Record",
 "d": "Until all Generators are completed, whenever you are unhooked, for the next <span class=t>40</span>s:<ul><li>You gain <span class=k>Endurance</span>.</li><li>Your Grunts of Pain are <span class=t>100</span>% quieter.</li><li>The Killer cannot see your Aura.</li></ul>",
-"i": "icons/IconPerks_offTheRecord.png"
+"i": "icons/IconPerks_offTheRecord.png",
+"o": "Zarina Kassir"
 },
 {
 "n": "ONE-TWO-THREE-FOUR!",
 "d": "While idle, use the <b>Active Ability 2 button</b> to perform, empowering all Survivors within <span class=t>16</span>m for up to <span class=t>15</span>s. While you are performing, other Survivors will see your Aura. You get special Skill Checks during that time: while healing or repairing, basic Skill Checks are <span class=t>20</span>% more likely to appear.<br><br>If you complete the performance, the effect ends after <span class=t>90</span>s. Cooldown: <span class=t>90</span>s.",
-"i": "icons/IconPerks_OneTwoThreeFour.png"
+"i": "icons/IconPerks_OneTwoThreeFour.png",
+"o": "Vee Boonyasak"
 },
 {
 "n": "Open-Handed",
 "d": "All Survivors see Auras that have a range from <span class=t>16</span>m farther.",
-"i": "icons/IconPerks_open-Handed.png"
+"i": "icons/IconPerks_open-Handed.png",
+"o": "Ace Visconti"
 },
 {
 "n": "Overcome",
 "d": "Whenever you take damage:<ul><li>You retain your speed boost for <span class=t>2</span>s longer.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul>",
-"i": "icons/IconPerks_overcome.png"
+"i": "icons/IconPerks_overcome.png",
+"o": "Jonah Vasquez"
 },
 {
 "n": "Overzealous",
 "d": "Whenever you bless or cleanse a Totem, until you take damage, you repair <span class=t>10</span>% faster. If that Totem was a Hex Totem, the effect is doubled.",
-"i": "icons/IconPerks_overzealous.png"
+"i": "icons/IconPerks_overzealous.png",
+"o": "Haddie Kaur"
 },
 {
 "n": "Parental Guidance",
 "d": "Whenever you stun the Killer, for <span class=t>7</span>s:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul>",
-"i": "icons/IconPerks_parentalGuidance.png"
+"i": "icons/IconPerks_parentalGuidance.png",
+"o": "Yoichi Asakawa"
 },
 {
 "n": "Pharmacy",
 "d": "Whenever you unlock a Chest, it will contain a rare Med-Kit.<br><br>You unlock and rummage Chests <span class=t>125</span>% faster.<br><br>You can rummage each Chest 1 time.<br><br><br>The range at which the Killer hears you unlocking Chests is <span class=t>12</span>m shorter.",
-"i": "icons/IconPerks_pharmacy.png"
+"i": "icons/IconPerks_pharmacy.png",
+"o": "Quentin Smith"
 },
 {
 "n": "Plot Twist",
 "d": "While injured, crouched and idle, use the <b>Active Ability 2 button</b> to be downed silently.<br><br>While downed this way, once per trial:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You recover <span class=t>25</span>% faster.</li><li>You can fully recover.</li></ul><br><br>Whenever you recover this way:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>4</span>s.</li><li>You are healed instantly.</li></ul><br><br>When all Generators are completed, you can use this ability once again.",
-"i": "icons/IconPerks_plotTwist.png"
+"i": "icons/IconPerks_plotTwist.png",
+"o": "Nicolas Cage"
 },
 {
 "n": "Plunderer's Instinct",
 "d": "You see the Aura of Chests and items.<br><br><br>You unlock Chests <span class=t>200</span>% faster.<br><br>Whenever you unlock a Chest you are <span class=t>50</span>% more likely to find an Item of higher rarity.",
-"i": "icons/IconPerks_plunderersInstinct.png"
+"i": "icons/IconPerks_plunderersInstinct.png",
+"o": null
 },
 {
 "n": "Poised",
 "d": "The first time you start repairing each Generator, you see the Killer's Aura for <span class=t>8</span>s.<br><br><br>Whenever a Generator is completed, you leave no Scratch Marks for <span class=t>30</span>s.",
-"i": "icons/IconPerks_poised.png"
+"i": "icons/IconPerks_poised.png",
+"o": "Jane Romero"
 },
 {
 "n": "Potential Energy",
 "d": "While repairing, use the <b>Active Ability 2 button</b> to earn Tokens instead of progress, up to <span class=t>20</span> Tokens.<br><br>While you have at least <span class=t>1</span> Token, the <b>Active Ability 2 button</b> to spend all Tokens and gain <span class=t>1</span>% progress for each Token spent.<br><br>Whenever you take damage, lose all Tokens.",
-"i": "icons/IconPerks_potentialEnergy.png"
+"i": "icons/IconPerks_potentialEnergy.png",
+"o": "Vittorio Toscano"
 },
 {
 "n": "Power Struggle",
 "d": "While carried by the Killer, while you have at least <span class=t>15</span>% wiggle and next to an Upright Pallet, you can drop it to stun the Killer.<br><br>While downed, you see the Auras of Upright Pallets.",
-"i": "icons/IconPerks_powerStruggle.png"
+"i": "icons/IconPerks_powerStruggle.png",
+"o": "Élodie Rakoto"
 },
 {
 "n": "Premonition",
 "d": "While not chased by the Killer, whenever you look in the Killer’s direction within <span class=t>32</span>m:<ul><li>You are notified.</li><li>You see the Killer's Aura for <span class=t>3</span>s.</li></ul><br><br><br>Cooldown: <span class=t>45</span>s.",
-"i": "icons/IconPerks_premonition.png"
+"i": "icons/IconPerks_premonition.png",
+"o": null
 },
 {
 "n": "Prove Thyself",
 "d": "For each other Survivor within <span class=t>4</span>m of you, all Survivors repair <span class=t>10</span>% faster.",
-"i": "icons/IconPerks_proveThyself.png"
+"i": "icons/IconPerks_proveThyself.png",
+"o": "Dwight Fairfield"
 },
 {
 "n": "Quick & Quiet",
 "d": "You hide in Lockers and vault silently. The Killer is not alerted. Cooldown: <span class=t>15</span>s.",
-"i": "icons/IconPerks_quickAndQuiet.png"
+"i": "icons/IconPerks_quickAndQuiet.png",
+"o": "Meg Thomas"
 },
 {
 "n": "Quick Gambit",
 "d": "While chased by the Killer:<ul><li>You see the Auras of other Survivors.</li><li>Other Survivors repair <span class=t>5</span>% faster.</li></ul><br><br>Whenever you take damage, cooldown: <span class=t>40</span>s.",
-"i": "icons/IconPerks_quickGambit.png"
+"i": "icons/IconPerks_quickGambit.png",
+"o": "Vittorio Toscano"
 },
 {
 "n": "Rapid Response",
 "d": "Whenever you fast-exit a Locker, you gain <span class=k>Exhausted</span> for <span class=t>20</span>s.<br><br>Whenever you gain <span class=k>Exhausted</span>, you see the Killer's Aura for <span class=t>2</span>s.",
-"i": "icons/T_UI_iconsPerks_RapidResponse.png"
+"i": "icons/T_UI_iconsPerks_RapidResponse.png",
+"o": "Orela Rose"
 },
 {
 "n": "Reactive Healing",
 "d": "While injured, whenever another Survivor within <span class=t>32</span>m of you takes damage, you gain <span class=t>50</span>% missing healing progress.",
-"i": "icons/IconPerks_reactiveHealing.png"
+"i": "icons/IconPerks_reactiveHealing.png",
+"o": "Ada Wong"
 },
 {
 "n": "Reassurance",
 "d": "Once per Hook State, while within <span class=t>6</span>m of a hooked Survivor, use the <b>Active Ability 2 button</b> to stop the sacrifice progress for <span class=t>30</span>s.",
-"i": "icons/IconPerks_reassurance.png"
+"i": "icons/IconPerks_reassurance.png",
+"o": "Rebecca Chambers"
 },
 {
 "n": "Red Herring",
 "d": "After you repair a Generator for at least <span class=t>1</span>s, you see its Aura.<br><br>When you hide in a Locker, the Killer is alerted to the Generator. Cooldown: <span class=t>15</span>s.",
-"i": "icons/IconPerks_redHerring.png"
+"i": "icons/IconPerks_redHerring.png",
+"o": "Zarina Kassir"
 },
 {
 "n": "Repressed Alliance ",
 "d": "After repairing Generators for <span class=t>30</span>s, while repairing a Generator alone, use the <b>Active Ability 1 button</b> to block that generator for <span class=t>15</span>s.",
-"i": "icons/IconPerks_repressedAlliance.png"
+"i": "icons/IconPerks_repressedAlliance.png",
+"o": "Cheryl Mason"
 },
 {
 "n": "Residual Manifest",
 "d": "Whenever you blind the Killer, they gain <span class=k>Blindness</span> for <span class=t>30</span>s.<br><br>You can rummage Chests <span class=t>1</span> time. The first time you rummage a Chest, it will contain an uncommon Flashlight.",
-"i": "icons/IconPerks_residualManifest.png"
+"i": "icons/IconPerks_residualManifest.png",
+"o": "Haddie Kaur"
 },
 {
 "n": "Resilience",
 "d": "While injured:<ul><li>You bless and cleanse Totems <span class=t>9</span>% faster.</li><li>You heal <span class=t>9</span>% faster.</li><li>You open Exit Gates <span class=t>9</span>% faster.</li><li>You repair <span class=t>9</span>% faster.</li><li>You sabotage Hooks <span class=t>9</span>% faster.</li><li>You unhook Survivors <span class=t>9</span>% faster.</li><li>You unlock chests <span class=t>9</span>% faster.</li><li>You vault <span class=t>9</span>% faster.</li></ul>",
-"i": "icons/IconPerks_resilience.png"
+"i": "icons/IconPerks_resilience.png",
+"o": null
 },
 {
 "n": "Resurgence",
 "d": "Whenever you are unhooked, you gain <span class=t>70</span>% healing progress.",
-"i": "icons/IconPerks_resurgence.png"
+"i": "icons/IconPerks_resurgence.png",
+"o": "Jill Valentine"
 },
 {
 "n": "Road Life",
 "d": "While injured and repairing a Generator:<li>Whenever you hit a great basic Skill Check, you earn <span class=t>1</span> Token.</li><li>Whenever you miss a basic Skill Check, you lose <span class=t>1</span> token.</li><br><br>When you have <span class=t>4</span> Tokens, you can heal yourself. Spend all Tokens to heal yourself <span class=t>10</span>% faster. When you stop healing, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_RoadLife.png"
+"i": "icons/IconPerks_RoadLife.png",
+"o": "Vee Boonyasak"
 },
 {
 "n": "Rookie Spirit",
 "d": "After you hit <span class=t>3</span> basic repair Skill Checks, while a Generator is regressing, you see its Aura.",
-"i": "icons/IconPerks_rookieSpirit.png"
+"i": "icons/IconPerks_rookieSpirit.png",
+"o": "Leon S. Kennedy"
 },
 {
 "n": "Saboteur",
 "d": "Within <span class=t>56</span>m of where another Survivor was picked-up by the Killer and is being carried, you see the Auras of Hooks and Scourge Hooks.<br><br>You can sabotage Hooks. Cooldown: <span class=t>60</span>s.",
-"i": "icons/IconPerks_saboteur.png"
+"i": "icons/IconPerks_saboteur.png",
+"o": "Jake Park"
 },
 {
 "n": "Salvation's Cry",
 "d": "Whenever the Killer starts chasing you:<ul><li>You see the Auras of other Survivors for <span class=t>3</span>s.</li><li>Survivors not being chased see your Aura for <span class=t>5</span>s.</li><li>Survivors not being chased see the Killer's Aura for <span class=t>5</span>s.</li></ul>",
-"i": "icons/T_UI_iconsPerks_SalvationsCry.png"
+"i": "icons/T_UI_iconsPerks_SalvationsCry.png",
+"o": "Aurora Stardotter"
 },
 {
 "n": "Scavenger",
 "d": "While repairing and while your Toolbox is empty, whenever you hit a great basic Skill Check, you earn <span class=t>1</span> Token.<br><br>When you have <span class=t>5</span> Tokens, spend them all:<ul><li>Your Toolbox is recharged instantly.</li><li>You repair <span class=t>50</span>% slower for <span class=t>30</span>s.</li></ul><br><br>You can rummage Chests <span class=t>1</span> time. The first time you rummage a Chest, it will contain an uncommon Toolbox.",
-"i": "icons/IconPerks_scavenger.png"
+"i": "icons/IconPerks_scavenger.png",
+"o": "Gabriel Soma"
 },
 {
 "n": "Scene Partner",
 "d": "While you are within the Killer's Terror Radius, whenever you look at them:<ul><li>Scream, then see the Killer's Aura for <span class=t>6</span>s.</li><li>There is a <span class=t>50</span>% chance you will scream again. If you do, you see the Killer's Aura for <span class=t>2</span>s more.</li></ul><br><br>Cooldown: <span class=t>40</span>s.",
-"i": "icons/IconPerks_scenePartner.png"
+"i": "icons/IconPerks_scenePartner.png",
+"o": "Nicolas Cage"
 },
 {
 "n": "Second Wind",
 "d": "After you heal <span class=t>1</span> Survivor, while not <span class=k>Broken</span>, when you are unhooked, you gain <span class=k>Broken</span>.<br><br>After <span class=t>20</span>s, if you are not downed, you are instantly healed.",
-"i": "icons/IconPerks_secondWind.png"
+"i": "icons/IconPerks_secondWind.png",
+"o": "Steve Harrington"
 },
 {
 "n": "Self-Care",
 "d": "You can heal yourself, but <span class=t>65</span>% slower.",
-"i": "icons/IconPerks_self-Care.png"
+"i": "icons/IconPerks_self-Care.png",
+"o": "Claudette Morel"
 },
 {
 "n": "Self-Preservation",
 "d": "Whenever another Survivor is hooked, you gain <span class=k>Elusive</span> for <span class=t>15</span>s.",
-"i": "icons/IconPerks_self-Preservation.png"
+"i": "icons/IconPerks_self-Preservation.png",
+"o": "Lee Yun-jin"
 },
 {
 "n": "Shared Trauma",
 "d": "Whenever you take a protection hit, all Survivors within <span class=t>12</span>m recover from <span class=k>Exhausted</span> while running for <span class=t>40</span>s.<br><br>Within <span class=t>32</span>m, you see the Auras of <span class=k>Exhausted</span> Survivors.",
-"i": "icons/T_UI_iconsPerks_SharedTrauma.png"
+"i": "icons/T_UI_iconsPerks_SharedTrauma.png",
+"o": "Sienna Shaw"
 },
 {
 "n": "Shoulder the Burden",
 "d": "Once per trial, if you have less than <span class=t>2</span> Hook States while you are next to a hooked Survivor, use the <b>Active Ability 2 button</b> to unhook them:<ul><li>They lose 1 Hook State.</li><li>You gain 1 Hook State.</li><li>You scream.</li><li>You become Injured.</li><li>You gain <span class=k>Broken</span> for <span class=t>120</span>s.</li></ul>",
-"i": "icons/IconPerks_shoulderTheBurden.png"
+"i": "icons/IconPerks_shoulderTheBurden.png",
+"o": "Taurie Cain"
 },
 {
 "n": "Slippery Meat",
 "d": "Other Survivors unhook you <span class=t>75</span>% faster.<br><br><br>Whenever you are unhooked, you gain <span class=t>7</span>% more Haste.",
-"i": "icons/IconPerks_slipperyMeat.png"
+"i": "icons/IconPerks_slipperyMeat.png",
+"o": null
 },
 {
 "n": "Small Game",
 "d": "Within <span class=t>12</span>m of a Totem, you see its Aura.",
-"i": "icons/IconPerks_smallGame.png"
+"i": "icons/IconPerks_smallGame.png",
+"o": null
 },
 {
 "n": "Smash Hit",
 "d": "Whenever you Pallet-stun the Killer:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>4</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>20</span>s.</li></ul>",
-"i": "icons/IconPerks_smashHit.png"
+"i": "icons/IconPerks_smashHit.png",
+"o": "Lee Yun-jin"
 },
 {
 "n": "Sole Survivor",
 "d": "Whenever you are hooked or complete a Generator, you earn <span class=t>1</span> Token, up to <span class=t>6</span>.<br><br>For each Token, other Survivors open Exit Gates <span class=t>10</span>% faster.<br><br>When you are the last Survivor, if you have at least <span class=t>3</span> Tokens:<ul><li>You can unlock the Hatch.</li><li>For each Token, the Killer cannot see your Aura for <span class=t>10</span>s.</li></ul>",
-"i": "icons/IconPerks_soleSurvivor.png"
+"i": "icons/IconPerks_soleSurvivor.png",
+"o": "Laurie Strode"
 },
 {
 "n": "Solidarity",
 "d": "While injured and healing another Survivor, you also gain healing progress at <span class=t>75</span>% speed.",
-"i": "icons/IconPerks_solidarity.png"
+"i": "icons/IconPerks_solidarity.png",
+"o": "Jane Romero"
 },
 {
 "n": "Soul Guard",
 "d": "While hexed, you can fully recover.<br><br>Whenever you fully recover, you gain <span class=k>Endurance</span> for <span class=t>8</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_soulGuard.png"
+"i": "icons/IconPerks_soulGuard.png",
+"o": "Cheryl Mason"
 },
 {
 "n": "Specialist",
 "d": "Whenever you rummage or unlock a Chest, you earn <span class=t>1</span> Token, up to <span class=t>6</span>.<br><br>While repairing a Generator, whenever you hit a great basic Skill Check, spend all Tokens. For each Token spent, the Generator gains <span class=t>4</span>% permanent progress.",
-"i": "icons/IconPerks_specialist.png"
+"i": "icons/IconPerks_specialist.png",
+"o": "Lara Croft"
 },
 {
 "n": "Spine Chill",
 "d": "Whenever the Killer looks at you within <span class=t>40</span>m:<ul><li>You are notified.</li><li>You cannot scream for <span class=t>12</span>s.</li><li>You vault <span class=t>10</span>% faster for <span class=t>12</span>s.</li></ul><br><br>Cooldown: <span class=t>30</span>s",
-"i": "icons/IconPerks_spineChill.png"
+"i": "icons/IconPerks_spineChill.png",
+"o": null
 },
 {
 "n": "Sprint Burst",
 "d": "Whenever you start running:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span> for <span class=t>2</span>s.</li><li>You gain <span class=k>Exhausted</span> for <span class=t>40</span>s.</li></ul>",
-"i": "icons/IconPerks_sprintBurst.png"
+"i": "icons/IconPerks_sprintBurst.png",
+"o": "Meg Thomas"
 },
 {
 "n": "Stake Out",
 "d": "After hiding for <span class=t>15</span>s within <span class=t>24</span>m of the Killer, while in their Terror Radius, you earn <span class=t>1</span> Token, up to <span class=t>4</span>.<br><br>While you have at least <span class=t>1</span> Token, basic Skill Checks are replaced by special Skill Checks. Special Skill Checks grant +<span class=t>4</span>% more progress.<br><br><br>Whenever you hit or miss a special Skill Check, spend <span class=t>1</span> Token.",
-"i": "icons/IconPerks_stakeOut.png"
+"i": "icons/IconPerks_stakeOut.png",
+"o": "Detective Tapp"
 },
 {
 "n": "Still Sight",
 "d": "After being idle for <span class=t>2</span>s, within <span class=t>24</span>m, until you start moving:<ul><li>You see the Killer's Aura.</li><li>You see the Auras of Chests.</li><li>You see the Auras of Generators.</li></ul>",
-"i": "icons/IconPerks_stillSight.png"
+"i": "icons/IconPerks_stillSight.png",
+"o": "Aestri Yazar"
 },
 {
 "n": "Streetwise",
 "d": "The first time you deplete an item's Charges, you see the Killer's Aura for <span class=t>8</span>s.<br><br>Whenever you loot an item from a Chest, it has <span class=t>80</span>% more Charges.",
-"i": "icons/IconPerks_streetwise.png"
+"i": "icons/IconPerks_streetwise.png",
+"o": "Nea Karlsson"
 },
 {
 "n": "Strength in Shadows",
 "d": "While in the Basement:<ul><li>You can heal yourself, but <span class=t>30</span>% slower.</li><li>Whenever you finish healing, you see the Killer's Aura for <span class=t>10</span>s.</li></ul>",
-"i": "icons/IconPerks_strengthInShadows.png"
+"i": "icons/IconPerks_strengthInShadows.png",
+"o": "Sable Ward"
 },
 {
 "n": "Teamwork: Collective Stealth",
 "d": "Whenever another Survivor finishes healing you, while within <span class=t>16</span>m of each other, you both leave no Scratch Marks. When either of you leaves the range, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_teamworkCollectiveStealth.png"
+"i": "icons/IconPerks_teamworkCollectiveStealth.png",
+"o": "Renato Lyra"
 },
 {
 "n": "Teamwork: Full Circuit",
 "d": "For each other Survivor repairing a Generator with you, good basic Skill Check zones are <span class=t>25</span>% bigger.<br><br>While repairing with at least 1 other Survivor, you repair <span class=t>5</span>% faster.",
-"i": "icons/IconsPerks_TeamworkFullCircuit.png"
+"i": "icons/IconsPerks_TeamworkFullCircuit.png",
+"o": "Dustin Henderson"
 },
 {
 "n": "Teamwork: Power of Two",
 "d": "Whenever you finish healing another Survivor, while you stay within <span class=t>16</span>m of each other, you both gain <span class=t>5</span>% <span class=k>Haste</span>. When either of you leaves the range, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_teamworkPowerOfTwo.png"
+"i": "icons/IconPerks_teamworkPowerOfTwo.png",
+"o": "Thalita Lyra"
 },
 {
 "n": "Teamwork: Soft-Spoken",
 "d": "For each other Survivor repairing a Generator with you, the range of Generator repair noises is <span class=t>25</span>% smaller.<br><br>While repairing with at least 1 other Survivor, you repair <span class=t>5</span>% faster.",
-"i": "icons/IconsPerks_TeamworkSoftSpoken.png"
+"i": "icons/IconsPerks_TeamworkSoftSpoken.png",
+"o": "Eleven"
 },
 {
 "n": "Teamwork: Throw Down",
 "d": "Whenever you blind or Pallet-stun the Killer, for <span class=t>10</span>s, other injured Survivors within <span class=t>24</span>m:<ul><li>Gain <span class=k>Endurance</span>.</li><li>See the Killer's Aura.</li></ul>",
-"i": "icons/IconPerks_teamworkThrowDown.png"
+"i": "icons/IconPerks_teamworkThrowDown.png",
+"o": "Michonne Grimes"
 },
 {
 "n": "Teamwork: Toughen Up",
 "d": "While injured, whenever another Survivor within <span class=t>24</span>m of you blinds or Pallet-stuns the Killer, for <span class=t>30</span>s:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul>",
-"i": "icons/IconPerks_teamworkToughenUp.png"
+"i": "icons/IconPerks_teamworkToughenUp.png",
+"o": "Rick Grimes"
 },
 {
 "n": "Technician",
 "d": "While repairing a Generator:<ul><li>The range of Generator repair noises is <span class=t>16</span>m shorter.</li><li>Whenever you miss a basic Skill Check, the Generator does not explode, but loses <span class=t>2</span>% more progress.</li></ul>",
-"i": "icons/IconPerks_technician.png"
+"i": "icons/IconPerks_technician.png",
+"o": "Feng Min"
 },
 {
 "n": "Tenacity",
 "d": "While downed:<ul><li>You gain <span class=t>50</span>% <span class=k>Haste</span>.</li><li>You can crawl and recover at the same time.</li><li>Your Grunts of Pain are <span class=t>75</span>% quieter.</li><li>The Killer cannot see your Aura.</li></ul>",
-"i": "icons/IconPerks_tenacity.png"
+"i": "icons/IconPerks_tenacity.png",
+"o": "Detective Tapp"
 },
 {
 "n": "This Is Not Happening",
 "d": "Good basic Skill Check zones are <span class=t>200</span>% bigger.",
-"i": "icons/IconPerks_thisIsNotHappening.png"
+"i": "icons/IconPerks_thisIsNotHappening.png",
+"o": null
 },
 {
 "n": "Troubleshooter",
 "d": "While chased by the Killer:<ul><li>You see the Aura of the Generator with the most progress.</li><li>Whenever you drop a Pallet, you see the Killer's Aura for <span class=t>6</span>s.</li></ul><br><br>When the Killer stops chasing you, this ends after <span class=t>10</span>s.",
-"i": "icons/IconPerks_troubleshooter.png"
+"i": "icons/IconPerks_troubleshooter.png",
+"o": "Gabriel Soma"
 },
 {
 "n": "Unbreakable",
 "d": "Once per trial, while downed by the Killer, you can fully recover.<br><br>While downed, you recover <span class=t>35</span>% faster.",
-"i": "icons/IconPerks_unbreakable.png"
+"i": "icons/IconPerks_unbreakable.png",
+"o": "William \"Bill\" Overbeck"
 },
 {
 "n": "Up the Ante",
 "d": "For each other Survivor alive, all Survivors are <span class=t>3</span>% luckier.<br><br>All Survivors can attempt to unhook themselves.",
-"i": "icons/IconPerks_upTheAnte.png"
+"i": "icons/IconPerks_upTheAnte.png",
+"o": "Ace Visconti"
 },
 {
 "n": "Urban Evasion",
 "d": "While crouched, you gain <span class=t>100</span>% <span class=k>Haste</span>.",
-"i": "icons/IconPerks_urbanEvasion.png"
+"i": "icons/IconPerks_urbanEvasion.png",
+"o": "Nea Karlsson"
 },
 {
 "n": "Valkyrie's Rage",
 "d": "After being chased for <span class=t>30</span>s, the next time you Pallet-stun the Killer, they are stunned for <span class=t>75</span>% longer.",
-"i": "icons/T_UI_iconsPerks_ValkyriesRage.png"
+"i": "icons/T_UI_iconsPerks_ValkyriesRage.png",
+"o": "Sienna Shaw"
 },
 {
 "n": "Vigil",
 "d": "All Survivors within <span class=t>16</span>m of you lose <span class=k>Exhausted</span> <span class=t>30</span>% faster.<br><br>This effect ends <span class=t>15</span>s after they leave your range.",
-"i": "icons/IconPerks_vigil.png"
+"i": "icons/IconPerks_vigil.png",
+"o": "Quentin Smith"
 },
 {
 "n": "Visionary",
 "d": "Within <span class=t>32</span>m of you, you see the Auras of Generators.<br><br>Whenever a Generator is completed, cooldown: <span class=t>16</span>s.",
-"i": "icons/IconPerks_visionary.png"
+"i": "icons/IconPerks_visionary.png",
+"o": "Felix Richter"
 },
 {
 "n": "Wake Up!",
 "d": "When all Generators are completed:<ul><li>You see the Auras of Exit Gate Switches.</li><li>While opening an Exit Gate, other Survivors see your Aura.</li><li>You open Exit Gates <span class=t>10</span>% faster, and an additional <span class=t>20</span>% faster for each other Survivor alive.</li></ul>",
-"i": "icons/IconPerks_wakeUp.png"
+"i": "icons/IconPerks_wakeUp.png",
+"o": "Quentin Smith"
 },
 {
 "n": "We See You",
 "d": "Whenever the Killer sees your Aura, you earn <span class=t>1</span> Token. Cooldown: <span class=t>10</span>s.<br><br>When you have <span class=t>4</span> Tokens, spend them all. Then, all Survivors see the Killer's Aura for <span class=t>15</span>s.",
-"i": "icons/IconsPerks_WeSeeYou.png"
+"i": "icons/IconsPerks_WeSeeYou.png",
+"o": "Eleven"
 },
 {
 "n": "We'll make it",
 "d": "Whenever you unhook a Survivor, for <span class=t>90</span>s, you heal other Survivors <span class=t>100</span>% faster.",
-"i": "icons/IconPerks_wellMakeIt.png"
+"i": "icons/IconPerks_wellMakeIt.png",
+"o": null
 },
 {
 "n": "We're Gonna Live Forever",
 "d": "You heal downed Survivors <span class=t>100</span>% faster.<br><br>Whenever you finish healing a downed Survivor, they gain <span class=k>Endurance</span> for <span class=t>10</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_wereGonnaLiveForever.png"
+"i": "icons/IconPerks_wereGonnaLiveForever.png",
+"o": "David King"
 },
 {
 "n": "Wicked",
 "d": "While in the Basement, you can unhook yourself.<br><br>Whenever you are unhooked, you see the Killer's Aura for <span class=t>20</span>s.",
-"i": "icons/IconPerks_wicked.png"
+"i": "icons/IconPerks_wicked.png",
+"o": "Sable Ward"
 },
 {
 "n": "Wide Open Throttle",
 "d": "Whenever you fast-vault a Pallet:<ul><li>You gain <span class=t>15</span>% <span class=k>Haste</span> for <span class=t>3</span>s.</li><li>The Pallet is reset, blocked for <span class=t>60</span>s, and all Survivors see its Aura for that time.</li></ul><br><br>Cooldown: <span class=t>60</span>s.",
-"i": "icons/T_UI_iconsPerks_WideOpenThrottle.png"
+"i": "icons/T_UI_iconsPerks_WideOpenThrottle.png",
+"o": "Shane Wiigwaas"
 },
 {
 "n": "Windows of Opportunity",
 "d": "Within <span class=t>24</span>m of you see the Auras of Windows.<br><br>You vault Windows <span class=t>10</span>% faster.<br><br>Whenever you vault a Window, cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_windowsOfOpportunity.png"
+"i": "icons/IconPerks_windowsOfOpportunity.png",
+"o": "Kate Denson"
 },
 {
 "n": "Wiretap",
 "d": "After repairing <span class=t>40</span>% of Generators, while next to a Generator, use the <b>Active Ability 2 button</b> to trap it for <span class=t>120</span>s or until the Killer damages that Generator. All Survivors see that Generator's Aura for that time.<br><br>While the Killer is within <span class=t>14</span>m of that Generator, all Survivors see the Killer's Aura.",
-"i": "icons/IconPerks_wiretap.png"
+"i": "icons/IconPerks_wiretap.png",
+"o": "Ada Wong"
 }
 ];
 const KILL = [
 {
 "n": "A Nurse's Calling",
 "d": "Within <span class=t>32</span>m of Survivors who are healing or being healed, you see their Auras.",
-"i": "icons/IconPerks_aNursesCalling.png"
+"i": "icons/IconPerks_aNursesCalling.png",
+"o": "The Nurse"
 },
 {
 "n": "Agitation",
 "d": "While carrying a Survivor:<ul><li>You gain <span class=t>18</span>% <span class=k>Haste</span>.</li><li>Your Terror Radius is <span class=t>12</span>m larger.</li></ul>",
-"i": "icons/IconPerks_agitation.png"
+"i": "icons/IconPerks_agitation.png",
+"o": "The Trapper"
 },
 {
 "n": "Alien Instinct",
 "d": "Whenever you hook a Survivor, the farthest injured Survivor:<ul><li>Gains <span class=k>Oblivious</span> for <span class=t>60</span>s.</li><li>You see their Aura for <span class=t>8</span>s.</li></ul>",
-"i": "icons/IconPerks_alienInstinct.png"
+"i": "icons/IconPerks_alienInstinct.png",
+"o": "The Xenomorph"
 },
 {
 "n": "All-Shaking Thunder",
 "d": "Whenever you fall from at least <span class=t>1.25</span>m, your lunge-attacks are <span class=t>75</span>% longer for <span class=t>25</span>s. Cooldown: <span class=t>5</span>s.",
-"i": "icons/IconPerks_allShakingThunder.png"
+"i": "icons/IconPerks_allShakingThunder.png",
+"o": "The Houndmaster"
 },
 {
 "n": "Awakened Awareness",
 "d": "While carrying a Survivor, within <span class=t>20</span>m of you, you see the Auras of other Survivors.",
-"i": "icons/IconPerks_awakenedAwareness.png"
+"i": "icons/IconPerks_awakenedAwareness.png",
+"o": "The Mastermind"
 },
 {
 "n": "Bamboozle",
 "d": "Whenever you vault a Window, it is blocked for Survivors for <span class=t>16</span>s.<br><br>You basic-vault Windows <span class=t>15</span>% faster.<br><br>Only 1 Window can be blocked at a time.",
-"i": "icons/IconPerks_bamboozle.png"
+"i": "icons/IconPerks_bamboozle.png",
+"o": "The Clown"
 },
 {
 "n": "Barbecue & Chili",
 "d": "Whenever you hook a Survivor, for <span class=t>5</span>s, you see the Auras of all Survivors who are at least <span class=t>40</span>m away from the hooked Survivor.",
-"i": "icons/IconPerks_barbecueAndChilli.png"
+"i": "icons/IconPerks_barbecueAndChilli.png",
+"o": "The Cannibal"
 },
 {
 "n": "Batteries Included",
 "d": "Within <span class=t>16</span>m of a completed Generator, you gain <span class=t>5</span>% <span class=k>Haste</span>. When you leave the range, this ends after <span class=t>5</span>s.",
-"i": "icons/IconPerks_batteriesIncluded.png"
+"i": "icons/IconPerks_batteriesIncluded.png",
+"o": "The Good Guy"
 },
 {
 "n": "Beast of Prey",
 "d": "Whenever you gain Bloodlust, gain <span class=k>Undetectable</span> for <span class=t>40</span>s.",
-"i": "icons/IconPerks_beastOfPrey.png"
+"i": "icons/IconPerks_beastOfPrey.png",
+"o": "The Huntress"
 },
 {
 "n": "Bitter Murmur",
 "d": "Whenever a Generator is completed, you see the Auras of Survivors within <span class=t>20</span>m of it for <span class=t>10</span>s.<br><br>When all Generators are completed, you see the Auras of all Survivors for <span class=t>20</span>s.",
-"i": "icons/IconPerks_bitterMurmur.png"
+"i": "icons/IconPerks_bitterMurmur.png",
+"o": null
 },
 {
 "n": "Blood Echo",
 "d": "Whenever you hook a Survivor, for <span class=t>30</span>s, all injured Survivors:<ul><li>Gain <span class=k>Exhausted</span>.</li><li>Gain <span class=k>Hemorrhage</span>.</li></ul>",
-"i": "icons/IconPerks_bloodEcho.png"
+"i": "icons/IconPerks_bloodEcho.png",
+"o": "The Oni"
 },
 {
 "n": "Blood Warden",
 "d": "When an Exit Gate is opened, once per trial, when you hook a Survivor, both Exits are blocked for <span class=t>60</span>s.<br><br>You see the Auras of Survivors within Exit Thresholds.",
-"i": "icons/IconPerks_bloodWarden.png"
+"i": "icons/IconPerks_bloodWarden.png",
+"o": "The Nightmare"
 },
 {
 "n": "Bloodhound",
 "d": "Pools of Blood are brighter and last <span class=t>4</span>s longer.",
-"i": "icons/IconPerks_bloodhound.png"
+"i": "icons/IconPerks_bloodhound.png",
+"o": "The Wraith"
 },
 {
 "n": "Brutal Strength",
 "d": "You basic-break Pallets and Breakable Walls, and damage Generators <span class=t>20</span>% faster.",
-"i": "icons/IconPerks_brutalStrength.png"
+"i": "icons/IconPerks_brutalStrength.png",
+"o": "The Trapper"
 },
 {
 "n": "Call of Brine",
 "d": "Whenever you damage a Generator, it regresses <span class=t>50</span>% faster for <span class=t>90</span>s.<br><br>For that time, whenever a Survivor hits a good basic Skill Check while repairing that Generator, you are alerted.",
-"i": "icons/IconPerks_callOfBrine.png"
+"i": "icons/IconPerks_callOfBrine.png",
+"o": "The Onryō"
 },
 {
 "n": "Celestial Witness",
 "d": "Every <span class=t>30</span>s, if the Obsession is at least <span class=t>40</span>m away from you, you see their Aura for <span class=t>3</span>s. Otherwise, the farthest Survivor becomes the Obsession.",
-"i": "icons/T_UI_iconsPerks_CelestialWitness.png"
+"i": "icons/T_UI_iconsPerks_CelestialWitness.png",
+"o": "The Judgment"
 },
 {
 "n": "Corrupt Intervention",
 "d": "When the trial starts, the <span class=t>3</span> farthest Generators from you are blocked for <span class=t>120</span>s, or until you down a Survivor.",
-"i": "icons/IconPerks_corruptIntervention.png"
+"i": "icons/IconPerks_corruptIntervention.png",
+"o": "The Plague"
 },
 {
 "n": "Coulrophobia",
 "d": "Survivors within your Terror Radius:<ul><li>Heal <span class=t>30</span>% slower.</li><li>While healing, basic Skill Checks spin <span class=t>50</span>% faster.</li></ul>",
-"i": "icons/IconPerks_coulrophobia.png"
+"i": "icons/IconPerks_coulrophobia.png",
+"o": "The Clown"
 },
 {
 "n": "Coup de Grâce",
 "d": "Whenever a Generator is completed, you earn <span class=t>2</span> Tokens, up to <span class=t>5</span>.<br><br>Whenever you lunge-attack, spend <span class=t>1</span> Token to make it <span class=t>80</span>% longer.",
-"i": "icons/IconPerks_coupDeGrace.png"
+"i": "icons/IconPerks_coupDeGrace.png",
+"o": "The Twins"
 },
 {
 "n": "Cruel Limits",
 "d": "Whenever a Generator is completed:<ul><li>You see the Auras of all Windows for <span class=t>30</span>s.</li><li>All Windows are blocked for Survivors for <span class=t>30</span>s.</li></ul>",
-"i": "icons/IconPerks_cruelLimits.png"
+"i": "icons/IconPerks_cruelLimits.png",
+"o": "The Demogorgon"
 },
 {
 "n": "Dark Arrogance",
 "d": "You basic-vault Windows <span class=t>15</span>% faster.<br><br>Your successful basic-attack cooldown is <span class=t>15</span>% shorter.<br><br>Whenever you are blinded or Pallet-stunned the duration is <span class=t>15</span>% longer.",
-"i": "icons/IconPerks_darkArrogance.png"
+"i": "icons/IconPerks_darkArrogance.png",
+"o": "The Lich"
 },
 {
 "n": "Dark Devotion",
 "d": "Whenever the Obsession takes damage, for <span class=t>45</span>s:<ul><li>Your Terror Radius is set to <span class=t>40</span>m.</li><li>The Obsession has your Terror Radius.</li><li>You gain <span class=k>Undetectable</span>.</li></ul>",
-"i": "icons/IconPerks_darkDevotion.png"
+"i": "icons/IconPerks_darkDevotion.png",
+"o": "The Plague"
 },
 {
 "n": "Darkness Revealed",
 "d": "Whenever you search a Locker, you see the Auras of Survivors within <span class=t>8</span>m of Lockers for <span class=t>8</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_darknessRevealed.png"
+"i": "icons/IconPerks_darknessRevealed.png",
+"o": "The Dredge"
 },
 {
 "n": "Dead Man’s Switch",
 "d": "Whenever you hook a Survivor, the next time any Survivor stops repairing a Generator for more than <span class=t>2</span>s, it is blocked for <span class=t>40</span>s. Cooldown: <span class=t>40</span>s.",
-"i": "icons/IconPerks_deadMansSwitch.png"
+"i": "icons/IconPerks_deadMansSwitch.png",
+"o": "The Deathslinger"
 },
 {
 "n": "Deadlock",
 "d": "Whenever a Generator is completed, the Generator with the most progress is blocked for <span class=t>25</span>s.",
-"i": "icons/IconPerks_deadlock.png"
+"i": "icons/IconPerks_deadlock.png",
+"o": "The Cenobite"
 },
 {
 "n": "Deathbound",
 "d": "Whenever a Survivor finishes healing another, the healer screams. Then, until the healer takes damage, while they are at least <span class=t>4</span>m away from the healed Survivor:<li>The healer gains <span class=k>Oblivious</span>.</li><li>The healer sees the healed Survivor's Aura.</li><br><br>This can only apply to one Survivor at a time.",
-"i": "icons/IconPerks_deathbound.png"
+"i": "icons/IconPerks_deathbound.png",
+"o": "The Executioner"
 },
 {
 "n": "Deerstalker",
 "d": "Every <span class=t>30</span>s, the Survivor with the least time in chase sees your Aura for <span class=t>4</span>s.<br><br>While a Survivor sees your Aura, you see their Aura.",
-"i": "icons/IconPerks_deerstalker.png"
+"i": "icons/IconPerks_deerstalker.png",
+"o": null
 },
 {
 "n": "Discordance",
 "d": "Within <span class=t>128</span>m of you, whenever a Generator is being repaired by at least 2 Survivors, you are alerted.<br><br>While that Generator is being repaired by at least 2 Survivors, you see its Aura. When it is no longer being repaired by at least 2 Survivors, this ends after <span class=t>4</span>s.",
-"i": "icons/IconPerks_discordance.png"
+"i": "icons/IconPerks_discordance.png",
+"o": "The Legion"
 },
 {
 "n": "Dissolution",
 "d": "<span class=t>3</span>s after a Survivor takes damage from a basic-attack, for <span class=t>15</span>s, the next time a Survivor fast-vaults a Pallet while within your Terror Radius, it is destroyed.",
-"i": "icons/IconPerks_dissolution.png"
+"i": "icons/IconPerks_dissolution.png",
+"o": "The Dredge"
 },
 {
 "n": "Distressing",
 "d": "Survivors within your Terror Radius repair <span class=t>8</span>% slower.<br><br>Your Terror Radius is <span class=t>30</span>% larger.",
-"i": "icons/IconPerks_distressing.png"
+"i": "icons/IconPerks_distressing.png",
+"o": null
 },
 {
 "n": "Dominance",
 "d": "The first time each Totem is being blessed or cleansed by a Survivor:<li>It is blocked for <span class=t>25</span>s.</li><li>They scream.</li><li>You see their Aura for <span class=t>5</span>s.</li>",
-"i": "icons/IconPerks_Dominance.png"
+"i": "icons/IconPerks_Dominance.png",
+"o": "The Dark Lord"
 },
 {
 "n": "Dragon’s Grip",
 "d": "Whenever you damage a Generator, for the next <span class=t>30</span>s, the first Survivor that repairs that Generator:<ul><li>They scream, then you are alerted to their position for <span class=t>4</span>s.</li><li>They gain <span class=k>Exposed</span> for <span class=t>60</span>s.</li></ul><br><br>Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_dragonsGrip.png"
+"i": "icons/IconPerks_dragonsGrip.png",
+"o": "The Blight"
 },
 {
 "n": "Dying Light",
 "d": "Whenever you hook a Survivor that is not the Obsession, earn <span class=t>1</span> token.<br><br>While the Obsession is alive, for each Token:<ul><li>Other Survivors heal <span class=t>3</span>% slower.</li><li>Other Survivors repair <span class=t>3</span>% slower.</li><li>Other Survivors sabotage Hooks <span class=t>3</span>% slower.</li></ul><br><br>The Obsession:<ul><li>Heals other Survivors <span class=t>33</span>% faster.</li><li>Unhooks other Survivors <span class=t>33</span>% faster.</li></ul>",
-"i": "icons/IconPerks_dyingLight.png"
+"i": "icons/IconPerks_dyingLight.png",
+"o": "The Shape"
 },
 {
 "n": "Enduring",
 "d": "While not carrying a Survivor, Pallet-stuns are <span class=t>50</span>% shorter.",
-"i": "icons/IconPerks_enduring.png"
+"i": "icons/IconPerks_enduring.png",
+"o": "The Hillbilly"
 },
 {
 "n": "Eruption",
 "d": "Whenever you damage a Generator, when you down a Survivor, all Generators damaged this way:<ul><li>Explode, lose <span class=t>10</span>% progress and start regressing.</li><li>Survivors repairing them scream, then you see their Auras for <span class=t>12</span>s.</li></ul><br><br>Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_eruption.png"
+"i": "icons/IconPerks_eruption.png",
+"o": "The Nemesis"
 },
 {
 "n": "Fire Up",
 "d": "Whenever a Generator is completed, earn <span class=t>1</span> Token, up to <span class=t>5</span>.<br><br>For each Token:<ul><li>You basic-break Pallets and Breakable Walls <span class=t>8</span>% faster.</li><li>You damage Generators <span class=t>8</span>% faster.</li><li>You pick-up and drop Survivors <span class=t>8</span>% faster.</li><li>You basic-vault Windows <span class=t>8</span>% faster.</li></ul>",
-"i": "icons/IconPerks_fireUp.png"
+"i": "icons/IconPerks_fireUp.png",
+"o": "The Nightmare"
 },
 {
 "n": "Forced Hesitation",
 "d": "Whenever you down a Survivor, other Survivors within <span class=t>16</span>m of the downed Survivor gain <span class=t>20</span>% <span class=k>Hindered</span> for <span class=t>10</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_forcedHesitation.png"
+"i": "icons/IconPerks_forcedHesitation.png",
+"o": "The Singularity"
 },
 {
 "n": "Forced Penance",
 "d": "Whenever a Survivor takes a protection hit, they gain <span class=k>Broken</span> for <span class=t>80</span>s.",
-"i": "icons/IconPerks_forcedPenance.png"
+"i": "icons/IconPerks_forcedPenance.png",
+"o": "The Executioner"
 },
 {
 "n": "Forever Entwined",
 "d": "Whenever a Survivor takes damage, you earn <span class=t>1</span> Token, up to <span class=t>8</span>.<br><br>For each Token:<ul><li>You hook Survivors <span class=t>4</span>% faster.</li><li>You pick-up and drop Survivors <span class=t>4</span>% faster.</li></ul>",
-"i": "icons/IconPerks_ForeverEntwined.png"
+"i": "icons/IconPerks_ForeverEntwined.png",
+"o": "The Ghoul"
 },
 {
 "n": "Franklin's Demise",
 "d": "Whenever you damage a Survivor with a basic-attack, they drop their item.<br><br>Within <span class=t>64</span>m, you see the Auras of dropped items.",
-"i": "icons/IconPerks_franklinsDemise.png"
+"i": "icons/IconPerks_franklinsDemise.png",
+"o": "The Cannibal"
 },
 {
 "n": "Friends ‘Til the End",
 "d": "Whenever you Hook a Survivor that is not the Obsession:<ul><li>The Obsession gains <span class=k>Exposed</span> for <span class=t>20</span>s.</li><li>You see the Obsession's Aura for <span class=t>10</span>s.</li></ul><br><br>Whenever you Hook the Obsession, another Survivor:<ul><li>Screams, then you are alerted.</li><li>Becomes the Obsession.</li></ul>",
-"i": "icons/IconPerks_friendsTilTheEnd.png"
+"i": "icons/IconPerks_friendsTilTheEnd.png",
+"o": "The Good Guy"
 },
 {
 "n": "Funny Business",
 "d": "Whenever you damage a Generator, you gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>10</span>s and one of the following occurs at random:<ul><li>You retain your <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>5</span>s longer.</li><li>You get stunned for <span class=t>2</span>s.</li><li>The affected Generator is blocked for <span class=t>30</span>s.</li><li>Confetti! But nothing happens.</li></ul><br><br>Cooldown: <span class=t>40</span>s.<br><br>The same effect cannot happen twice in a row.",
-"i": "icons/T_UI_iconsPerks_FunnyBusiness.png"
+"i": "icons/T_UI_iconsPerks_FunnyBusiness.png",
+"o": "The Terrifier"
 },
 {
 "n": "Furtive Chase",
 "d": "Whenever you hook the Obsession:<ul><li>You gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>18</span>s.</li><li>You gain <span class=k>Undetectable</span> for <span class=t>18</span>s.</li></ul><br><br>Whenever the Obsession is unhooked, the Survivor who unhooked them becomes the Obsession.",
-"i": "icons/IconPerks_furtiveChase.png"
+"i": "icons/IconPerks_furtiveChase.png",
+"o": "The Ghost Face"
 },
 {
 "n": "Game Afoot",
 "d": "While chasing the Obsession, whenever you basic-break Pallets or Breakable Walls, or damage Generators, you gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>10</span>s.<br><br>Whenever you damage the Survivor with the most chase time with a basic-attack, they become the Obsession.",
-"i": "icons/IconPerks_gameAfoot.png"
+"i": "icons/IconPerks_gameAfoot.png",
+"o": "The Skull Merchant"
 },
 {
 "n": "Gearhead",
 "d": "Whenever a Survivor takes damage, for the next <span class=t>30</span>s, whenever a Survivor repairing a Generator hits a good basic Skill Check, you see their Aura for <span class=t>8</span>s.",
-"i": "icons/IconPerks_gearhead.png"
+"i": "icons/IconPerks_gearhead.png",
+"o": "The Deathslinger"
 },
 {
 "n": "Genetic Limits",
 "d": "Whenever a Survivor takes damage, they gain <span class=k>Exhausted</span> for <span class=t>8</span>s.",
-"i": "icons/IconPerks_geneticLimits.png"
+"i": "icons/IconPerks_geneticLimits.png",
+"o": "The Singularity"
 },
 {
 "n": "Grim Embrace",
 "d": "Whenever you Hook a Survivor for the first time, earn <span class=t>1</span> Token.<br><br>When you move <span class=t>16</span>m away from the hooked Survivor, all Generators are blocked for <span class=t>10</span>s.<br><br>When you have <span class=t>4</span> Tokens, when you move <span class=t>16</span>m away from the hooked Survivor:<ul><li>All Generators are blocked for <span class=t>40</span>s.</li><li>You see the Obsession's Aura for <span class=t>10</span>s.</li></ul>",
-"i": "icons/IconPerks_grimEmbrace.png"
+"i": "icons/IconPerks_grimEmbrace.png",
+"o": "The Artist"
 },
 {
 "n": "Haywire",
 "d": "Exit Gate Switches with at least <span class=t>80</span>% progress regress at <span class=t>100</span>% speed.<br><br>While they are regressing, Survivors see the Exit Gate Lights flicker randomly.",
-"i": "icons/IconPerks_Haywire.png"
+"i": "icons/IconPerks_Haywire.png",
+"o": "The Animatronic"
 },
 {
 "n": "Help Wanted",
 "d": "Whenever you damage a Generator, it is compromised.<br><br>When any compromised Generator is completed by Survivors:<li>Your successful basic-attack cooldowns are <span class=t>25</span>% shorter for <span class=t>90</span>s.</li><li>Generators not being repaired regress at <span class=t>150</span>% speed for <span class=t>90</span>s.</li><li>Other Generators lose compromised.</li><br><br>Up to <span class=t>3</span> Generators can be compromised at a time.",
-"i": "icons/IconPerks_HelpWanted.png"
+"i": "icons/IconPerks_HelpWanted.png",
+"o": "The Animatronic"
 },
 {
 "n": "Hex: Blood Favor",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a healthy Survivor becomes injured by your basic-attack, Upright Pallets within <span class=t>32</span>m of them are blocked for <span class=t>15</span>s.",
-"i": "icons/IconPerks_hexBloodFavour.png"
+"i": "icons/IconPerks_hexBloodFavour.png",
+"o": "The Blight"
 },
 {
 "n": "Hex: Crowd Control",
 "d": "The first time a Survivor medium or fast-vaults a Window, a Dull Totem ignites.<br><br>The last <span class=t>6</span> Windows Survivors medium or fast-vault are blocked.<br><br>You basic-vault blocked Windows <span class=t>15</span>% faster.<br><br>You see the Auras of blocked Windows within <span class=t>24</span>m.",
-"i": "icons/IconPerks_hexCrowdControl.png"
+"i": "icons/IconPerks_hexCrowdControl.png",
+"o": "The Trickster"
 },
 {
 "n": "Hex: Devour Hope",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor is unhooked while you are at least <span class=t>24</span>m away, earn <span class=t>1</span> Token, up to <span class=t>5</span>:<ul><li>2 Tokens | <span class=t>10</span>s after hooking a Survivor, gain <span class=t>5</span>% <span class=k>Haste</span> for <span class=t>10</span>s.</li><li>3 Tokens | Survivors gain <span class=k>Exposed</span>.</li><li>5 Tokens | You can Kill downed Survivors.</li></ul>",
-"i": "icons/IconPerks_hexDevourHope.png"
+"i": "icons/IconPerks_hexDevourHope.png",
+"o": "The Hag"
 },
 {
 "n": "Hex: Face the Darkness",
 "d": "Whenever you damage a Survivor, they are hexed and a Dull Totem ignites.<br><br>Every <span class=t>25</span>s, other Survivors not within your Terror Radius scream, then you see their Auras for <span class=t>2</span>s.<br><br>When the hexed Survivor is downed or becomes healthy, the Hex Totem is extinguished.",
-"i": "icons/IconPerks_hexFaceTheDarkness.png"
+"i": "icons/IconPerks_hexFaceTheDarkness.png",
+"o": "The Knight"
 },
 {
 "n": "Hex: Haunted Ground",
 "d": "When the trial starts, 2 Dull Totems ignite.<br><br>When either of those Hex Totems is blessed or cleansed:<ul><li>All Survivors gain <span class=k>Exposed</span> for <span class=t>60</span>s.</li><li>The other Totem is extinguished.</li></ul>",
-"i": "icons/IconPerks_hexHauntedGround.png"
+"i": "icons/IconPerks_hexHauntedGround.png",
+"o": "The Spirit"
 },
 {
 "n": "Hex: Hive Mind",
 "d": "The first time you hook a Survivor, a Dull Totem ignites.<br><br>The Auras of Generators show their progress.<br><br>When <span class=t>1</span> Generator remains:<ul><li>All Generators explode, lose <span class=t>10</span>% progress and start regressing.</li><li>The Hex Totem is extinguished.</li></ul>",
-"i": "icons/IconsPerks_HexHiveMind.png"
+"i": "icons/IconsPerks_HexHiveMind.png",
+"o": "The First"
 },
 {
 "n": "Hex: Huntress Lullaby",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>Whenever you hook a Survivor, earn <span class=t>1</span> Token. For each Token, Basic Skill Check warnings appear later and good success zones are smaller.<br><br>While you have <b>5</b> Tokens, Basic Skill Check warnings don't appear.<br><br>Whenever a Survivor misses a basic Skill Check, they lose <span class=t>6</span>% more progress.",
-"i": "icons/IconPerks_hexHuntressLullaby.png"
+"i": "icons/IconPerks_hexHuntressLullaby.png",
+"o": "The Huntress"
 },
 {
 "n": "Hex: No One Escapes Death",
 "d": "When all Generators are completed, a Dull Totem ignites:<ul><li>Survivors gain <span class=k>Exposed</span>.</li><li>You gain <span class=t>4</span>% <span class=k>Haste</span>.</li></ul><br><br>Within <span class=t>4</span>m, Survivors see the Hex Totem's Aura, expanding to <span class=t>24</span>m over <span class=t>30</span>s.",
-"i": "icons/IconPerks_hexNoOneEscapesDeath.png"
+"i": "icons/IconPerks_hexNoOneEscapesDeath.png",
+"o": null
 },
 {
 "n": "Hex: Nothing But Misery",
 "d": "After you damage Survivors with a basic-attack <span class=t>4</span> times, a Dull Totem ignites.<br><br>Whenever you damage a Survivor with a basic-attack:<ul><li>They gain <span class=t>5</span>% <span class=k>Hindered</span> for <span class=t>15</span>s.</li><li>They vault <span class=t>10</span>% slower for <span class=t>15</span>s.</li></ul>",
-"i": "icons/IconPerks_NothingButMisery.png"
+"i": "icons/IconPerks_NothingButMisery.png",
+"o": "The Ghoul"
 },
 {
 "n": "Hex: Overture of Doom",
 "d": "When the trial starts, a Dull Totem ignites and hexes the farthest Generator from it.<br><br>After a Survivor repairs the hexed Generator for <span class=t>5</span> seconds:<ul><li>You gain <span class=k>Undetectable</span> for <span class=t>30</span>s.</li><li>For that time, your Terror Radius is set to that Generator.</li></ul><br><br>When the hexed Generator is repaired, the next farthest Generator is hexed.",
-"i": "icons/IconPerks_HexOvertureOfDoom.png"
+"i": "icons/IconPerks_HexOvertureOfDoom.png",
+"o": "The Krasue"
 },
 {
 "n": "Hex: Pentimento",
 "d": "You see the Auras of cleansed Totems, and can rekindle each once.<br><br>Within <span class=t>16</span>m, Survivors see the Auras of Rekindled Totems.<br><br>While a Totem is rekindled, Survivors heal and repair <span class=t>20</span>% slower, plus <span class=t>3</span>% for each additional Rekindled Totem.<br><br>When all <span class=t>5</span> Totems are rekindled at once, they are blocked.",
-"i": "icons/IconPerks_hexPentimento.png"
+"i": "icons/IconPerks_hexPentimento.png",
+"o": "The Artist"
 },
 {
 "n": "Hex: Plaything",
 "d": "The first time you hook each Survivor, they are hexed and a Dull Totem ignites.<br><br>For <span class=t>90</span>s, the Hex Totem is blocked to other Survivors.<br><br>The hexed Survivors:<br><br><ul><li>Gain <span class=k>Oblivious</span>.</li><li>Within <span class=t>16</span>m of the Hex Totem, they see its Aura.</li></ul>",
-"i": "icons/IconPerks_hexPlaything.png"
+"i": "icons/IconPerks_hexPlaything.png",
+"o": "The Cenobite"
 },
 {
 "n": "Hex: Retribution",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor starts blessing or cleansing a Totem, they gain <span class=k>Oblivious</span> for <span class=t>60</span>s.<br><br>Whenever a Hex Totem is blessed or cleansed, you see the Auras of all Survivors for <span class=t>20</span>s.",
-"i": "icons/IconPerks_hexRetribution.png"
+"i": "icons/IconPerks_hexRetribution.png",
+"o": "The Deathslinger"
 },
 {
 "n": "Hex: Ruin",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>While a Generator is not being repaired, it regresses at <span class=t>150</span>% speed.",
-"i": "icons/IconPerks_hexRuin.png"
+"i": "icons/IconPerks_hexRuin.png",
+"o": "The Hag"
 },
 {
 "n": "Hex: Scared to Death",
 "d": "After you hook <span class=t>3</span> different Survivors, a Dull Totem ignites.<br><br>While chasing a Survivor, whenever you basic-break a Pallet, Survivors within <span class=t>13</span>m:<ul><li>Scream.</li><li>Gain <span class=t>13</span>% <span class=k>Hindered</span> for <span class=t>3</span>s.</li></ul>",
-"i": "icons/T_UI_iconsPerks_ScaredToDeath.png"
+"i": "icons/T_UI_iconsPerks_ScaredToDeath.png",
+"o": "The Slasher"
 },
 {
 "n": "Hex: The Third Seal",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>Whenever you damage a Survivor with a basic or special-attack, they gain <span class=k>Blindness</span>.<br><br>This applies for up to <span class=t>4</span> Survivors.",
-"i": "icons/IconPerks_hexTheThirdSeal.png"
+"i": "icons/IconPerks_hexTheThirdSeal.png",
+"o": "The Hag"
 },
 {
 "n": "Hex: Thrill of the Hunt",
 "d": "The first time you hook a Survivor, a Dull Totem ignites.<br><br><br>When you hook a Survivor, block all Hex Totems for <span class=t>6</span>s for each lit Hex Totem.",
-"i": "icons/IconPerks_hexThrillOfTheHunt.png"
+"i": "icons/IconPerks_hexThrillOfTheHunt.png",
+"o": null
 },
 {
 "n": "Hex: Two Can Play",
 "d": "While this Hex is dull, each time you are blinded or stunned by a Survivor <span class=t>2</span> times, a Dull Totem ignites.<br><br>Whenever you are blinded or stunned by a Survivor you are not carrying, they are blinded for <span class=t>1.5</span>s.",
-"i": "icons/IconPerks_hexTwoCanPlay.png"
+"i": "icons/IconPerks_hexTwoCanPlay.png",
+"o": "The Good Guy"
 },
 {
 "n": "Hex: Under Your Thumb",
 "d": "The first time a Survivor gains a Hook State, a Dull Totem ignites.<br><br>Whenever a running Survivor gains <span class=k>Haste</span> within <span class=t>32</span>m of you, you are alerted.<br><br>Running Survivors cannot gain more than <span class=t>15</span>% <span class=k>Haste</span> at a time.",
-"i": "icons/T_UI_iconsPerks_HexUnderYourThumb.png"
+"i": "icons/T_UI_iconsPerks_HexUnderYourThumb.png",
+"o": "The Judgment"
 },
 {
 "n": "Hex: Undying",
 "d": "When the trial starts, a Dull Totem ignites.<br><br>When another Hex Totem is blessed or cleansed, it replaces this one and keeps any Tokens it had.<br><br>You see the Auras of Survivors within <span class=t>4</span>m of Dull Totems.",
-"i": "icons/IconPerks_hexUndying.png"
+"i": "icons/IconPerks_hexUndying.png",
+"o": "The Blight"
 },
 {
 "n": "Hex: Wretched Fate",
 "d": "The first time a Generator is completed, a Dull Totem ignites.<br><br>The Obsession:<ul><li>Repairs <span class=t>33</span>% slower.</li><li>Sees the Hex Totem's Aura within <span class=t>12</span>m.</li></ul>",
-"i": "icons/IconPerks_HexWretchedFate.png"
+"i": "icons/IconPerks_HexWretchedFate.png",
+"o": "The Dark Lord"
 },
 {
 "n": "Hoarder",
 "d": "When the trial starts, <span class=t>2</span> more Chests appear.<br><br>Whenever a Survivor picks-up an Item or starts unlocking a Chest within <span class=t>64</span>m of you, you are alerted.",
-"i": "icons/IconPerks_hoarder.png"
+"i": "icons/IconPerks_hoarder.png",
+"o": "The Twins"
 },
 {
 "n": "Hubris",
 "d": "Whenever you are stunned by a Survivor, they gain <span class=k>Exposed</span> for <span class=t>30</span>s. Cooldown: <span class=t>20</span>s.",
-"i": "icons/IconPerks_hubris.png"
+"i": "icons/IconPerks_hubris.png",
+"o": "The Knight"
 },
 {
 "n": "Human Greed",
 "d": "Whenever a Survivor gets within <span class=t>8</span>m of a locked Chest, you see their Aura for <span class=t>5</span>s.<br><br>You can lock unlocked Chests. Cooldown: <span class=t>10</span>s.<br><br>You see the Auras of locked Chests.",
-"i": "icons/IconPerks_HumanGreed.png"
+"i": "icons/IconPerks_HumanGreed.png",
+"o": "The Dark Lord"
 },
 {
 "n": "Hysteria",
 "d": "Whenever a healthy Survivor becomes injured, all injured Survivors gain <span class=k>Oblivious</span> for <span class=t>40</span>s. Cooldown: <span class=t>20</span>s.",
-"i": "icons/IconPerks_hysteria.png"
+"i": "icons/IconPerks_hysteria.png",
+"o": "The Nemesis"
 },
 {
 "n": "I'm All Ears",
 "d": "Whenever a Survivor fast-enters or fast-exits a Locker, or medium or fast-vaults within <span class=t>48</span>m of you, you see their Aura for <span class=t>8</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_imAllEars.png"
+"i": "icons/IconPerks_imAllEars.png",
+"o": "The Ghost Face"
 },
 {
 "n": "Infectious Fright",
 "d": "Whenever a Survivor is downed, Survivors within your Terror Radius scream and you are alerted for <span class=t>6</span>s.",
-"i": "icons/IconPerks_infectiousFright.png"
+"i": "icons/IconPerks_infectiousFright.png",
+"o": "The Plague"
 },
 {
 "n": "Insidious",
 "d": "After being idle for <span class=t>2</span>s, gain <span class=k>Undetectable</span>. Whenever you act, this ends after <span class=t>8</span>s.",
-"i": "icons/IconPerks_insidious.png"
+"i": "icons/IconPerks_insidious.png",
+"o": null
 },
 {
 "n": "Iron Grasp",
 "d": "While carrying a Survivor:<ul><li>They wiggle <span class=t>12</span>% slower.</li><li>Their wiggle is <span class=t>75</span>% weaker.</li></ul>",
-"i": "icons/IconPerks_ironGrasp.png"
+"i": "icons/IconPerks_ironGrasp.png",
+"o": null
 },
 {
 "n": "Iron Maiden",
 "d": "Whenever a Survivor exits a Locker:<ul><li>They gain <span class=k>Exposed</span> for <span class=t>30</span>s.</li><li>They scream, then you are alerted to their location for <span class=t>4</span>s.</li></ul><br><br>You open Lockers <span class=t>50</span>% faster.",
-"i": "icons/IconPerks_ironMaiden.png"
+"i": "icons/IconPerks_ironMaiden.png",
+"o": "The Legion"
 },
 {
 "n": "Kill Spree",
 "d": "When all remaining Survivors have <span class=t>2</span> Hook States and all Generators are completed, you can kill Survivors.<br><br>While killing a Survivor, both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after <span class=t>20</span>s.",
-"i": "icons/T_UI_iconsPerks_KillSpree.png"
+"i": "icons/T_UI_iconsPerks_KillSpree.png",
+"o": "The Terrifier"
 },
 {
 "n": "Knock Out",
 "d": "Whenever a Survivor drops a Pallet, for the next <span class=t>6</span>s, if they move <span class=t>10</span>m away from it, they gain <span class=t>20</span>% <span class=k>Hindered</span> for <span class=t>4</span>s.<br><br><br>This ends early if the Pallet is broken.",
-"i": "icons/IconPerks_knockOut.png"
+"i": "icons/IconPerks_knockOut.png",
+"o": "The Cannibal"
 },
 {
 "n": "Languid Touch",
 "d": "Whenever a Survivor within <span class=t>36</span>m of you scares a Crow, they gain <span class=k>Exhausted</span> for <span class=t>10</span>s. Cooldown: <span class=t>5</span>s.",
-"i": "icons/IconPerks_languidTouch.png"
+"i": "icons/IconPerks_languidTouch.png",
+"o": "The Lich"
 },
 {
 "n": "Laughingstock",
 "d": "Survivors within <span class=t>12</span>m of a completed Generator:<li>Gain <span class=k>Exhausted</span>.</li><li>Gain <span class=k>Oblivious</span>.</li><br><br>When they leave this range, the effect ends after <span class=t>5</span>s.<br><br>You see the Auras of completed Generators.",
-"i": "icons/T_UI_iconsPerks_Laughingstock.png"
+"i": "icons/T_UI_iconsPerks_Laughingstock.png",
+"o": "The Terrifier"
 },
 {
 "n": "Lay Waste",
 "d": "Whenever you damage a Generator, for each Charge it has, it regresses <span class=t>2</span>% faster. Cooldown: <span class=t>45</span>s.",
-"i": "icons/T_UI_iconsPerks_LayWaste.png"
+"i": "icons/T_UI_iconsPerks_LayWaste.png",
+"o": "The Judgment"
 },
 {
 "n": "Lethal Pursuer",
 "d": "When the trial starts, you see the Auras of all Survivors for <span class=t>9</span>s.<br><br>Whenever you see a Survivor's Aura for a duration, it is <span class=t>2</span>s longer.",
-"i": "icons/IconPerks_lethalPursuer.png"
+"i": "icons/IconPerks_lethalPursuer.png",
+"o": "The Nemesis"
 },
 {
 "n": "Leverage",
 "d": "Whenever a Survivor unhooks another or themselves, they heal <span class=t>30</span>% slower for <span class=t>60</span>s.",
-"i": "icons/IconPerks_leverage.png"
+"i": "icons/IconPerks_leverage.png",
+"o": "The Skull Merchant"
 },
 {
 "n": "Lightborn",
 "d": "Whenever a Survivor attempts to blind you, you see their Aura for <span class=t>10</span>s.<br><br>You cannot be blinded.",
-"i": "icons/IconPerks_lightborn.png"
+"i": "icons/IconPerks_lightborn.png",
+"o": "The Hillbilly"
 },
 {
 "n": "Machine Learning",
 "d": "Whenever you damage a Generator, it becomes compromised.<br><br>When any compromised Generator is completed by Survivors:<ul><li>You gain <span class=t>8</span>% <span class=k>Haste</span> for <span class=t>60</span>s.</li><li>You gain <span class=k>Undetectable</span> for <span class=t>60</span>s.</li><li>Other Generators lose compromised.</li></ul><br><br>Up to <span class=t>3</span> Generators can be compromised at a time.",
-"i": "icons/IconPerks_machineLearning.png"
+"i": "icons/IconPerks_machineLearning.png",
+"o": "The Singularity"
 },
 {
 "n": "Mad Grit",
 "d": "While carrying a Survivor:<ul><li>Whenever you miss a basic-attack, your cooldown is <span class=t>100</span>% shorter.</li><li>Whenever you damage a Survivor with a basic attack, the carried Survivor gains no wiggle progress for <span class=t>4</span>s.</li></ul>",
-"i": "icons/IconPerks_madGrit.png"
+"i": "icons/IconPerks_madGrit.png",
+"o": "The Legion"
 },
 {
 "n": "Make your Choice",
 "d": "Whenever a Survivor unhooks another or themselves while you are at least <span class=t>32</span>m away:<ul><li>They scream.</li><li>They gain <span class=k>Exposed</span> for <span class=t>60</span>s.</li></ul><br><br>Cooldown: <span class=t>60</span>s.",
-"i": "icons/IconPerks_makeYourChoice.png"
+"i": "icons/IconPerks_makeYourChoice.png",
+"o": "The Pig"
 },
 {
 "n": "Merciless Storm",
 "d": "The first time each Generator has <span class=t>90</span>% progress: Survivors repairing it get special Skill Checks. If they miss one of these or stop repairing, that Generator is blocked for <span class=t>20</span>s.",
-"i": "icons/IconPerks_mercilessStorm.png"
+"i": "icons/IconPerks_mercilessStorm.png",
+"o": "The Onryō"
 },
 {
 "n": "Mindbreaker",
 "d": "While Survivors are repairing a Generator:<ul><li>They gain <span class=k>Blindness</span>.</li><li>They gain <span class=k>Exhausted</span>.</li></ul><br><br>When they stop repairing a Generator, this ends after <span class=t>5</span>s.",
-"i": "icons/IconPerks_mindbreaker.png"
+"i": "icons/IconPerks_mindbreaker.png",
+"o": "The Demogorgon"
 },
 {
 "n": "Monitor & Abuse",
 "d": "While chasing a Survivor, your Terror Radius is <span class=t>15</span>% bigger.<br><br>While not chasing a Survivor, your Terror Radius is <span class=t>25</span>% smaller.",
-"i": "icons/IconPerks_monitorAndAbuse.png"
+"i": "icons/IconPerks_monitorAndAbuse.png",
+"o": "The Doctor"
 },
 {
 "n": "Nemesis",
 "d": "Whenever a Survivor blinds you, Locker-stuns or Pallet-stuns you, they become the Obsession.<br><br>Whenever a Survivor becomes the Obsession:<ul><li>They gain <span class=k>Oblivious</span> for <span class=t>60</span>s.</li><li>You see their Aura for <span class=t>8</span>s.</li></ul>",
-"i": "icons/IconPerks_nemesis.png"
+"i": "icons/IconPerks_nemesis.png",
+"o": "The Oni"
 },
 {
 "n": "No Quarter",
 "d": "While self-healing, whenever a Survivor has <span class=t>75</span>% progress, they get special Skill Checks. If they miss one of these or stop healing, they gain <span class=k>Broken</span> for <span class=t>30</span>s.",
-"i": "icons/IconPerks_noQuarter.png"
+"i": "icons/IconPerks_noQuarter.png",
+"o": "The Houndmaster"
 },
 {
 "n": "No Way Out",
 "d": "The first time you Hook each Survivor, you earn <span class=t>1</span> Token.<br><br>When all Generators are completed, when a Survivor starts opening an Exit Gate:<ul><li>It is blocked <span class=t>12</span>s, plus <span class=t>12</span>s for each Token.</li><li>You are alerted.</li></ul>",
-"i": "icons/IconPerks_noWayOut.png"
+"i": "icons/IconPerks_noWayOut.png",
+"o": "The Trickster"
 },
 {
 "n": "None Are Free",
 "d": "The first time you hook each Survivor, earn <span class=t>1</span> Token.<br><br>When all Generators are completed, for each Token:<ul><li>Upright Pallets are blocked for <span class=t>16</span>s.</li><li>Windows are blocked for <span class=t>16</span>s.</li></ul>",
-"i": "icons/IconPerks_NoneAreFree.png"
+"i": "icons/IconPerks_NoneAreFree.png",
+"o": "The Ghoul"
 },
 {
 "n": "Nowhere to Hide",
 "d": "Whenever you damage a Generator, for <span class=t>5</span>s, you see the Auras of Survivors within <span class=t>24</span>m of it.",
-"i": "icons/IconPerks_nowhereToHide.png"
+"i": "icons/IconPerks_nowhereToHide.png",
+"o": "The Knight"
 },
 {
 "n": "Oppression",
 "d": "Whenever you damage a Generator, up to <span class=t>4</span> other Generators start regressing. Survivors repairing them get a special Skill Check. Cooldown: <span class=t>35</span>s.",
-"i": "icons/IconPerks_oppression.png"
+"i": "icons/IconPerks_oppression.png",
+"o": "The Twins"
 },
 {
 "n": "Overcharge",
 "d": "Whenever you damage a Generator:<ul><li>Its regression speed will go from <span class=t>85</span>% to <span class=t>130</span>% over the next <span class=t>30</span>s.</li><li>The next Survivor who starts repairing it gets a special Skill Check. If they miss it, they lose <span class=t>4</span>% more progress.</li></ul>",
-"i": "icons/IconPerks_overcharge.png"
+"i": "icons/IconPerks_overcharge.png",
+"o": "The Doctor"
 },
 {
 "n": "Overwhelming Presence",
 "d": "Whenever a Survivor uses an item within <span class=t>32</span>m of you, they gain <span class=k>Exhausted</span> for <span class=t>15</span>s.<br><br>Whenever a Survivor within <span class=t>32</span>m of you gains <span class=k>Exhausted</span>, you see the closest <span class=k>Exhausted</span> Survivor's Aura for <span class=t>4</span>s. Cooldown: <span class=t>25</span>s.",
-"i": "icons/IconPerks_overwhelmingPresence.png"
+"i": "icons/IconPerks_overwhelmingPresence.png",
+"o": "The Doctor"
 },
 {
 "n": "Phantom Fear",
 "d": "Whenever a Survivor within your Terror Radius looks at you, they scream, then you see their Aura for <span class=t>2</span>s. Cooldown: <span class=t>60</span>s.",
-"i": "icons/IconPerks_PhantomFear.png"
+"i": "icons/IconPerks_PhantomFear.png",
+"o": "The Animatronic"
 },
 {
 "n": "Play With Your Food",
 "d": "Whenever you stop chasing the Obsession, you earn <span class=t>1</span> Token, up to <span class=t>3</span>. Cooldown: <span class=t>10</span>s.<br><br><br>For each Token, gain <span class=t>5</span>% <span class=k>Haste</span>.<br><br><br>Whenever you attack, lose <span class=t>1</span> Token.",
-"i": "icons/IconPerks_playWithYourFood.png"
+"i": "icons/IconPerks_playWithYourFood.png",
+"o": "The Shape"
 },
 {
 "n": "Pop Goes the Weasel",
 "d": "Whenever you hook a Survivor, for the next <span class=t>45</span>s, when you damage a Generator, it explodes and loses <span class=t>15</span>% more progress.",
-"i": "icons/IconPerks_popGoesTheWeasel.png"
+"i": "icons/IconPerks_popGoesTheWeasel.png",
+"o": "The Clown"
 },
 {
 "n": "Predator",
 "d": "When you stop chasing a Survivor, you see their Aura for <span class=t>4</span>s. Cooldown: <span class=t>40</span>s.",
-"i": "icons/IconPerks_predator.png"
+"i": "icons/IconPerks_predator.png",
+"o": "The Wraith"
 },
 {
 "n": "Rampage",
 "d": "Whenever you basic-break a Pallet or Breakable Wall, you earn <span class=t>1</span> Token, up to <span class=t>13</span>.<br><br>Whenever you are blinded or Pallet-stunned, for the next <span class=t>13</span>s you gain <span class=t>1</span>% <span class=k>Haste</span> for each Token. Cooldown: <span class=t>20</span>.",
-"i": "icons/T_UI_iconsPerks_Rampage.png"
+"i": "icons/T_UI_iconsPerks_Rampage.png",
+"o": "The Slasher"
 },
 {
 "n": "Rancor",
 "d": "Whenever a Generator is completed:<ul><li>You are alerted to the position of all Survivors for <span class=t>3</span>s.</li><li>The Obsession sees your Aura for <span class=t>3</span>s.</li></ul><br><br>When all Generators are completed:<ul><li>The Obsession gains <span class=k>Exposed</span>.</li><li>You can Kill the Obsession.</li></ul>",
-"i": "icons/IconPerks_rancor.png"
+"i": "icons/IconPerks_rancor.png",
+"o": "The Spirit"
 },
 {
 "n": "Rapid Brutality",
 "d": "Whenever you damage a Survivor with a basic-attack, you gain <span class=t>5</span>% <span class=k>Haste</span> for <span class=t>10</span>s.<br><br>While chasing a Survivor, you cannot gain Bloodlust.",
-"i": "icons/IconPerks_rapidBrutality.png"
+"i": "icons/IconPerks_rapidBrutality.png",
+"o": "The Xenomorph"
 },
 {
 "n": "Ravenous",
 "d": "The first time you hook each Survivor, you earn <span class=t>1</span> Token. For each Token:<li>Gain <span class=t>4</span>% <span class=k>Haste</span> while carrying a Survivor.</li><li>Hook Survivors <span class=t>4</span>% faster.</li><br><br>When you have <span class=t>4</span> Tokens, all Survivors:<li>Scream.</li><li>Gain <span class=k>Exposed</span> for <span class=t>70</span>s.</li>",
-"i": "icons/IconPerks_Ravenous.png"
+"i": "icons/IconPerks_Ravenous.png",
+"o": "The Krasue"
 },
 {
 "n": "Remember Me",
 "d": "Whenever the Obsession takes damage, you earn 1 Token, up to <span class=t>5</span>.<br><br><br>For each Token, Survivors who are not the Obsession open Exit Gates <span class=t>30</span>% slower.",
-"i": "icons/IconPerks_rememberMe.png"
+"i": "icons/IconPerks_rememberMe.png",
+"o": "The Nightmare"
 },
 {
 "n": "Save the best for last",
 "d": "Whenever you damage a Survivor who is not the Obsession with a basic-attack, you earn <span class=t>1</span> Token, up to <span class=t>8</span>.<br><br>For each Token, your successful basic-attack cooldown is <span class=t>5</span>% shorter.<br><br>Whenever the Obsession takes damage, lose <span class=t>2</span> Tokens.<br><br>While the Obsession is dead, you cannot earn Tokens.",
-"i": "icons/IconPerks_saveTheBestForLast.png"
+"i": "icons/IconPerks_saveTheBestForLast.png",
+"o": "The Shape"
 },
 {
 "n": "Scourge Hook: Floods of Rage",
 "d": "When the trial starts, 4 random Hooks become Scourge Hooks.<br><br>Whenever a Survivor is unhooked from a Scourge Hook, you see the Auras of other Survivors for <span class=t>7</span>s.",
-"i": "icons/IconPerks_scourgeHookFloodsOfRage.png"
+"i": "icons/IconPerks_scourgeHookFloodsOfRage.png",
+"o": "The Onryō"
 },
 {
 "n": "Scourge Hook: Gift of Pain",
 "d": "When the trial starts, 4 random Hooks become Scourge Hooks.<br><br>Whenever a Survivor is unhooked from a Scourge Hook:<ul><li>They gain <span class=k>Hemorrhage</span> for <span class=t>90</span>s.</li><li>They gain <span class=k>Mangled</span> for <span class=t>90</span>s.</li><li>When they are healed, until they take damage, they heal and repair <span class=t>16</span>% slower.</li></ul>",
-"i": "icons/IconPerks_scourgeHookGiftOfPain.png"
+"i": "icons/IconPerks_scourgeHookGiftOfPain.png",
+"o": "The Cenobite"
 },
 {
 "n": "Scourge Hook: Hangman's Trick",
 "d": "When the trial starts, 4 random Hooks become Scourge Hooks.<br><br>While carrying a Survivor, you see the Auras of Survivors within <span class=t>16</span>m of Scourge Hooks.<br><br>Whenever a Survivor starts sabotaging a Hook, you are alerted.",
-"i": "icons/IconPerks_scourgeHookHangmansTrick.png"
+"i": "icons/IconPerks_scourgeHookHangmansTrick.png",
+"o": "The Pig"
 },
 {
 "n": "Scourge Hook: Jagged Compass",
 "d": "When the trial starts, 4 random Hooks become Scourge Hooks.<br><br>Whenever a Survivor is unhooked, the Hook becomes a Scourge Hook.<br><br>Whenever you hook a Survivor on a Scourge Hook, for <span class=t>10</span>s, you see the Aura of the Generator with the most progress.",
-"i": "icons/IconPerks_scourgeHookJaggedCompass.png"
+"i": "icons/IconPerks_scourgeHookJaggedCompass.png",
+"o": "The Houndmaster"
 },
 {
 "n": "Scourge Hook: Monstrous Shrine",
 "d": "When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul><br><br><br>While you are at least <span class=t>24</span>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <span class=t>200</span>% speed.<br><br><br>When the Survivor is no longer hooked this effect ends in <span class=t>30</span>s.",
-"i": "icons/IconPerks_scourgeHookMonstrousShrine.png"
+"i": "icons/IconPerks_scourgeHookMonstrousShrine.png",
+"o": null
 },
 {
 "n": "Scourge Hook: Pain Resonance",
 "d": "When the trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>You earn <span class=t>4</span> Tokens.</li></ul><br><br>The first time each Survivor is hooked on a Scourge Hook, spend <span class=t>1</span> Token, then the Generator with the most progress:<ul><li>Explodes, loses <span class=t>20</span>% progress and starts regressing.</li><li>Survivors repairing it scream.</li></ul>",
-"i": "icons/IconPerks_scourgeHookPainResonance.png"
+"i": "icons/IconPerks_scourgeHookPainResonance.png",
+"o": "The Artist"
 },
 {
 "n": "Secret Project",
 "d": "Whenever a Totem is blessed or cleansed, a random unblocked Generator is blocked for <span class=t>30</span>s.<br><br>Whenever 1 or more Generators are blocked, you gain <span class=k>Undetectable</span> for <span class=t>30</span>s.",
-"i": "icons/IconsPerks_SecretProject.png"
+"i": "icons/IconsPerks_SecretProject.png",
+"o": "The First"
 },
 {
 "n": "Septic Touch",
 "d": "While a Survivor within your Terror Radius is healing:<ul><li>They gain <span class=k>Blindness</span>.</li><li>They gain <span class=k>Exhausted</span>.</li></ul><br><br>When they stop healing, this ends after <span class=t>30</span>s.",
-"i": "icons/IconPerks_septicTouch.png"
+"i": "icons/IconPerks_septicTouch.png",
+"o": "The Dredge"
 },
 {
 "n": "Shadowborn",
 "d": "Whenever you are blinded, gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>10</span>s.",
-"i": "icons/IconPerks_shadowborn.png"
+"i": "icons/IconPerks_shadowborn.png",
+"o": "The Wraith"
 },
 {
 "n": "Shattered Hope",
 "d": "Whenever you snuff a Boon Totem, it is destroyed.<br><br>Whenever a Totem is blessed, cleansed or destroyed:<ul><li>Dull Totems are blocked for <span class=t>20</span>s.</li><li>Hex Totems are blocked for <span class=t>20</span>s.</li><li>See Boon Totems' Auras for <span class=t>20</span>s.</li></ul>",
-"i": "icons/IconPerks_shatteredHope.png"
+"i": "icons/IconPerks_shatteredHope.png",
+"o": null
 },
 {
 "n": "Silent Shadow",
 "d": "Whenever you hook a Survivor, you gain <span class=k>Undetectable</span> for <span class=t>13</span>s.<br><br>When all Generators are completed, you gain <span class=k>Undetectable</span>.",
-"i": "icons/T_UI_iconsPerks_SilentShadow.png"
+"i": "icons/T_UI_iconsPerks_SilentShadow.png",
+"o": "The Slasher"
 },
 {
 "n": "Sloppy Butcher",
 "d": "Whenever you damage a Survivor with a basic-attack:<ul><li>They gain <span class=k>Hemorrhage</span> for <span class=t>90</span>s.</li><li>They gain <span class=k>Mangled</span> for <span class=t>90</span>s.</li></ul><br><br>Survivors with <span class=k>Hemorrhage</span> lose healing progress <span class=t>25</span>% faster.",
-"i": "icons/IconPerks_sloppyButcher.png"
+"i": "icons/IconPerks_sloppyButcher.png",
+"o": null
 },
 {
 "n": "Spies from the Shadows",
 "d": "Whenever a Survivor scares a Crow within <span class=t>40</span>m of you, you are alerted. Cooldown: <span class=t>3</span>s.",
-"i": "icons/IconPerks_spiesFromTheShadows.png"
+"i": "icons/IconPerks_spiesFromTheShadows.png",
+"o": null
 },
 {
 "n": "Spirit Fury",
 "d": "After you break <span class=t>2</span> Pallets, when you are Pallet-stunned, the Pallet is destroyed.",
-"i": "icons/IconPerks_spiritFury.png"
+"i": "icons/IconPerks_spiritFury.png",
+"o": "The Spirit"
 },
 {
 "n": "Starstruck",
 "d": "While carrying a Survivor, Survivors within your Terror Radius gain <span class=k>Exposed</span>. This ends <span class=t>30</span>s after:<ul><li>They leave your Terror Radius.</li><li>You drop or Hook the carried Survivor.</li></ul><br><br>Cooldown: <span class=t>60</span>s.",
-"i": "icons/IconPerks_starstruck.png"
+"i": "icons/IconPerks_starstruck.png",
+"o": "The Trickster"
 },
 {
 "n": "Stridor",
 "d": "Survivors' breathing noises are <span class=t>25</span>% louder and their Grunts of Pain are <span class=t>50</span>% louder.",
-"i": "icons/IconPerks_stridor.png"
+"i": "icons/IconPerks_stridor.png",
+"o": "The Nurse"
 },
 {
 "n": "Superior Anatomy",
 "d": "Whenever a Survivor medium or fast-vaults within <span class=t>12</span>m of you, the next time you basic-vault a Window, you basic-vault Windows <span class=t>40</span>% faster for <span class=t>10</span>s. Cooldown: <span class=t>20</span>s.",
-"i": "icons/IconPerks_superiorAnatomy.png"
+"i": "icons/IconPerks_superiorAnatomy.png",
+"o": "The Mastermind"
 },
 {
 "n": "Surge",
 "d": "Whenever you down a Survivor with a basic-attack, Generators within <span class=t>32</span>m:<ul><li>Explode, lose <span class=t>8</span>% progress and start regressing.</li><li>Survivor repairing them scream.</li></ul>",
-"i": "icons/IconPerks_surge.png"
+"i": "icons/IconPerks_surge.png",
+"o": "The Demogorgon"
 },
 {
 "n": "Surveillance",
 "d": "You see the Auras of regressing Generators.<br><br>Whenever a Generator stops regressing, you see its Aura for <span class=t>16</span>s.<br><br>Generator repair noises can be heard from <span class=t>8</span>m farther away.<br>",
-"i": "icons/IconPerks_surveillance.png"
+"i": "icons/IconPerks_surveillance.png",
+"o": "The Pig"
 },
 {
 "n": "Terminus",
 "d": "When all Generators are completed: all injured, downed, and hooked Survivors gain <span class=k>Broken</span>.<br><br>When an Exit Gate is opened, this ends after <span class=t>45</span>s.",
-"i": "icons/IconPerks_terminus.png"
+"i": "icons/IconPerks_terminus.png",
+"o": "The Mastermind"
 },
 {
 "n": "Territorial Imperative",
 "d": "Whenever a Survivor enters the Basement while you are <span class=t>24</span>m away from it, you see their Aura for <span class=t>6</span>s. Cooldown: <span class=t>45</span>s.",
-"i": "icons/IconPerks_territorialImperative.png"
+"i": "icons/IconPerks_territorialImperative.png",
+"o": "The Huntress"
 },
 {
 "n": "Thanatophobia",
 "d": "For each injured, downed, or hooked Survivor, all Survivors:<ul><li>Cleanse Totems <span class=t>2</span>% slower.</li><li>Repair <span class=t>2</span>% slower.</li><li>Sabotage Hooks <span class=t>2</span>% slower.</li></ul><br><br>While 4 Survivors are either injured, downed or hooked, all above actions are additionally <span class=t>12</span>% slower.",
-"i": "icons/IconPerks_thanatophobia.png"
+"i": "icons/IconPerks_thanatophobia.png",
+"o": "The Nurse"
 },
 {
 "n": "Thrilling Tremors",
 "d": "Whenever you pick-up a Survivor, all Generators not being repaired are blocked for <span class=t>16</span>s. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_thrillingTremors.png"
+"i": "icons/IconPerks_thrillingTremors.png",
+"o": "The Ghost Face"
 },
 {
 "n": "THWACK!",
 "d": "When the trial starts, you earn <span class=t>3</span> Tokens, up to <span class=t>3</span>.<br><br>Whenever you hook a Survivor, you earn <span class=t>1</span> Token.<br><br>Whenever you break a Pallet or Breakable Wall, spend <span class=t>1</span> Token. Then, all Survivors within <span class=t>36</span>m scream and you see their Auras for <span class=t>6</span>s.",
-"i": "icons/IconPerks_thwack.png"
+"i": "icons/IconPerks_thwack.png",
+"o": "The Skull Merchant"
 },
 {
 "n": "Tinkerer",
 "d": "The first time each Generator has <span class=t>70</span>% progress:<ul><li>You gain <span class=k>Undetectable</span> for <span class=t>16</span>s.</li><li>You are alerted.</li></ul>",
-"i": "icons/IconPerks_tinkerer.png"
+"i": "icons/IconPerks_tinkerer.png",
+"o": "The Hillbilly"
 },
 {
 "n": "Trail of Torment",
 "d": "Whenever you damage a Generator, until it stops regressing:<ul><li>You gain <span class=k>undetectable</span>.</li><li>Survivors see that Generator's Aura.</li></ul><br><br>Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_trailOfTorment.png"
+"i": "icons/IconPerks_trailOfTorment.png",
+"o": "The Executioner"
 },
 {
 "n": "Turn Back The Clock",
 "d": "After hooking a Survivor, for the next <span class=t>60</span>s, use the <b>Active Ability 1 button</b> to make target Generator you can see within <span class=t>20</span>m explode, lose <span class=t>10</span>% progress and start regressing.",
-"i": "icons/IconsPerks_TurnBackTheClock.png"
+"i": "icons/IconsPerks_TurnBackTheClock.png",
+"o": "The First"
 },
 {
 "n": "Ultimate Weapon",
 "d": "Whenever you search a Locker, Survivors within <span class=t>40</span>m:<ul><li>Gain <span class=k>Blindness</span> for <span class=t>30</span>s.</li><li>Scream.</li></ul><br><br>Cooldown: <span class=t>45</span>s.",
-"i": "icons/IconPerks_ultimateWeapon.png"
+"i": "icons/IconPerks_ultimateWeapon.png",
+"o": "The Xenomorph"
 },
 {
 "n": "Unbound",
 "d": "Whenever a healthy Survivor becomes injured, for the next <span class=t>30</span>s, whenever you basic-vault a window, gain <span class=t>5</span>% <span class=k>Haste</span> for <span class=t>25</span>s.",
-"i": "icons/IconPerks_unbound.png"
+"i": "icons/IconPerks_unbound.png",
+"o": "The Unknown"
 },
 {
 "n": "Undone",
 "d": "Whenever you hook a Survivor, earn <span class=t>1</span> Token, up to <span class=t>3</span>.<br><br>Whenever you damage a Generator, spend all Tokens. For each Token spent:<ul><li>The Generator loses <span class=t>10</span>% more progress.</li><li>The Generator is blocked for <span class=t>10</span>s.</li></ul>",
-"i": "icons/IconPerks_undone.png"
+"i": "icons/IconPerks_undone.png",
+"o": "The Unknown"
 },
 {
 "n": "Unforeseen",
 "d": "Whenever you damage a Generator:<ul><li>Your Terror Radius is set to that Generator for <span class=t>30</span>s and its radius is <span class=t>32</span>m.</li><li>You gain <span class=k>Undetectable</span> for that time.</li></ul><br><br>Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_unforeseen.png"
+"i": "icons/IconPerks_unforeseen.png",
+"o": "The Unknown"
 },
 {
 "n": "Unnerving Presence",
 "d": "Survivors within your Terror Radius get <span class=t>10</span>% more basic Skill Checks.<br><br>The good zone of basic Skill Checks is <span class=t>60</span>% smaller.",
-"i": "icons/IconPerks_unnervingPresence.png"
+"i": "icons/IconPerks_unnervingPresence.png",
+"o": "The Trapper"
 },
 {
 "n": "Unrelenting",
 "d": "Your missed basic-attack cooldown is <span class=t>40</span>% shorter.<br><br><br>Your successful basic-attack cooldown is <span class=t>10</span>% shorter.",
-"i": "icons/IconPerks_unrelenting.png"
+"i": "icons/IconPerks_unrelenting.png",
+"o": null
 },
 {
 "n": "Wandering Eye",
 "d": "Whenever you start chasing a Survivor, for the next <span class=t>5</span>s, you see the Auras of all other injured Survivors within <span class=t>20</span>m. Cooldown: <span class=t>30</span>s.",
-"i": "icons/IconPerks_WanderingEye.png"
+"i": "icons/IconPerks_WanderingEye.png",
+"o": "The Krasue"
 },
 {
 "n": "Weave Attunement",
 "d": "The first time each item is depleted, it is dropped.<br><br>While a Survivor is within <span class=t>12</span>m of a dropped item:<ul><li>You see their Aura.</li><li>They see the item's Aura.</li></ul><br><br>Whenever a Survivor picks-up an item, they gain <span class=k>Oblivious</span> for <span class=t>30</span>s.",
-"i": "icons/IconPerks_weaveAttunement.png"
+"i": "icons/IconPerks_weaveAttunement.png",
+"o": "The Lich"
 },
 {
 "n": "Whispers",
 "d": "While within <span class=t>24</span>m of a Survivor, you randomly hear whispers.<br><br><br>While more than <span class=t>24</span>m away from a Survivor, gain <span class=t>7</span>% <span class=k>Haste</span>.",
-"i": "icons/IconPerks_whispers.png"
+"i": "icons/IconPerks_whispers.png",
+"o": null
 },
 {
 "n": "Zanshin Tactics",
 "d": "Within <span class=t>32</span>m, you see the Auras of Pallets and windows.<br><br>Whenever a Survivor drops a Pallet, you see their Aura for <span class=t>5</span>s.",
-"i": "icons/IconPerks_zanshinTactics.png"
+"i": "icons/IconPerks_zanshinTactics.png",
+"o": "The Oni"
+}
+];
+const SURVIVORS = [
+{
+"n": "Dwight Fairfield",
+"i": "icons/S01_DwightFairfield_Portrait.png"
+},
+{
+"n": "Meg Thomas",
+"i": "icons/S02_MegThomas_Portrait.png"
+},
+{
+"n": "Claudette Morel",
+"i": "icons/S03_ClaudetteMorel_Portrait.png"
+},
+{
+"n": "Jake Park",
+"i": "icons/S04_JakePark_Portrait.png"
+},
+{
+"n": "Nea Karlsson",
+"i": "icons/S05_NeaKarlsson_Portrait.png"
+},
+{
+"n": "Laurie Strode",
+"i": "icons/S06_LaurieStrode_Portrait.png"
+},
+{
+"n": "Ace Visconti",
+"i": "icons/S07_AceVisconti_Portrait.png"
+},
+{
+"n": "William \"Bill\" Overbeck",
+"i": "icons/S08_BillOverbeck_Portrait.png"
+},
+{
+"n": "Feng Min",
+"i": "icons/S09_FengMin_Portrait.png"
+},
+{
+"n": "David King",
+"i": "icons/S10_DavidKing_Portrait.png"
+},
+{
+"n": "Kate Denson",
+"i": "icons/S13_KateDenson_Portrait.png"
+},
+{
+"n": "Quentin Smith",
+"i": "icons/S11_QuentinSmith_Portrait.png"
+},
+{
+"n": "Detective Tapp",
+"i": "icons/S12_DavidTapp_Portrait.png"
+},
+{
+"n": "Adam Francis",
+"i": "icons/S14_AdamFrancis_Portrait.png"
+},
+{
+"n": "Jeff Johansen",
+"i": "icons/S15_JeffJohansen_Portrait.png"
+},
+{
+"n": "Jane Romero",
+"i": "icons/S16_JaneRomero_Portrait.png"
+},
+{
+"n": "Ashley J. Williams",
+"i": "icons/S17_AshWilliams_Portrait.png"
+},
+{
+"n": "Nancy Wheeler",
+"i": "icons/S18_NancyWheeler_Portrait.png"
+},
+{
+"n": "Steve Harrington",
+"i": "icons/S19_SteveHarrington_Portrait.png"
+},
+{
+"n": "Yui Kimura",
+"i": "icons/S20_YuiKimura_Portrait.png"
+},
+{
+"n": "Zarina Kassir",
+"i": "icons/S21_ZarinaKassir_Portrait.png"
+},
+{
+"n": "Cheryl Mason",
+"i": "icons/S22_CherylMason_Portrait.png"
+},
+{
+"n": "Felix Richter",
+"i": "icons/S23_FelixRichter_Portrait.png"
+},
+{
+"n": "Élodie Rakoto",
+"i": "icons/S24_ElodieRakoto_Portrait.png"
+},
+{
+"n": "Lee Yun-jin",
+"i": "icons/S25_LeeYun-jin_Portrait.png"
+},
+{
+"n": "Jill Valentine",
+"i": "icons/S26_JillValentine_Portrait.png"
+},
+{
+"n": "Leon S. Kennedy",
+"i": "icons/S27_LeonScottKennedy_Portrait.png"
+},
+{
+"n": "Mikaela Reid",
+"i": "icons/S28_MikaelaReid_Portrait.png"
+},
+{
+"n": "Jonah Vasquez",
+"i": "icons/S29_JonahVasquez_Portrait.png"
+},
+{
+"n": "Yoichi Asakawa",
+"i": "icons/S30_YoichiAsakawa_Portrait.png"
+},
+{
+"n": "Haddie Kaur",
+"i": "icons/S31_HaddieKaur_Portrait.png"
+},
+{
+"n": "Ada Wong",
+"i": "icons/S32_AdaWong_Portrait.png"
+},
+{
+"n": "Rebecca Chambers",
+"i": "icons/S33_RebeccaChambers_Portrait.png"
+},
+{
+"n": "Vittorio Toscano",
+"i": "icons/S34_VittorioToscano_Portrait.png"
+},
+{
+"n": "Thalita Lyra",
+"i": "icons/S35_ThalitaLyra_Portrait.png"
+},
+{
+"n": "Renato Lyra",
+"i": "icons/S36_RenatoLyra_Portrait.png"
+},
+{
+"n": "Gabriel Soma",
+"i": "icons/S37_GabrielSoma_Portrait.png"
+},
+{
+"n": "Nicolas Cage",
+"i": "icons/S38_NicolasCage_Portrait.png"
+},
+{
+"n": "Ellen Ripley",
+"i": "icons/S39_EllenRipley_Portrait.png"
+},
+{
+"n": "Alan Wake",
+"i": "icons/S40_AlanWake_Portrait.png"
+},
+{
+"n": "Sable Ward",
+"i": "icons/S41_SableWard_Portrait.png"
+},
+{
+"n": "Aestri Yazar",
+"i": "icons/S42_TheTroupe_Portrait.png"
+},
+{
+"n": "Lara Croft",
+"i": "icons/S43_LaraCroft_Portrait.png"
+},
+{
+"n": "Trevor Belmont",
+"i": "icons/S44_TrevorBelmont_Portrait.png"
+},
+{
+"n": "Taurie Cain",
+"i": "icons/S45_TaurieCain_Portrait.png"
+},
+{
+"n": "Orela Rose",
+"i": "icons/S46_OrelaRose_Portrait.png"
+},
+{
+"n": "Rick Grimes",
+"i": "icons/S47_RickGrimes_Portrait.png"
+},
+{
+"n": "Michonne Grimes",
+"i": "icons/S48_MichonneGrimes_Portrait.png"
+},
+{
+"n": "Vee Boonyasak",
+"i": "icons/S49_VeeBoonyasak_Portrait.png"
+},
+{
+"n": "Dustin Henderson",
+"i": "icons/S50_DustinHenderson_Portrait.png"
+},
+{
+"n": "Eleven",
+"i": "icons/S51_Eleven_Portrait.png"
+},
+{
+"n": "Kwon Tae-young",
+"i": "icons/S52_KwonTae-young_Portrait.png"
+},
+{
+"n": "Shane Wiigwaas",
+"i": "icons/S53_ShaneWiigwaas_Portrait.png"
+},
+{
+"n": "Aurora Stardotter",
+"i": "icons/S54_AuroraStardotter_Portrait.png"
+},
+{
+"n": "Sienna Shaw",
+"i": "icons/S55_SiennaShaw_Portrait.png"
 }
 ];
 const KILLERS = [

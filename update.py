@@ -142,8 +142,26 @@ all_adds = [a for k in killers for a in k["a"]]
 for a in all_adds:
     a["url"] = urls.get(a["file"])
 
+strip_sport = lambda f: norm(re.sub(r"^(T_UI_)?S\d+_|_Portrait(\.png)?$", "", f))
+sports = {strip_sport(k): u for pre in ("S", "T_UI_S") for k, u in wiki_files(pre).items()
+          if k.endswith("_Portrait.png") and "ptb" not in k.lower()}
+ascii_ = lambda s: unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+survivors = [{"n": c["name"], "url": sports.get(norm(ascii_(c["name"])))} for c in schars]
+for s in survivors:
+    if not s["url"]:
+        last = norm(ascii_(s["n"]).split()[-1])
+        hits = [u for k, u in sports.items() if k.endswith(last)]
+        s["url"] = hits[0] if len(hits) == 1 else None
+todo = [s for s in survivors if not s["url"]]
+if todo:
+    pages = page_images([s["n"] for s in todo])
+    files = {s["n"]: next((f for f in pages[s["n"]][1] if re.match(r"File:(T UI )?S\d+ .*Portrait\.png$", f) and "ptb" not in f.lower()), None) for s in todo}
+    urls = file_urls([f for f in files.values() if f])
+    for s in todo:
+        s["url"] = urls.get(files[s["n"]])
+
 os.makedirs(ICONS, exist_ok=True)
-everything = surv + kill + killers + all_adds
+everything = surv + kill + killers + all_adds + survivors
 missing = [x["n"] for x in everything if not x["url"]]
 def dl(x):
     name = urllib.parse.unquote(x["url"].split("?")[0].rsplit("/", 1)[1]) if x["url"] else ""
@@ -214,8 +232,9 @@ changes = history[0] if history and history[0]["to"] == patch else None
 pick = lambda x, *k: {key: x[key] for key in k}
 data = {
     "PATCH": patch,
-    "SURV": [pick(p, "n", "d", "i") for p in surv],
-    "KILL": [pick(p, "n", "d", "i") for p in kill],
+    "SURV": [dict(pick(p, "n", "d", "i"), o=owner("surv", p["c"])) for p in surv],
+    "KILL": [dict(pick(p, "n", "d", "i"), o=owner("killer", p["c"])) for p in kill],
+    "SURVIVORS": [pick(s, "n", "i") for s in survivors],
     "KILLERS": [{"n": k["n"], "i": k["i"], "a": [pick(a, "n", "d", "r", "i") for a in k["a"]]} for k in killers],
     "HISTORY": history,
 }

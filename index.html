@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Perk Roulette</title>
+<meta name="description" content="Free Dead by Daylight loadout randomizer. Roll survivor perks for up to 4 players, or a killer with add-ons and perks. Skip what you don't own.">
+<meta name="theme-color" content="#b3151b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Perk Roulette">
+<meta property="og:title" content="Perk Roulette · DBD loadout randomizer">
+<meta property="og:description" content="Roll survivor perks for up to 4 players, or a killer with add-ons and perks. Skip what you don't own.">
+<meta property="og:url" content="https://mareklackowski.github.io/dbd_randomizer/">
+<meta property="og:image" content="https://mareklackowski.github.io/dbd_randomizer/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Perk Roulette: survivor and killer loadout randomizer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mareklackowski.github.io/dbd_randomizer/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 30 16 16 30 2 16z' fill='%23120a1a' stroke='%23e0262d' stroke-width='2.5'/%3E%3Cpath d='M16 9 23 16 16 23 9 16z' fill='%23b3151b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
@@ -353,6 +366,30 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
   display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
   gap: 6px; padding: 16px;
 }
+.tabs { display: flex; gap: 2px; padding: 3px; background: #08080a; border: 1px solid #2a282c; }
+.tabs button {
+  padding: 7px 14px; font-weight: 700; font-size: 13px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted); background: none; border: 0;
+}
+.tabs button:hover { color: #fff; }
+.tabs button[aria-selected="true"] { color: #fff; background: linear-gradient(180deg, #c3181f, #6e0b0f); }
+.poolhint { margin: 12px 16px 0; font-size: 13px; color: var(--muted); }
+.chargrid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+.charpick .port {
+  position: relative; width: 84px; height: 84px; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 40%, #2b1e24, #110f13 70%); border: 1px solid #36333a;
+}
+.charpick .port img { width: 100%; height: 100%; object-fit: contain; }
+.charpick.off { color: #555; }
+.charpick.off .port { filter: grayscale(1) brightness(.35); }
+.charpick.off .port::after {
+  content: ""; position: absolute; inset: 22%;
+  background:
+    linear-gradient(45deg, transparent 45%, var(--red-hi) 45% 55%, transparent 55%),
+    linear-gradient(-45deg, transparent 45%, var(--red-hi) 45% 55%, transparent 55%);
+}
+.pick.locked { cursor: not-allowed; color: #444; }
+.pick.locked .diamond { filter: grayscale(1) brightness(.25); }
 .pick {
   display: flex; flex-direction: column; align-items: center; gap: 2px;
   padding: 6px 2px; background: none; border: 1px solid transparent; color: var(--text);
@@ -640,12 +677,18 @@ button, [tabindex] { -webkit-tap-highlight-color: transparent; }
 <dialog id="dlg">
   <div class="bar">
     <h2>Perk pool <span id="count2"></span></h2>
-    <input id="search" type="search" placeholder="Search…" aria-label="Search perks">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="chars" id="tabChars">Characters</button>
+      <button type="button" role="tab" data-tab="perks">Perks</button>
+    </div>
+    <input id="search" type="search" placeholder="Search…" aria-label="Search">
     <button class="ghost" id="all">All</button>
     <button class="ghost" id="none">None</button>
     <button class="ghost" id="close">Close</button>
   </div>
-  <div class="grid" id="grid"></div>
+  <p class="poolhint" id="poolhint"></p>
+  <div class="grid chargrid" id="chargrid"></div>
+  <div class="grid" id="grid" hidden></div>
 </dialog>
 
 <script src="data.js"></script>
@@ -667,7 +710,18 @@ const excluded = {
 };
 const perksOf = () => role === "surv" ? SURV : KILL;
 const ex = () => excluded[role];
-const pool = () => perksOf().filter(p => !ex().has(p.n));
+const charsEx = {
+  surv: new Set(store.get("dbd-chars-surv", [])),
+  killer: new Set(store.get("dbd-chars-killer", [])),
+};
+const cex = () => charsEx[role];
+const charsOf = () => typeof SURVIVORS !== "undefined" && role === "surv" ? SURVIVORS : KILLERS;
+const lockedPerk = p => p.o && cex().has(p.o);
+const pool = () => perksOf().filter(p => !ex().has(p.n) && !lockedPerk(p));
+const killerPool = () => {
+  const ks = KILLERS.filter(k => !charsEx.killer.has(k.n));
+  return ks.length ? ks : KILLERS;
+};
 
 function shuffle(a) {
   for (let i = a.length - 1; i > 0; i--) {
@@ -792,8 +846,8 @@ async function roll() {
     return r.slots.map((s, i) => spin(s, pick[i], 900 + i * 350 + p * 150, avail));
   });
   if (role === "killer") {
-    const k = opts.killer ? rnd(KILLERS) : KILLERS[opts.pick];
-    spins.push(opts.killer ? spin(killerSlot, k, 900, KILLERS) : (showKiller(k), Promise.resolve()));
+    const k = opts.killer ? rnd(killerPool()) : KILLERS[opts.pick];
+    spins.push(opts.killer ? spin(killerSlot, k, 900, killerPool()) : (showKiller(k), Promise.resolve()));
     spins.push(...spinAddons(k, opts.killer ? 1100 : 600));
   }
   $("roll").disabled = true;
@@ -933,8 +987,9 @@ function applyPlayers() {
 }
 
 function rerollKiller() {
-  const k = rnd(KILLERS.filter(k => k !== killerSlot.item));
-  spin(killerSlot, k, 700, KILLERS);
+  const ks = killerPool().filter(k => k !== killerSlot.item);
+  const k = rnd(ks.length ? ks : killerPool());
+  spin(killerSlot, k, 700, killerPool());
   spinAddons(k, 900);
 }
 
@@ -950,27 +1005,61 @@ function rerollAddon(i) {
 }
 
 let picks = [];
+let chars = [], tab = "chars";
 function buildPool() {
   $("grid").textContent = "";
+  $("chargrid").textContent = "";
   $("search").value = "";
   picks = perksOf().map(p => {
     const b = document.createElement("button");
     b.className = "pick";
-    b.title = p.n;
     b.innerHTML = `<div class="diamond"><img loading="lazy" src="${p.i}" alt=""></div><span></span>`;
     b.lastChild.textContent = p.n;
-    b.onclick = () => { ex().has(p.n) ? ex().delete(p.n) : ex().add(p.n); refresh(); };
+    b.onclick = () => {
+      if (lockedPerk(p)) return;
+      ex().has(p.n) ? ex().delete(p.n) : ex().add(p.n);
+      refresh();
+    };
     $("grid").append(b);
     return [p, b];
   });
+  chars = charsOf().map(c => {
+    const b = document.createElement("button");
+    b.className = "pick charpick";
+    b.innerHTML = `<div class="port"><img loading="lazy" src="${c.i}" alt=""></div><span></span>`;
+    b.lastChild.textContent = c.n;
+    b.onclick = () => { cex().has(c.n) ? cex().delete(c.n) : cex().add(c.n); refresh(); };
+    $("chargrid").append(b);
+    return [c, b];
+  });
+  showTab(tab);
   refresh();
 }
 
+function showTab(t) {
+  tab = t;
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
+  $("chargrid").hidden = t !== "chars";
+  $("grid").hidden = t !== "perks";
+  $("poolhint").textContent = t === "chars"
+    ? (role === "surv" ? "Untick survivors you don't own: their perks won't be rolled." : "Untick killers you don't own: they won't be rolled, and neither will their perks.")
+    : "Fine-tune single perks. Greyed out perks belong to characters you unticked.";
+  $("search").value = "";
+  $("search").oninput({ target: $("search") });
+}
+
 function refresh() {
-  picks.forEach(([p, b]) => b.classList.toggle("off", ex().has(p.n)));
+  picks.forEach(([p, b]) => {
+    const locked = lockedPerk(p);
+    b.classList.toggle("locked", !!locked);
+    b.classList.toggle("off", !locked && ex().has(p.n));
+    b.title = locked ? `${p.n} (${p.o} is unticked)` : p.n;
+  });
+  chars.forEach(([c, b]) => b.classList.toggle("off", cex().has(c.n)));
   const all = perksOf().length;
-  $("count").textContent = $("count2").textContent = `${all - ex().size}/${all}`;
+  $("count").textContent = $("count2").textContent = `${pool().length}/${all}`;
   store.set(role === "surv" ? "dbd-excluded" : "dbd-excluded-killer", [...ex()]);
+  store.set("dbd-chars-" + role, [...cex()]);
 }
 
 function applyOpts() {
@@ -1030,10 +1119,15 @@ addEventListener("pageshow", applyOpts);
 document.querySelectorAll(".role button").forEach(b => b.onclick = () => b.dataset.role !== role && setRole(b.dataset.role));
 $("search").oninput = e => {
   const q = e.target.value.trim().toLowerCase();
-  picks.forEach(([p, b]) => b.hidden = q && !p.n.toLowerCase().includes(q));
+  (tab === "chars" ? chars : picks).forEach(([p, b]) => b.hidden = q && !p.n.toLowerCase().includes(q));
 };
-$("all").onclick = () => { ex().clear(); refresh(); };
-$("none").onclick = () => { perksOf().forEach(p => ex().add(p.n)); refresh(); };
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
+$("all").onclick = () => { (tab === "chars" ? cex() : ex()).clear(); refresh(); };
+$("none").onclick = () => {
+  if (tab === "chars") charsOf().forEach(c => cex().add(c.n));
+  else perksOf().forEach(p => ex().add(p.n));
+  refresh();
+};
 $("pool").onclick = () => $("dlg").showModal();
 $("close").onclick = () => $("dlg").close();
 $("dlg").onclick = e => { if (e.target === $("dlg")) $("dlg").close(); };
