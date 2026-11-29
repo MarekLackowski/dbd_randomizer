@@ -182,6 +182,7 @@ def owner(role, c):
     if role == "surv" and isinstance(c, int) and 0 <= c < len(schars): return schars[c]["name"]
     if role == "killer" and str(c) in kchars: return kchars[str(c)]["name"]
 
+loose = lambda d: re.sub(r"[.,;:!?]+(?=\s|<|$)", "", re.sub(r"\s+", " ", d)).strip()
 snap = lambda x, *keys: {k: x[k] for k in ("n", "d", "i") + keys}
 
 def patch_changes():
@@ -194,7 +195,7 @@ def patch_changes():
             if p["n"] not in before: by_owner.setdefault(owner(role, p["c"]), []).append(snap(p))
         ch["chars"] += [{"n": o, "role": role, "perks": ps, "addons": []} for o, ps in by_owner.items() if o]
         ch["new"][role] = by_owner.get(None, [])
-        ch["changed"][role] = [dict(snap(p), old=before[p["n"]]) for p in lst if p["n"] in before and before[p["n"]] != p["d"]]
+        ch["changed"][role] = [dict(snap(p), old=before[p["n"]]) for p in lst if p["n"] in before and loose(before[p["n"]]) != loose(p["d"])]
         ch["removed"][role] = sorted(before.keys() - {p["n"] for p in lst})
     old_k = {k["n"]: {a["n"]: a["d"] for a in k["a"]} for k in old.get("KILLERS", [])}
     for k in killers:
@@ -208,7 +209,7 @@ def patch_changes():
         o = old_k[k["n"]]
         for a in k["a"]:
             if a["n"] not in o: ch["addons"]["new"].append(dict(snap(a, "r"), k=k["n"]))
-            elif o[a["n"]] != a["d"]: ch["addons"]["changed"].append(dict(snap(a, "r"), k=k["n"], old=o[a["n"]]))
+            elif loose(o[a["n"]]) != loose(a["d"]): ch["addons"]["changed"].append(dict(snap(a, "r"), k=k["n"], old=o[a["n"]]))
         ch["addons"]["removed"] += [{"k": k["n"], "n": n} for n in sorted(o.keys() - {a["n"] for a in k["a"]})]
     for c in ch["chars"]:
         if c["role"] == "killer": c["i"] = next((k["i"] for k in killers if k["n"] == c["n"]), "")

@@ -8052,12 +8052,6 @@ const HISTORY = [
 "old": "Whenever a Generator is completed, when the Killer gets within <span class=t>20</span>m of you, for <span class=t>15</span>s:<ul><li>You see the Auras of Pallets and Windows within <span class=t>32</span>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>"
 },
 {
-"n": "Do No Harm",
-"d": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>",
-"i": "icons/T_UI_iconsPerks_DoNoHarm.png",
-"old": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks, grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>"
-},
-{
 "n": "Slippery Meat",
 "d": "Other Survivors unhook you <span class=t>75</span>% faster.<br><br><br>Whenever you are unhooked, you gain <span class=t>7</span>% more Haste.",
 "i": "icons/IconPerks_slipperyMeat.png",

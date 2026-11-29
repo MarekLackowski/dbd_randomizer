@@ -3,7 +3,6 @@ const VERDICTS = {
   "surv": {
     "Calm Spirit": "buff",
     "Dark Sense": "buff",
-    "Do No Harm": "adjusted",
     "Slippery Meat": "adjusted"
   },
   "killer": {
