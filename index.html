@@ -486,6 +486,8 @@ html { background: var(--bg); }
   border-bottom: 1px solid rgba(0, 0, 0, .5);
   border-bottom: 1px solid color-mix(in srgb, var(--c) 60%, #000);
 }
+.atiphead { display: flex; align-items: center; gap: 12px; }
+.atiphead .square { --q: 52px; }
 .atiphead b { display: block; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 2px #000; }
 .atiphead span { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
 .atipbody { padding: 12px 14px; font-size: 13.5px; }
@@ -1095,6 +1097,8 @@ function perkHtml(p, inner, cls = "", v = "", box) {
   return `<div class="pnperk ${cls} ${v}"><div class="pnicon">${box}${v ? `<span class="pnbadge">${VICON[v]}</span>` : ""}</div>
     <div><b class="pname">${esc(p.n)}${v ? `<span class="pnverdict">${v.toUpperCase()}</span>` : ""}</b>${inner}</div></div>`;
 }
+const RANK = { visceral: 0, veryrare: 1, rare: 2, uncommon: 3, common: 4 };
+const byRarity = list => list.slice().sort((a, b) => (RANK[a.r] ?? 9) - (RANK[b.r] ?? 9) || a.n.localeCompare(b.n));
 const tips = [];
 const addHtml = a => {
   tips.push(a);
@@ -1115,7 +1119,7 @@ function renderNotes(idx) {
       h += `<article class="hero"><div class="heroimg"><img src="${esc(c.i)}" alt=""></div><div>
         <div class="herotag">New ${c.role === "killer" ? "Killer" : "Survivor"}</div><h3>${esc(c.n)}</h3>
         ${c.perks.map(p => perkHtml(p, `<div class="desc">${p.d}</div>`)).join("")}
-        ${c.addons && c.addons.length ? `<details class="pnhero-adds"><summary>${c.addons.length} add-ons</summary><div class="pnadds">${c.addons.map(addHtml).join("")}</div></details>` : ""}
+        ${c.addons && c.addons.length ? `<details class="pnhero-adds"><summary>${c.addons.length} add-ons</summary><div class="pnadds">${byRarity(c.addons).map(addHtml).join("")}</div></details>` : ""}
       </div></article>`;
     }
     h += `</section>`;
@@ -1133,7 +1137,7 @@ function renderNotes(idx) {
   const A = C.addons;
   if (A.new.length || A.changed.length || A.removed.length) {
     h += `<section class="pnsec"><h3>Add-on changes</h3>`;
-    if (A.new.length) h += `<h4>New</h4><div class="pnadds">${A.new.map(addHtml).join("")}</div>`;
+    if (A.new.length) h += `<h4>New</h4><div class="pnadds">${byRarity(A.new).map(addHtml).join("")}</div>`;
     if (A.changed.length) h += `<h4>Updated</h4><div class="pnupd">` + byVerdict("addons", A.changed, x => x.k + ": " + x.n).map(([x, v]) =>
       perkHtml(x, `<div class="pnsub">${esc(x.k)}</div>${diffHtml(x)}`, "upd", v, `<div class="square ${x.r}"><img src="${esc(x.i)}" alt=""></div>`)).join("") + `</div>`;
     if (A.removed.length) h += `<h4>Removed</h4><ul class="pnlist">${A.removed.map(x => `<li>${esc(x.k)}: ${esc(x.n)}</li>`).join("")}</ul>`;
@@ -1152,7 +1156,7 @@ function showTip(el) {
   if (!a) return;
   const [label, color] = RARITY[a.r] || [a.r, "#777"];
   atip.style.setProperty("--c", color);
-  atip.innerHTML = `<div class="atiphead"><b>${esc(a.n)}</b><span>${label} add-on</span></div><div class="atipbody desc">${a.d}</div>`;
+  atip.innerHTML = `<div class="atiphead"><div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div><div><b>${esc(a.n)}</b><span>${label} add-on</span></div></div><div class="atipbody desc">${a.d}</div>`;
   atip.hidden = false;
   const r = el.getBoundingClientRect(), t = atip.getBoundingClientRect();
   let top = r.top - t.height - 8;
