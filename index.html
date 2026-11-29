@@ -369,14 +369,28 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
   .roll { padding: 16px 40px; }
 }
 .pnbtn {
-  padding: 0; font: inherit; font-weight: 700; letter-spacing: .06em;
-  color: var(--muted); background: none; border: 0; cursor: pointer;
+  --cut: 12px;
+  position: absolute; top: 16px; left: 16px; z-index: 5;
+  padding: 13px 24px 13px 22px;
+  font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+  color: #cfcac2; background: linear-gradient(180deg, #19171b, #0c0b0d); border: 0;
+  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% 100%, var(--cut) 100%);
+  filter: drop-shadow(0 6px 16px #000);
+  transition: color .2s, background .2s;
 }
-.pnbtn:hover { color: #fff; }
-.pntag {
-  margin-left: 3px; padding: 1px 5px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
-  color: #fff; background: var(--red); vertical-align: 1px;
+.pnbtn span { margin-left: 6px; color: var(--gold); }
+.pnbtn:hover { color: #fff; background: linear-gradient(180deg, #2a1418, #120a0c); }
+@media (max-width: 640px) {
+  .pnbtn { top: 70px; left: 50%; transform: translateX(-50%); padding: 9px 20px; font-size: 12px; }
+  header { padding-top: 124px; }
 }
+
+html, dialog, .kmenu { scrollbar-width: thin; scrollbar-color: #3a3640 transparent; }
+html { background: var(--bg); }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2e2b33; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--red); }
 
 .pn {
   width: min(1000px, calc(100% - 24px)); max-height: calc(100% - 32px);
@@ -447,6 +461,8 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
 </style>
 </head>
 <body>
+<button class="pnbtn" id="pnbtn" type="button" hidden>Patch notes <span id="pnver"></span></button>
+
 <nav class="role" aria-label="Role">
   <button data-role="surv"><img src="icons/role_survivor.png" alt="">Survivor</button>
   <button data-role="killer"><img src="icons/role_killer.png" alt="">Killer</button>
@@ -491,7 +507,7 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
 </main>
 
 <footer>
-  <button class="pnbtn" id="pnbtn" type="button">PATCH <span id="patch"></span> <span class="pntag">notes</span></button> · made by Marek Lackowski ·
+  <b>PATCH <span id="patch"></span></b> · made by Marek Lackowski ·
   <a href="https://ko-fi.com/mareklackowski" target="_blank" rel="noopener">buy me a coffee</a><br>
   Dead by Daylight, its icons, artwork and game text are trademarks and property of Behaviour Interactive Inc.
   This is an unofficial fan project, not affiliated with or endorsed by Behaviour Interactive.
@@ -946,7 +962,7 @@ function renderNotes() {
   const C = CHANGES;
   const perk = (role, n) => (role === "surv" ? SURV : KILL).find(p => p.n === n);
   let h = `<header class="pnhead"><div class="pnkicker">Patch notes</div>
-    <h2 id="pnTitle">Patch <span>${esc(C.to)}</span></h2><div class="pnsub">Everything new and changed since ${esc(C.from)}</div></header>`;
+    <h2 id="pnTitle">Patch <span>${esc(C.to)}</span></h2></header>`;
   if (C.chars.length) {
     h += `<section class="pnsec"><h3>New characters</h3>`;
     for (const c of C.chars) {
@@ -991,7 +1007,10 @@ function renderNotes() {
   $("pnbody").innerHTML = h;
 }
 
-if (typeof CHANGES === "undefined" || !CHANGES) $("pnbtn").querySelector(".pntag").hidden = true;
+if (typeof CHANGES !== "undefined" && CHANGES) {
+  $("pnbtn").hidden = false;
+  $("pnver").textContent = CHANGES.to;
+}
 $("pnbtn").onclick = () => {
   if (typeof CHANGES === "undefined" || !CHANGES) return;
   if (!$("pnbody").innerHTML) renderNotes();
