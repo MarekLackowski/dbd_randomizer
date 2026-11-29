@@ -7310,29 +7310,178 @@ const KILLERS = [
 ]
 }
 ];
-const CHANGES = {
+const HISTORY = [
+{
 "from": "10.2.2",
 "to": "10.3.0",
+"date": "2026-11-28",
 "chars": [
 {
 "n": "Sienna Shaw",
 "role": "surv",
+"i": "icons/S55_SiennaShaw_Portrait.png",
 "perks": [
-"Best Gift Ever",
-"Shared Trauma",
-"Valkyrie's Rage"
+{
+"n": "Best Gift Ever",
+"d": "At the start of the trial, you earn <span class=t>6</span> Tokens.<br><br>The first time you drop an Item of each type, spend <b>1</b> Token, then the dropped item is consumed. Then, based on the item's type:<ul><li>Flashlight: Whenever you stun the Killer, they are also blinded for <span class=t>2</span>s.</li><li>Fog Vial: Whenever you fast-vault, for <span class=t>5</span>s, your Scratch Marks disappear <span class=t>50</span>% faster.</li><li>Key: You gain +<span class=t>1</span> rummage on each chest.</li><li>Map: Auras you see for a duration last +<span class=t>1</span>s.</li><li>Medkit: While healing another Survivor, you also gain healing progress at <span class=t>25</span>% speed.</li><li>Toolbox: You see the Auras of the <span class=t>3</span> Generators closest to each other.</li></ul>",
+"i": "icons/T_UI_iconsPerks_BestGiftEver.png"
+},
+{
+"n": "Shared Trauma",
+"d": "Whenever you take a protection hit, all Survivors within <span class=t>12</span>m recover from <span class=k>Exhausted</span> while running for <span class=t>40</span>s.<br><br>Within <span class=t>32</span>m, you see the Auras of <span class=k>Exhausted</span> Survivors.",
+"i": "icons/T_UI_iconsPerks_SharedTrauma.png"
+},
+{
+"n": "Valkyrie's Rage",
+"d": "After being chased for <span class=t>30</span>s, the next time you Pallet-stun the Killer, they are stunned for <span class=t>75</span>% longer.",
+"i": "icons/T_UI_iconsPerks_ValkyriesRage.png"
+}
 ],
-"i": "icons/S55_SiennaShaw_Portrait.png"
+"addons": []
 },
 {
 "n": "The Terrifier",
 "role": "killer",
+"i": "icons/K45_TheTerrifier_Portrait.png",
 "perks": [
-"Funny Business",
-"Kill Spree",
-"Laughingstock"
+{
+"n": "Funny Business",
+"d": "Whenever you damage a Generator, you gain <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>10</span>s and one of the following occurs at random:<ul><li>You retain your <span class=t>10</span>% <span class=k>Haste</span> for <span class=t>5</span>s longer.</li><li>You get stunned for <span class=t>2</span>s.</li><li>The affected Generator is blocked for <span class=t>30</span>s.</li><li>Confetti! But nothing happens.</li></ul><br><br>Cooldown: <span class=t>40</span>s.<br><br>The same effect cannot happen twice in a row.",
+"i": "icons/T_UI_iconsPerks_FunnyBusiness.png"
+},
+{
+"n": "Kill Spree",
+"d": "When all remaining Survivors have <span class=t>2</span> Hook States and all Generators are completed, you can kill Survivors.<br><br>While killing a Survivor, both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after <span class=t>20</span>s.",
+"i": "icons/T_UI_iconsPerks_KillSpree.png"
+},
+{
+"n": "Laughingstock",
+"d": "Survivors within <span class=t>12</span>m of a completed Generator:<li>Gain <span class=k>Exhausted</span>.</li><li>Gain <span class=k>Oblivious</span>.</li><br><br>When they leave this range, the effect ends after <span class=t>5</span>s.<br><br>You see the Auras of completed Generators.",
+"i": "icons/T_UI_iconsPerks_Laughingstock.png"
+}
 ],
-"i": "icons/K45_TheTerrifier_Portrait.png"
+"addons": [
+{
+"n": "Blackened Heart",
+"d": "After <b>Taunting</b> a <b>Terrified</b> Survivor, the next time you down a Survivor with a <b>Toy</b>, that <b>Toy</b> gains 1 extra <b>Deadliness</b> point.",
+"i": "icons/T_UI_iconAddon_BlackenedHeart.png",
+"r": "common"
+},
+{
+"n": "Wacky Jacks",
+"d": "The amount of <b>Deadliness</b> required for a <b>Toy</b> to reach <b>Maximum Deadliness</b> will not exceed <b>5</b> points.",
+"i": "icons/T_UI_iconAddon_WackyJacks.png",
+"r": "veryrare"
+},
+{
+"n": "Bottle of Bleach",
+"d": "Decreases</b> <b>Torture</b>'s decay rate by <b>15%</b>.",
+"i": "icons/T_UI_iconAddon_BottleOfBleach.png",
+"r": "common"
+},
+{
+"n": "Allie's Scalp",
+"d": "Once per trial, downing a <b>Tortured</b> Survivor with a basic-attack applies <b>Terrified</b>.",
+"i": "icons/T_UI_iconAddon_AlliesScalp.png",
+"r": "common"
+},
+{
+"n": "Burnt Wings",
+"d": "Increases</b> the duration of Flames by <b>5 seconds</b>.<br><br>When you <b>Torture</b> a Survivor, the <b>Bag of Toys</b> is guaranteed to contain the <b>Flamethrower</b> on the next search.",
+"i": "icons/T_UI_iconAddon_BurntWings.png",
+"r": "uncommon"
+},
+{
+"n": "Brooke's Pustule",
+"d": "Increases the size of the <b>Acid Puddle</b> by up to <b>100%</b> based on the distance the Acid falls, reaching its maximum after falling <b>6 meters</b>.<br><br>When you <b>Torture</b> a Survivor, the <b>Bag of Toys</b> is guaranteed to contain the <b>Acid Bottle</b> on the next search.",
+"i": "icons/T_UI_iconAddon_BrooksPustule.png",
+"r": "uncommon"
+},
+{
+"n": "Bloodstained Bullet",
+"d": "Shooting a Survivor with the <b>Handgun</b> from farther than <b>16m</b> grants <b>10% Haste</b> for <b>10 seconds</b>.<br><br>When you <b>Torture</b> a Survivor, the <b>Bag of Toys</b> is guaranteed to contain the <b>Handgun</b> on the next search.",
+"i": "icons/T_UI_iconAddon_BloodstainedBullet.png",
+"r": "uncommon"
+},
+{
+"n": "Sienna's Flesh",
+"d": "Increases</b> the <b>Flail</b>'s maximum reach by <b>20%</b>.<br><br>When you <b>Torture</b> a Survivor, the <b>Bag of Toys</b> is guaranteed to contain the <b>Flail</b> on the next search.",
+"i": "icons/T_UI_iconAddon_SiennasFlesh.png",
+"r": "uncommon"
+},
+{
+"n": "Shiny Tricycle",
+"d": "When multiple Survivors are detected by the <b>Bike Horn</b>, reveal the <b>Aura</b> of all other Survivors for <b>5 seconds</b>.<br><br>When you <b>Torture</b> a Survivor, the <b>Bag of Toys</b> is guaranteed to contain the <b>Bike Horn</b> on the next search.",
+"i": "icons/T_UI_iconAddon_ShinyTricycle.png",
+"r": "uncommon"
+},
+{
+"n": "Victoria's Eye",
+"d": "Directly hitting a Survivor with <b>Fire</b> or <b>Acid</b> reveals their <b>Aura</b> for <b>5 seconds</b>.",
+"i": "icons/T_UI_iconAddon_VictoriasEye.png",
+"r": "rare"
+},
+{
+"n": "Dead Opossum",
+"d": "Hitting a healthy Survivor with the <b>Handgun</b> or <b>Flail</b> causes all other Survivors within <b>24m</b> to scream and reveal their location for <b>3 seconds</b>.",
+"i": "icons/T_UI_iconAddon_DeadOpossum.png",
+"r": "rare"
+},
+{
+"n": "Candy Head Bowl",
+"d": "When a Survivor is detected with the <b>Bike Horn</b>, reset the <b>Bag of Toys</b>' cooldown.",
+"i": "icons/T_UI_iconAddon_CandyHeadBowl.png",
+"r": "rare"
+},
+{
+"n": "Mike's Phone",
+"d": "Hitting a non-regressing Generator with a <b>Toy</b> special-breaks it.",
+"i": "icons/T_UI_iconAddon_MikesPhone.png",
+"r": "common"
+},
+{
+"n": "Thornton Salt",
+"d": "<b><br><br></b> While injured Survivors are <b>Tortured</b>, they gain <b>Mangled</b> and <b>Hemorrhage</b>. These effects linger for <b>40 seconds</b> after <b>Torture</b> is removed.",
+"i": "icons/T_UI_iconAddon_ThorntonSalt.png",
+"r": "rare"
+},
+{
+"n": "Duct Tape",
+"d": "Equipping a <b>Toy</b> within <b>0.5 seconds</b> of opening the <b>Bag of Toys</b> reduces its cooldown by <b>4 seconds</b>.",
+"i": "icons/T_UI_iconAddon_DuctTape.png",
+"r": "visceral"
+},
+{
+"n": "Art Crispies",
+"d": "Whenever you <b>Torture</b> a Survivor, you both gain a random amount of <b>Haste</b> between <b>5%</b> and <b>15%</b> for <b>5 seconds</b>.",
+"i": "icons/T_UI_iconAddon_ArtCrispies.png",
+"r": "veryrare"
+},
+{
+"n": "Explosive Gift",
+"d": "For each <b>Toy</b> with maximum <b>Deadliness</b>, reduce your Terror Radius by <b>12%</b>.",
+"i": "icons/T_UI_iconAddon_ExplosiveGift.png",
+"r": "veryrare"
+},
+{
+"n": "Jonathan's Skull",
+"d": "Damaging or <b>Torturing</b> a Survivor with a <b>Toy</b> grants a Token, up to <b>5</b>.<br><br><b>Taunting</b> spends all Tokens then, if at least <b>1</b> Token was spent, reveals the Auras of all Survivors within <b>10 meters</b> plus <b>5 meters</b> per Token for <b>6 seconds</b>.",
+"i": "icons/T_UI_iconAddon_JonathansSkull.png",
+"r": "veryrare"
+},
+{
+"n": "Emily",
+"d": "<b>Toys</b> available in the <b>Bag of Toys</b> appear in a set order: <b>Bike Horn</b>, <b>Handgun</b>, <b>Flamethrower</b>, <b>Flail</b>, <b>Acid Bottle</b>.",
+"i": "icons/T_UI_iconAddon_Emily.png",
+"r": "rare"
+},
+{
+"n": "The Ninth Circle",
+"d": "Each time you <b>Taunt</b> a <b>Terrified</b> Survivor for the first time, gain a Token, up to <b>4</b>.<br><br>When the Exit Gates are powered, if you have <b>4 Tokens</b>, reduce the cooldown of the <b>Bag of Toys</b> to <b>1 second</b>.",
+"i": "icons/T_UI_iconAddon_TheNinthCircle.png",
+"r": "visceral"
+}
+]
 }
 ],
 "new": {
@@ -7343,36 +7492,52 @@ const CHANGES = {
 "surv": [
 {
 "n": "Calm Spirit",
+"d": "You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and <span class=t>25</span>% faster.",
+"i": "icons/IconPerks_calmSpirit.png",
 "old": "You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and <span class=t>10</span>% faster."
 },
 {
 "n": "Dark Sense",
+"d": "When the trial starts, and after a Generator is completed, you earn <span class=t>1</span> Token, up to <span class=t>5</span>.<br><br><br>When the Killer gets within <span class=t>20</span>m of you, spend <span class=t>1</span> Token. Then, for the next <span class=t>15</span>s:<ul><li>You see the Auras of Pallets and Windows within <span class=t>32</span>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>",
+"i": "icons/IconPerks_darkSense.png",
 "old": "Whenever a Generator is completed, when the Killer gets within <span class=t>20</span>m of you, for <span class=t>15</span>s:<ul><li>You see the Auras of Pallets and Windows within <span class=t>32</span>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>"
 },
 {
 "n": "Do No Harm",
+"d": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>",
+"i": "icons/T_UI_iconsPerks_DoNoHarm.png",
 "old": "While healing another Survivor, for each Hook State they have:<ul><li>You heal <span class=t>40</span>% faster.</li><li>Great basic Skill Checks, grant <span class=t>3</span>% more progress.</li><li>Basic Skill Checks are <span class=t>5</span>% more likely to appear.</li></ul>"
 },
 {
 "n": "Slippery Meat",
+"d": "Other Survivors unhook you <span class=t>75</span>% faster.<br><br><br>Whenever you are unhooked, you gain <span class=t>7</span>% more Haste.",
+"i": "icons/IconPerks_slipperyMeat.png",
 "old": "Other Survivors unhook you <span class=t>100</span>% faster.<br><br><br>Whenever you are unhooked, you gain <span class=t>5</span>% more Haste."
 }
 ],
 "killer": [
 {
 "n": "Dark Arrogance",
+"d": "You basic-vault Windows <span class=t>15</span>% faster.<br><br>Your successful basic-attack cooldown is <span class=t>15</span>% shorter.<br><br>Whenever you are blinded or Pallet-stunned the duration is <span class=t>15</span>% longer.",
+"i": "icons/IconPerks_darkArrogance.png",
 "old": "You basic-vault Windows <span class=t>25</span>% faster.<br><br>Your missed basic-attack cooldown is <span class=t>25</span>% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <span class=t>25</span>% longer."
 },
 {
 "n": "Ravenous",
+"d": "The first time you hook each Survivor, you earn <span class=t>1</span> Token. For each Token:<li>Gain <span class=t>4</span>% <span class=k>Haste</span> while carrying a Survivor.</li><li>Hook Survivors <span class=t>4</span>% faster.</li><br><br>When you have <span class=t>4</span> Tokens, all Survivors:<li>Scream.</li><li>Gain <span class=k>Exposed</span> for <span class=t>70</span>s.</li>",
+"i": "icons/IconPerks_Ravenous.png",
 "old": "The first time you hook each Survivor, you earn <span class=t>1</span> Token. For each Token:<li>Gain <span class=t>4</span>% <span class=k>Haste</span> while carrying a Survivor.</li><li>Hook Survivors <span class=t>4</span>% faster.</li><br><br>When you have <span class=t>4</span> Tokens, all Survivors:<li>Scream.</li><li>Gain <span class=k>Exposed</span> for <span class=t>90</span>s.</li>"
 },
 {
 "n": "Scourge Hook: Monstrous Shrine",
+"d": "When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul><br><br><br>While you are at least <span class=t>24</span>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <span class=t>200</span>% speed.<br><br><br>When the Survivor is no longer hooked this effect ends in <span class=t>30</span>s.",
+"i": "icons/IconPerks_scourgeHookMonstrousShrine.png",
 "old": "When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul><br><br><br>While you are at least <span class=t>24</span>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <span class=t>200</span>% speed."
 },
 {
 "n": "Whispers",
+"d": "While within <span class=t>24</span>m of a Survivor, you randomly hear whispers.<br><br><br>While more than <span class=t>24</span>m away from a Survivor, gain <span class=t>7</span>% <span class=k>Haste</span>.",
+"i": "icons/IconPerks_whispers.png",
 "old": "While within <span class=t>24</span>m of a Survivor, you randomly hear whispers.<br><br><br>While more than <span class=t>24</span>m away from a Survivor, gain <span class=t>5</span>% <span class=k>Haste</span>."
 }
 ]
@@ -7386,4 +7551,5 @@ const CHANGES = {
 "changed": [],
 "removed": []
 }
-};
+}
+];

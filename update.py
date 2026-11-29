@@ -1,4 +1,4 @@
-import json, re, os, time, difflib, unicodedata, urllib.error, urllib.request, urllib.parse
+import json, re, os, time, datetime, difflib, unicodedata, urllib.error, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 out = os.path.dirname(os.path.abspath(__file__))
@@ -164,27 +164,33 @@ def owner(role, c):
     if role == "surv" and isinstance(c, int) and 0 <= c < len(schars): return schars[c]["name"]
     if role == "killer" and str(c) in kchars: return kchars[str(c)]["name"]
 
+snap = lambda x, *keys: {k: x[k] for k in ("n", "d", "i") + keys}
+
 def patch_changes():
-    ch = {"from": old.get("PATCH"), "to": patch, "chars": [], "new": {}, "changed": {}, "removed": {},
-          "addons": {"new": [], "changed": [], "removed": []}}
+    ch = {"from": old.get("PATCH"), "to": patch, "date": datetime.date.today().isoformat(),
+          "chars": [], "new": {}, "changed": {}, "removed": {}, "addons": {"new": [], "changed": [], "removed": []}}
     for role, key, lst in (("surv", "SURV", surv), ("killer", "KILL", kill)):
         before = {p["n"]: p["d"] for p in old.get(key, [])}
         by_owner = {}
         for p in lst:
-            if p["n"] not in before: by_owner.setdefault(owner(role, p["c"]), []).append(p["n"])
-        ch["chars"] += [{"n": o, "role": role, "perks": names} for o, names in by_owner.items() if o]
+            if p["n"] not in before: by_owner.setdefault(owner(role, p["c"]), []).append(snap(p))
+        ch["chars"] += [{"n": o, "role": role, "perks": ps, "addons": []} for o, ps in by_owner.items() if o]
         ch["new"][role] = by_owner.get(None, [])
-        ch["changed"][role] = [{"n": p["n"], "old": before[p["n"]]} for p in lst if p["n"] in before and before[p["n"]] != p["d"]]
+        ch["changed"][role] = [dict(snap(p), old=before[p["n"]]) for p in lst if p["n"] in before and before[p["n"]] != p["d"]]
         ch["removed"][role] = sorted(before.keys() - {p["n"] for p in lst})
     old_k = {k["n"]: {a["n"]: a["d"] for a in k["a"]} for k in old.get("KILLERS", [])}
     for k in killers:
         if k["n"] not in old_k:
-            if not any(c["n"] == k["n"] for c in ch["chars"]): ch["chars"].append({"n": k["n"], "role": "killer", "perks": []})
+            c = next((c for c in ch["chars"] if c["n"] == k["n"]), None)
+            if not c:
+                c = {"n": k["n"], "role": "killer", "perks": []}
+                ch["chars"].append(c)
+            c["addons"] = [snap(a, "r") for a in k["a"]]
             continue
         o = old_k[k["n"]]
         for a in k["a"]:
-            if a["n"] not in o: ch["addons"]["new"].append({"k": k["n"], "n": a["n"]})
-            elif o[a["n"]] != a["d"]: ch["addons"]["changed"].append({"k": k["n"], "n": a["n"], "old": o[a["n"]]})
+            if a["n"] not in o: ch["addons"]["new"].append(dict(snap(a, "r"), k=k["n"]))
+            elif o[a["n"]] != a["d"]: ch["addons"]["changed"].append(dict(snap(a, "r"), k=k["n"], old=o[a["n"]]))
         ch["addons"]["removed"] += [{"k": k["n"], "n": n} for n in sorted(o.keys() - {a["n"] for a in k["a"]})]
     for c in ch["chars"]:
         if c["role"] == "killer": c["i"] = next((k["i"] for k in killers if k["n"] == c["n"]), "")
@@ -200,7 +206,10 @@ def patch_changes():
             c["i"] = x["i"]
     return ch
 
-changes = old.get("CHANGES") if old.get("PATCH") == patch else (patch_changes() if old else None)
+history = old.get("HISTORY", [])
+if old and old.get("PATCH") != patch:
+    history = [patch_changes()] + history
+changes = history[0] if history and history[0]["to"] == patch else None
 
 pick = lambda x, *k: {key: x[key] for key in k}
 data = {
@@ -208,7 +217,7 @@ data = {
     "SURV": [pick(p, "n", "d", "i") for p in surv],
     "KILL": [pick(p, "n", "d", "i") for p in kill],
     "KILLERS": [{"n": k["n"], "i": k["i"], "a": [pick(a, "n", "d", "r", "i") for a in k["a"]]} for k in killers],
-    "CHANGES": changes,
+    "HISTORY": history,
 }
 js ="".join(f"const {k} = {json.dumps(v, ensure_ascii=False, indent=0)};\n" for k, v in data.items())
 open(os.path.join(out, "data.js"), "w", encoding="utf8").write(js)
