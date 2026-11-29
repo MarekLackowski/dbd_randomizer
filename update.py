@@ -238,3 +238,11 @@ if old_adds:
             print(f"addon  {label:7} {k}: {n}" + ("   <- in rules.js" if (k, n) in add_rules else ""))
 for k, n in sorted(add_rules - new_adds.keys()):
     print(f"addon  rules.js names an add-on that does not exist: {k}: {n}")
+
+verdicts = read_js(os.path.join(out, "verdicts.js")).get("VERDICTS", {})
+if changes:
+    v = verdicts.get(changes["to"], {})
+    todo_v = [f"{r}: {c['n']}" for r in ("surv", "killer") for c in changes["changed"][r] if c["n"] not in v.get(r, {})]
+    todo_v += [f"addons: {a['k']}: {a['n']}" for a in changes["addons"]["changed"] if f"{a['k']}: {a['n']}" not in v.get("addons", {})]
+    for x in todo_v:
+        print("verdicts.js: no buff/nerf/adjusted verdict for", x)

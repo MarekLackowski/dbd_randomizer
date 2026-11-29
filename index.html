@@ -440,7 +440,18 @@ html { background: var(--bg); }
 .pnperk .diamond { --s: 64px; }
 .pnperk b.pname { display: block; margin: 4px 0 4px; font-size: 16px; text-transform: uppercase; letter-spacing: .04em; color: #f1ece2; }
 .pnperk .desc { font-size: 13.5px; }
-.pnperk.upd { padding: 14px; background: rgba(20, 19, 23, .8); border: 1px solid var(--line); border-left: 3px solid var(--gold); }
+.pnperk.upd { padding: 14px; background: rgba(20, 19, 23, .8); border: 1px solid var(--line); border-top: 2px solid var(--c, var(--gold)); }
+.pnperk.buff { --c: #3fbf6a; }
+.pnperk.nerf { --c: #e0353d; }
+.pnperk.adjusted { --c: #f0952a; }
+.pnicon { position: relative; align-self: start; }
+.pnbadge {
+  position: absolute; right: -4px; bottom: -2px; width: 26px; height: 26px;
+  display: grid; place-items: center; border-radius: 50%; color: #0c0b0e; background: var(--c);
+  box-shadow: 0 0 0 3px #141317, 0 0 14px color-mix(in srgb, var(--c) 70%, transparent);
+}
+.pnbadge svg { width: 15px; height: 15px; display: block; }
+.pnverdict { margin-left: 10px; font-size: 11px; letter-spacing: .16em; color: var(--c); vertical-align: 2px; }
 .pnupd { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); gap: 12px; }
 .pndiff { font-size: 13.5px; color: #bdb8ae; }
 .pndiff del { color: #c77; text-decoration: line-through; }
@@ -533,6 +544,7 @@ html { background: var(--bg); }
 
 <script src="data.js"></script>
 <script src="rules.js"></script>
+<script src="verdicts.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const rnd = a => a[Math.floor(Math.random() * a.length)];
@@ -952,9 +964,20 @@ function wordDiff(a, b) {
   return out.join(" ");
 }
 
-function perkHtml(p, inner, cls = "") {
-  return `<div class="pnperk ${cls}"><div class="diamond"><img src="${esc(p.i)}" alt=""></div>
-    <div><b class="pname">${esc(p.n)}</b>${inner}</div></div>`;
+const VICON = {
+  buff: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 14.5 8.5H10.5V14.5H5.5V8.5H1.5Z"/></svg>',
+  nerf: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 14.5 1.5 7.5H5.5V1.5H10.5V7.5H14.5Z"/></svg>',
+  adjusted: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect fill="currentColor" x="1.5" y="6" width="13" height="4" rx="1"/></svg>',
+};
+const verdict = (group, name) => {
+  const v = typeof VERDICTS !== "undefined" && VERDICTS[CHANGES.to] && (VERDICTS[CHANGES.to][group] || {})[name];
+  return VICON[v] ? v : "";
+};
+
+function perkHtml(p, inner, cls = "", v = "", box) {
+  box = box || `<div class="diamond"><img src="${esc(p.i)}" alt=""></div>`;
+  return `<div class="pnperk ${cls} ${v}"><div class="pnicon">${box}${v ? `<span class="pnbadge">${VICON[v]}</span>` : ""}</div>
+    <div><b class="pname">${esc(p.n)}${v ? `<span class="pnverdict">${v.toUpperCase()}</span>` : ""}</b>${inner}</div></div>`;
 }
 const addHtml = a => `<div class="pnadd" title="${esc(plain(a.d).replace(/¶ ?/g, ""))}"><div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div><span>${esc(a.n)}</span></div>`;
 
@@ -984,7 +1007,7 @@ function renderNotes() {
       if (!upd[r].length) continue;
       h += `<h4>${label}</h4><div class="pnupd">` + upd[r].map(c => {
         const p = perk(r, c.n);
-        return p ? perkHtml(p, `<div class="pndiff">${wordDiff(plain(c.old), plain(p.d))}</div>`, "upd") : "";
+        return p ? perkHtml(p, `<div class="pndiff">${wordDiff(plain(c.old), plain(p.d))}</div>`, "upd", verdict(r, c.n)) : "";
       }).join("") + `</div>`;
     }
     h += `</section>`;
@@ -996,7 +1019,8 @@ function renderNotes() {
     if (A.new.length) h += `<h4>New</h4><div class="pnadds">${A.new.map(find).filter(Boolean).map(addHtml).join("")}</div>`;
     if (A.changed.length) h += `<h4>Updated</h4><div class="pnupd">` + A.changed.map(x => {
       const a = find(x);
-      return a ? `<div class="pnperk upd"><div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div><div><b class="pname">${esc(a.n)}</b><div class="pnsub">${esc(x.k)}</div><div class="pndiff">${wordDiff(plain(x.old), plain(a.d))}</div></div></div>` : "";
+      return a ? perkHtml(a, `<div class="pnsub">${esc(x.k)}</div><div class="pndiff">${wordDiff(plain(x.old), plain(a.d))}</div>`,
+        "upd", verdict("addons", x.k + ": " + x.n), `<div class="square ${a.r}"><img src="${esc(a.i)}" alt=""></div>`) : "";
     }).join("") + `</div>`;
     if (A.removed.length) h += `<h4>Removed</h4><ul class="pnlist">${A.removed.map(x => `<li>${esc(x.k)}: ${esc(x.n)}</li>`).join("")}</ul>`;
     h += `</section>`;
